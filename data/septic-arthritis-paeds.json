@@ -1,0 +1,808 @@
+{
+ "id": "septic-arthritis-paeds",
+ "short": "Septic_Arthritis_Paeds",
+ "title": "Septic arthritis (child, neonate – 12 y)",
+ "population": "Neonates, infants and children with a hot swollen joint, limp, refusal to bear weight or pseudo-paralysis",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-03",
+ "sources": [
+  "paedstg2026",
+  "phcstg2026",
+  "kocher1999"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 1,
+   "title": "Diagnostic criteria",
+   "items": [
+    {
+     "t": "Fever, local pain, loss of function, toxic-looking child",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "Joint tender, warm, swollen; active + passive movement restricted",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "Limp / refuses to bear weight; pseudo-paralysis (infant)",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "Neonate: subtle sepsis signs, irritability, feeding problems",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "Confirmed by pus in the joint (US-guided aspirate)",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Hip? Kocher predictors (†) — count",
+   "items": [
+    {
+     "t": "Non-weight-bearing",
+     "s": "kocher1999:web",
+     "d": 1
+    },
+    {
+     "t": "Fever > 38.5 °C",
+     "s": "kocher1999:web",
+     "d": 1
+    },
+    {
+     "t": "ESR > 40 mm/h",
+     "s": "kocher1999:web",
+     "d": 1
+    },
+    {
+     "t": "WCC > 12 × 10⁹/L",
+     "s": "kocher1999:web",
+     "d": 1
+    },
+    {
+     "t": "Kocher ____ / 4 — higher count = higher likelihood septic hip vs transient synovitis",
+     "s": "kocher1999:web",
+     "d": 1,
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Road to Health booklet",
+   "items": [
+    {
+     "t": "Age (organisms by age)",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Hib / pneumococcal doses",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Sickle cell disease",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Haemophilia — no needle",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "HIV exposure / status",
+     "d": 1
+    },
+    {
+     "t": "Recent skin infection, trauma",
+     "d": 1
+    },
+    {
+     "t": "Neonatal lines / NICU",
+     "d": 1
+    },
+    {
+     "t": "Sexually active adolescent",
+     "s": "paedstg2026:8.47"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Joint"
+    },
+    {
+     "t": "Onset, limp, which limb not moved",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Trauma (fracture mimic)",
+     "d": 1
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Fever, irritability, feeding",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Recent URTI (transient synovitis)",
+     "d": 1
+    },
+    {
+     "h": "Other"
+    },
+    {
+     "t": "Multiple joints / bones (septicaemia)",
+     "s": "paedstg2026:8.47"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside age-appropriate norms or the child's documented baseline",
+   "items": [
+    {
+     "t": "Abnormal HR for age",
+     "k": "yn"
+    },
+    {
+     "t": "Abnormal RR / respiratory distress for age",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Poor perfusion (cap refill, cold peripheries)",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "HGT ____ · weight ____ kg",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Joint"
+    },
+    {
+     "t": "Hip held flexed, abducted, externally rotated",
+     "d": 1
+    },
+    {
+     "t": "Effusion, warmth",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Pain on passive movement",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "h": "Bone"
+    },
+    {
+     "t": "Metaphyseal tenderness (osteomyelitis)",
+     "s": "paedstg2026:8.50"
+    },
+    {
+     "t": "Other joints",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Shock, petechiae",
+     "s": "phcstg2026:14.4"
+    },
+    {
+     "t": "Skin focus",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Immediate treatment",
+   "items": [
+    {
+     "t": "Blood culture, then IV antibiotics immediately",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "> 3 mo: cloxacillin 50 mg/kg IV 6-hourly (+ ceftriaxone 100 mg/kg daily if Gram-neg / sickle cell)",
+     "s": "paedstg2026:8.49",
+     "b": 1
+    },
+    {
+     "t": "1–3 mo: cloxacillin 50 mg/kg 6-hourly + ceftriaxone 100 mg/kg daily · neonate: see chart",
+     "s": "paedstg2026:8.48",
+     "b": 1
+    },
+    {
+     "t": "Dexamethasone 0.15 mg/kg IV 6-hourly × 4 days",
+     "s": "paedstg2026:8.49",
+     "b": 1
+    },
+    {
+     "t": "Septic shock → treat first",
+     "s": "phcstg2026:14.4",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Ultrasound joint (effusion) → US-guided aspirate MCS + Gram",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "FBC, CRP, ESR",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    },
+    {
+     "t": "X-ray (baseline; fracture, osteomyelitis)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Blood culture before antibiotics",
+     "s": "paedstg2026:8.47",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Septic hip (emergency)",
+     "s": "paedstg2026:8.48"
+    },
+    {
+     "t": "Osteomyelitis",
+     "s": "paedstg2026:8.50"
+    },
+    {
+     "t": "Septicaemia / multi-organ",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Haemophilia bleed",
+     "s": "paedstg2026:8.47"
+    },
+    {
+     "t": "Fracture / NAI",
+     "d": 1
+    },
+    {
+     "t": "Sickle cell crisis",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Leukaemia (bone pain)",
+     "d": 1
+    },
+    {
+     "t": "Transient synovitis (diagnosis of exclusion)",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = SEPTIC HIP (emergency), any confirmed / suspected septic joint, multi-organ involvement → IV antibiotics → REFER for drainage today",
+   "s": "paedstg2026:8.48",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT — IV antibiotics + dexamethasone, immobilise, analgesia while transfer is arranged; continue on the inpatient chart",
+   "s": "paedstg2026:8.49",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day / week",
+  "phase_note": "Culture → IV antibiotics immediately → dexamethasone 4 d → drainage (refer) → oral when afebrile + CRP < 30 → 4–6 weeks total",
+  "columns": {
+   "feed": "Joint & feeds",
+   "tests": "Tests",
+   "treatment": "Treatment (per kg)"
+  },
+  "standing": [
+   {
+    "t": "Immobilise limb in position of function",
+    "s": "paedstg2026:8.48",
+    "b": 1
+   },
+   {
+    "t": "Temperature, HR, RR, perfusion 4-hourly",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Regular analgesia (Ch 20 pain control)",
+    "s": "paedstg2026:8.49",
+    "b": 1
+   },
+   {
+    "t": "Feeds / fluids",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Start",
+    "lead": "Culture first, antibiotics now, refer for drainage today (hip = emergency).",
+    "feed": [
+     {
+      "t": "Immobilise; position of function",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Blood culture; US ± aspirate; FBC, CRP, ESR",
+      "s": "paedstg2026:8.47",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cloxacillin 50 mg/kg IV 6-hourly (> 3 mo)",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     },
+     {
+      "t": "Dexamethasone 0.15 mg/kg IV 6-hourly × 4 d",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     },
+     {
+      "t": "REFER: hip → open drainage; other joints → aspiration / drainage",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–4",
+    "phase": "IV",
+    "feed": [
+     {
+      "t": "Pain, movement",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Culture → adjust antibiotics",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Continue IV; dexamethasone to day 4",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     },
+     {
+      "t": "Not improving → refer",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Switch",
+    "phase": "Oral",
+    "feed": [
+     {
+      "t": "Mobilising",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Afebrile + CRP < 30 mg/L + sustained improvement",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Clindamycin 6 mg/kg PO 6-hourly OR flucloxacillin 12.5–25 mg/kg PO 6-hourly (by sensitivity)",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Oral 2–4 wk",
+    "phase": "Complete",
+    "feed": [
+     {
+      "t": "Physio / OT",
+      "s": "paedstg2026:8.49"
+     }
+    ],
+    "tests": [
+     {
+      "t": "CRP at review",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Oral 2–4 weeks; minimum total 4–6 weeks",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 4–6",
+    "phase": "Stop",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Function, limp",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Stop when total ≥ 4–6 weeks and well",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If neonate",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Neonatal unit care",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "GA ____ wk, postnatal age ____ d",
+      "s": "paedstg2026:8.48"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cloxacillin 50 mg/kg: wk 1 12-hourly · wk 2–4 8-hourly · > 4 wk 6-hourly",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     },
+     {
+      "t": "PLUS cefotaxime 50 mg/kg: < 32 wk 12-hourly (< 14 d) / 8-hourly (14–28 d); ≥ 32 wk 12-hourly (≤ 7 d) / 8-hourly (8–28 d)",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     },
+     {
+      "t": "Clinic ≤ 2 mo before transfer: ceftriaxone 80 mg/kg IM",
+      "s": "phcstg2026:14.4"
+     }
+    ]
+   },
+   {
+    "label": "If 1–3 mo / sickle / Gram-neg",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Gram stain",
+      "s": "paedstg2026:8.47",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cloxacillin 50 mg/kg 6-hourly PLUS ceftriaxone 100 mg/kg IV daily",
+      "s": "paedstg2026:8.48",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If MRSA / haemophilia",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Vancomycin trough 15–20 µg/mL where available",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "MRSA: vancomycin 15 mg/kg IV over 1 h 6-hourly instead of cloxacillin",
+      "s": "paedstg2026:8.49",
+      "b": 1
+     },
+     {
+      "t": "Haemophilia: NO needle aspiration — factor replacement, refer",
+      "s": "paedstg2026:8.47",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses (per kg)",
+   "items": [
+    {
+     "t": "Cloxacillin 50 mg/kg IV 6-hourly",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Ceftriaxone 100 mg/kg IV daily",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Dexamethasone 0.15 mg/kg IV 6-hourly × 4 d",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Clindamycin 6 mg/kg PO 6-hourly",
+     "s": "paedstg2026:8.49"
+    },
+    {
+     "t": "Flucloxacillin 12.5–25 mg/kg PO 6-hourly",
+     "s": "paedstg2026:8.49"
+    }
+   ]
+  },
+  {
+   "title": "Discrepancies",
+   "items": [
+    {
+     "t": "Total duration: 'minimum 4–6 weeks' (8.48) vs 'septic arthritis 2–4 weeks' (staph section 8.46) — longer used",
+     "s": "paedstg2026:8.46"
+    },
+    {
+     "t": "Kocher predictors are not in the SA STG",
+     "s": "kocher1999:web",
+     "d": 1
+    },
+    {
+     "t": "Hip drainage needs theatre — not at ANDH → refer",
+     "s": "paedstg2026:8.48"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Septic hip → emergency drainage",
+     "s": "paedstg2026:8.48",
+     "b": 1
+    },
+    {
+     "t": "Multi-organ involvement → refer",
+     "s": "paedstg2026:8.49",
+     "b": 1
+    },
+    {
+     "t": "No progressive improvement → refer",
+     "s": "paedstg2026:8.49",
+     "b": 1
+    },
+    {
+     "t": "Shock → resuscitate",
+     "s": "phcstg2026:14.4"
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Afebrile, CRP < 30 mg/L, improving",
+    "s": "paedstg2026:8.49"
+   },
+   {
+    "t": "Drained / specialist plan done",
+    "s": "paedstg2026:8.48"
+   },
+   {
+    "t": "Tolerating oral antibiotic",
+    "s": "paedstg2026:8.49"
+   },
+   {
+    "t": "Total course end date written",
+    "s": "paedstg2026:8.48"
+   },
+   {
+    "t": "Physio / OT arranged",
+    "s": "paedstg2026:8.49"
+   },
+   {
+    "t": "Caregiver can give 6-hourly doses",
+    "d": 1
+   },
+   {
+    "t": "Return: fever, swelling, limp worse",
+    "d": 1
+   },
+   {
+    "t": "Follow-up booked",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Weekly until course complete",
+    "d": 1
+   },
+   {
+    "t": "Rehabilitation",
+    "s": "paedstg2026:8.49"
+   },
+   {
+    "t": "Growth / limb length (physis)",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — septic arthritis (child)",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR, RR, T, perfusion",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Joint",
+    "items": [
+     {
+      "t": "Pain, swelling, splint / position",
+      "s": "paedstg2026:8.48"
+     }
+    ]
+   },
+   {
+    "h": "Drugs",
+    "items": [
+     {
+      "t": "Antibiotic, dexamethasone, analgesia times",
+      "s": "paedstg2026:8.49"
+     }
+    ]
+   },
+   {
+    "h": "Intake",
+    "items": [
+     {
+      "t": "Feeds / fluids",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Fever persisting / new",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Poor perfusion, drowsy",
+    "s": "phcstg2026:14.4",
+    "b": 1
+   },
+   {
+    "t": "New joint or bone swelling",
+    "s": "paedstg2026:8.47",
+    "b": 1
+   },
+   {
+    "t": "Not feeding",
+    "s": "paedstg2026:8.47"
+   }
+  ],
+  "totals": [
+   "Antibiotic doses",
+   "Dexa doses",
+   "Intake (mL)",
+   "Urine"
+  ]
+ }
+}

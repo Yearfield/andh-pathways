@@ -1,0 +1,1181 @@
+{
+ "id": "hand-infection-adult",
+ "short": "Hand_Infection_Adult",
+ "title": "Hand infection / septic hand (adult)",
+ "population": "Adults and adolescents with an infected finger or hand: flexor tenosynovitis, deep palmar / web space abscess, felon, paronychia, bites",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-03",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "uctortho",
+  "giladi2015"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Child < 12 y → paediatric team (same principles, weight-based doses)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Isolated hot swollen finger / wrist JOINT → Septic_Arthritis_Adult",
+     "s": "adultstg2026:13.4",
+     "b": 1
+    },
+    {
+     "t": "Snakebite / envenomation → Envenomation pathway",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Kanavel signs (flexor tenosynovitis) — tick",
+   "items": [
+    {
+     "t": "Fusiform (sausage) swelling of the whole finger",
+     "s": "giladi2015:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Tenderness along the flexor tendon sheath into the palm",
+     "s": "giladi2015:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Finger held in slight flexion",
+     "s": "giladi2015:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pain on passive extension of the finger",
+     "s": "giladi2015:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Kanavel ____ / 4 · digit ____ · onset ____ days",
+     "d": 1,
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Severe = admit, IV antibiotics, REFER for drainage",
+   "items": [
+    {
+     "t": "Flexor tenosynovitis or deep palmar space infection",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Necrosis, bullae, gas, pain out of proportion (necrotising)",
+     "s": "adultstg2026:4.3",
+     "b": 1
+    },
+    {
+     "t": "Diabetic or immunocompromised (HIV) with hand sepsis",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Human / animal bite of the hand, fight bite",
+     "s": "phcstg2026:21.38",
+     "b": 1
+    },
+    {
+     "t": "Spreading cellulitis, systemic sepsis, ANY RED FLAG (§9)",
+     "s": "adultstg2026:4.2",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Diabetes (HbA1c, HGT)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "HIV status / CD4",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Hand dominance, occupation",
+     "d": 1
+    },
+    {
+     "t": "Tetanus status (last 5 y)",
+     "s": "phcstg2026:21.37"
+    },
+    {
+     "t": "Penicillin allergy (type)",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Renal function",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "IV drug use",
+     "d": 1
+    },
+    {
+     "t": "Previous hand surgery",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Injury"
+    },
+    {
+     "t": "Puncture, splinter, cut, thorn (date)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Bite / punched a mouth (fight bite)",
+     "s": "phcstg2026:21.37"
+    },
+    {
+     "h": "Course"
+    },
+    {
+     "t": "Throbbing pain disturbing sleep (felon)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Pus, spreading red streaks",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "h": "Risk"
+    },
+    {
+     "t": "Water / detergent work (paronychia)",
+     "s": "phcstg2026:5.14"
+    },
+    {
+     "t": "Antibiotics already taken",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "HGT ____ mmol/L (diabetic?)",
+     "s": "uctortho:33",
+     "d": 1,
+     "k": "sub"
+    },
+    {
+     "t": "Mark edge of erythema with pen + time",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Finger"
+    },
+    {
+     "t": "Pulp tense, swollen (felon)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Nail fold pus (paronychia)",
+     "s": "phcstg2026:5.14"
+    },
+    {
+     "t": "Kanavel signs (§1)",
+     "s": "giladi2015:web",
+     "d": 1
+    },
+    {
+     "h": "Palm"
+    },
+    {
+     "t": "Loss of palmar concavity; dorsal swelling",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Fingers splayed (web space)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "h": "Limb"
+    },
+    {
+     "t": "Lymphangitis, axillary nodes",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Crepitus, bullae, necrosis",
+     "s": "adultstg2026:4.3"
+    },
+    {
+     "t": "Wound / tooth mark over knuckle",
+     "s": "phcstg2026:21.37"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Immediate treatment",
+   "items": [
+    {
+     "t": "Elevate the hand (sling / drip stand)",
+     "s": "adultstg2026:4.2",
+     "b": 1
+    },
+    {
+     "t": "Splint in position of function",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Severe: cefazolin 1 g IV 8-hourly (allergy: clindamycin 600 mg IV 8-hourly)",
+     "s": "adultstg2026:4.2",
+     "b": 1
+    },
+    {
+     "t": "Bite / diabetic / HIV: amoxicillin/clavulanate (IV 1.2 g 8-hourly or PO 875/125 mg 12-hourly)",
+     "s": "phcstg2026:21.37",
+     "b": 1
+    },
+    {
+     "t": "Tetanus toxoid 0.5 mL IM if not in last 5 years · analgesia",
+     "s": "phcstg2026:21.37",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "X-ray hand (foreign body, gas, osteomyelitis)",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Ultrasound if collection unclear",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "U&E, HGT, HIV test (severe)",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pus / tissue MCS before antibiotics if possible",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Necrotising fasciitis",
+     "s": "adultstg2026:4.3"
+    },
+    {
+     "t": "Proximal spread to forearm",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Fight bite into MCP joint",
+     "s": "phcstg2026:21.38"
+    },
+    {
+     "t": "Septic finger joint",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Osteomyelitis (felon)",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Uncontrolled diabetes / DKA",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Retained foreign body",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "Compartment-like tense hand",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = FLEXOR TENOSYNOVITIS, DEEP SPACE abscess, necrotising infection, fight bite or septic joint → IV antibiotics + elevate → REFER for theatre drainage (no theatre at ANDH)",
+   "s": "uctortho:33",
+   "b": 1
+  },
+  {
+   "t": "11. TREAT HERE (drain paronychia / small felon under ring block, oral antibiotic, review 48–72 h) or ADMIT for IV antibiotics + elevation while awaiting transfer",
+   "s": "phcstg2026:5.14",
+   "b": 1
+  }
+ ],
+ "differentials": [
+  {
+   "dx": "Necrotising soft-tissue infection",
+   "branch": "If necrotising / bite",
+   "features": [
+    {
+     "t": "Pain out of proportion, necrosis, haemorrhagic bullae, gas, rapid spread",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical; X-ray for gas",
+     "s": "adultstg2026:4.3",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Broad spectrum e.g. amoxicillin/clavulanate IV; resuscitate",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — urgent debridement",
+     "s": "adultstg2026:4.3",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Pyogenic flexor tenosynovitis",
+   "branch": "If flexor tenosynovitis",
+   "features": [
+    {
+     "t": "Kanavel: fusiform swelling, sheath tenderness, flexed posture, pain on passive extension",
+     "s": "giladi2015:web",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical (Kanavel); X-ray for foreign body",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Cefazolin 1 g IV 8-hourly (diabetic / HIV: amoxicillin/clavulanate); elevate; splint",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — emergency sheath irrigation (theatre)",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Deep palmar space abscess",
+   "branch": "If deep / web space",
+   "features": [
+    {
+     "t": "Penetrating palm injury; very swollen hand, dorsal swelling, palmar concavity lost",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "X-ray; ultrasound for collection",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "IV antibiotics as above; elevate",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — emergency incision and drainage",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Web space abscess",
+   "branch": "If deep / web space",
+   "features": [
+    {
+     "t": "Distal palm swelling between fingers, fingers splayed; may point dorsally",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical; ultrasound if unsure",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Flucloxacillin 500 mg PO 6-hourly 1 week if no sepsis (else IV)",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — drainage (day case if no sepsis)",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dx": "Fight bite / human or animal bite",
+   "branch": "If necrotising / bite",
+   "features": [
+    {
+     "t": "Wound over MCP knuckle after punching a mouth; any hand bite",
+     "s": "phcstg2026:21.37"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "X-ray (tooth fragment, fracture, joint)",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Wash 5–10 min; no suture; amoxicillin/clavulanate 875/125 mg 12-hourly × 5 d; tetanus; hepatitis B PEP if bleeding",
+     "s": "phcstg2026:21.37"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — hand bites",
+     "s": "phcstg2026:21.38",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Felon (pulp space abscess)",
+   "branch": "If felon / paronychia",
+   "features": [
+    {
+     "t": "Tense swollen fingertip, throbbing pain disturbing sleep",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "X-ray first (osteomyelitis)",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Longitudinal incision over fluctuance under digital block (no fish-mouth / diamond); flucloxacillin 500 mg 6-hourly 1 week",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "If osteomyelitis or unsure",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dx": "Acute paronychia",
+   "branch": "If felon / paronychia",
+   "features": [
+    {
+     "t": "Pus under the nail fold; water / detergent work, nail biting",
+     "s": "phcstg2026:5.14"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical",
+     "s": "phcstg2026:5.14"
+    }
+   ],
+   "manage": [
+    {
+     "t": "Drain by puncture or incision; flucloxacillin 500 mg 6-hourly × 5 d",
+     "s": "phcstg2026:5.14"
+    }
+   ],
+   "refer": [
+    {
+     "t": "N (unless spreading)",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dx": "Cellulitis of hand (no collection)",
+   "branch": "If felon / paronychia",
+   "features": [
+    {
+     "t": "Diffuse erythema, no fluctuance, no Kanavel signs",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Ultrasound to exclude collection",
+     "s": "uctortho:33",
+     "d": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Cefalexin or flucloxacillin 500 mg 6-hourly × 5 d; severe cefazolin 1 g IV 8-hourly",
+     "s": "adultstg2026:4.2"
+    }
+   ],
+   "refer": [
+    {
+     "t": "If not responding",
+     "s": "adultstg2026:4.3"
+    }
+   ]
+  }
+ ],
+ "chart": {
+  "unit": "Time",
+  "phase_note": "Elevate + splint · IV antibiotics now · X-ray · REFER closed-space collections for theatre · wound review at 48–72 h · start movement early",
+  "columns": {
+   "feed": "Elevation & wound",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Hand elevated above heart at all times",
+    "s": "adultstg2026:4.2",
+    "b": 1
+   },
+   {
+    "t": "Erythema edge marked; swelling, pain, capillary refill 4-hourly",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "HGT 4–6-hourly if diabetic",
+    "s": "uctortho:33",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Hydrate",
+    "s": "adultstg2026:4.2",
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "0 h",
+    "phase": "Arrival",
+    "lead": "Elevate, X-ray, antibiotics within the hour; decide drain here vs refer.",
+    "feed": [
+     {
+      "t": "Elevate the hand",
+      "s": "adultstg2026:4.2",
+      "b": 1
+     },
+     {
+      "t": "Splint in position of function",
+      "s": "uctortho:33",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "X-ray hand; pus MCS; HGT, U&E, HIV (severe)",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cefazolin 1 g IV 8-hourly (allergy clindamycin 600 mg IV 8-hourly)",
+      "s": "adultstg2026:4.2",
+      "b": 1
+     },
+     {
+      "t": "Diabetic / HIV / bite: amoxicillin/clavulanate IV 1.2 g 8-hourly",
+      "s": "adultstg2026:17.7",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Tetanus toxoid 0.5 mL IM if none in 5 y",
+      "s": "phcstg2026:21.37",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "6–12 h",
+    "phase": "Reassess",
+    "feed": [
+     {
+      "t": "Erythema beyond pen mark?",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Kanavel / swelling progression",
+      "s": "giladi2015:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Spreading, collection or Kanavel + → REFER today",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Ibuprofen 400 mg 8-hourly / paracetamol",
+      "s": "adultstg2026:4.2"
+     }
+    ]
+   },
+   {
+    "label": "48–72 h",
+    "phase": "Review",
+    "feed": [
+     {
+      "t": "Wound inspection (re-debridement needed?)",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Culture result → adjust",
+      "s": "uctortho:33",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Improving → oral flucloxacillin 500 mg 6-hourly (or clindamycin 450 mg 8-hourly)",
+      "s": "adultstg2026:4.2",
+      "b": 1
+     },
+     {
+      "t": "Not improving → REFER (non-response)",
+      "s": "adultstg2026:4.3",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 5–7",
+    "phase": "Complete",
+    "feed": [
+     {
+      "t": "Active finger movement daily",
+      "s": "uctortho:33",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cellulitis 5 d; abscess / felon / web space 1 week or until cleared",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Discharge",
+    "phase": "Home",
+    "feed": [
+     {
+      "t": "Dressing plan",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Hand therapy / exercises for stiffness",
+      "s": "uctortho:33",
+      "d": 1
+     },
+     {
+      "t": "Glucose control follow-up",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If flexor tenosynovitis",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Splint, strict elevation, NPO if transfer imminent",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Kanavel ____ /4 recorded 4-hourly",
+      "s": "giladi2015:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "IV antibiotics as 0 h row — do not delay for transfer",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "REFER: emergency sheath irrigation in theatre",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If deep / web space",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Elevate",
+      "s": "adultstg2026:4.2"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Ultrasound for collection",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Deep palmar: REFER emergency incision and drainage",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Web space, no sepsis: flucloxacillin 500 mg 6-hourly, REFER drainage (day case)",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If felon / paronychia",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Soak / dressing after drainage",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "X-ray before incising a felon",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Paronychia: drain by puncture / incision; flucloxacillin 500 mg 6-hourly × 5 d",
+      "s": "phcstg2026:5.14",
+      "b": 1
+     },
+     {
+      "t": "Felon: longitudinal incision under digital block; osteomyelitis → REFER",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If necrotising / bite",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Resuscitate; NPO",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "X-ray (gas, tooth, fracture)",
+      "s": "uctortho:33",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Necrotising: broad spectrum (amoxicillin/clavulanate) → REFER urgent debridement",
+      "s": "adultstg2026:4.3",
+      "b": 1
+     },
+     {
+      "t": "Bite: wash, no suture, amoxicillin/clavulanate 875/125 mg 12-hourly × 5 d (allergy azithromycin + metronidazole); hep B PEP if bleeding; REFER hand bites",
+      "s": "phcstg2026:21.37",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses (adult)",
+   "items": [
+    {
+     "t": "Cefazolin 1 g IV 8-hourly (severe cellulitis)",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Clindamycin 600 mg IV → 450 mg PO 8-hourly (allergy)",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Flucloxacillin 500 mg PO 6-hourly",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Amoxicillin/clavulanate 875/125 mg PO 12-hourly × 5 d (bite)",
+     "s": "phcstg2026:21.37"
+    },
+    {
+     "t": "Tetanus toxoid 0.5 mL IM",
+     "s": "phcstg2026:21.37"
+    }
+   ]
+  },
+  {
+   "title": "Discrepancies / gaps",
+   "items": [
+    {
+     "t": "No SA STG section on hand infections — UCT chapter † used for specific diagnoses",
+     "s": "uctortho:33",
+     "d": 1
+    },
+    {
+     "t": "UCT: cloxacillin / co-amoxiclav 1 g 6-hourly vs STG cefazolin 1 g IV 8-hourly (STG used)",
+     "s": "adultstg2026:4.2"
+    },
+    {
+     "t": "Finger joint infection → septic arthritis dose cefazolin 2 g IV 8-hourly",
+     "s": "adultstg2026:13.5"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Kanavel + / deep space → REFER theatre today",
+     "s": "uctortho:33",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Necrosis, gas, bullae → urgent debridement",
+     "s": "adultstg2026:4.3",
+     "b": 1
+    },
+    {
+     "t": "Hand bite → refer",
+     "s": "phcstg2026:21.38",
+     "b": 1
+    },
+    {
+     "t": "Not improving at 48–72 h → refer",
+     "s": "adultstg2026:4.3"
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Erythema and swelling receding",
+    "d": 1
+   },
+   {
+    "t": "Afebrile, eating",
+    "d": 1
+   },
+   {
+    "t": "On oral antibiotic, course written",
+    "s": "adultstg2026:4.2"
+   },
+   {
+    "t": "Wound review booked 48–72 h",
+    "s": "uctortho:33",
+    "d": 1
+   },
+   {
+    "t": "Finger exercises taught",
+    "s": "uctortho:33",
+    "d": 1
+   },
+   {
+    "t": "Tetanus given",
+    "s": "phcstg2026:21.37"
+   },
+   {
+    "t": "Diabetes control plan",
+    "s": "uctortho:33",
+    "d": 1
+   },
+   {
+    "t": "Return: spreading redness, fever, finger stiffening",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Wound check 48–72 h",
+    "s": "uctortho:33",
+    "d": 1
+   },
+   {
+    "t": "Hand therapy for stiffness",
+    "s": "uctortho:33",
+    "d": 1
+   },
+   {
+    "t": "HbA1c / HIV follow-up",
+    "s": "uctortho:33",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — hand infection",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR, BP, T, RR",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Hand",
+    "items": [
+     {
+      "t": "Erythema vs pen mark, swelling, pain, cap refill",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Elevation",
+    "items": [
+     {
+      "t": "Hand above heart",
+      "s": "adultstg2026:4.2"
+     }
+    ]
+   },
+   {
+    "h": "Drugs / HGT",
+    "items": [
+     {
+      "t": "Antibiotic times; HGT if diabetic",
+      "s": "uctortho:33",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Redness past the pen line",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Blisters, dark skin, crepitus",
+    "s": "adultstg2026:4.3",
+    "b": 1
+   },
+   {
+    "t": "Fever / BP falling",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Numb or white fingers",
+    "d": 1
+   }
+  ],
+  "totals": [
+   "Antibiotic doses",
+   "Oral (mL)",
+   "IV (mL)",
+   "Analgesia doses"
+  ]
+ }
+}

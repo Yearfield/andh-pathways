@@ -63,6 +63,9 @@
     {"name": "QT prolongation and poisoning", "ids": ["ecg-calculator-adult", "ecg-calculator-paeds", "tca", "serotonin-toxicity", "toxidromes"]},
     {"name": "Child ECG", "ids": ["ecg-calculator-paeds", "tet-spell-paeds", "vitals-paeds"]},
     {"name": "Cough and stridor (child)", "ids": ["pertussis-paeds", "croup-paeds", "bronchiolitis-paeds", "lrti-paeds", "asthma-acute-paeds", "tb-paeds", "vitals-paeds"]},
-    {"name": "Sore throat", "ids": ["strep-throat-paeds", "strep-throat-adult", "tonsillitis-paeds", "sinusitis-paeds", "sinusitis-adult", "croup-paeds", "anaphylaxis-angioedema-adult"]}
+    {"name": "Sore throat", "ids": ["strep-throat-paeds", "strep-throat-adult", "tonsillitis-paeds", "sinusitis-paeds", "sinusitis-adult", "croup-paeds", "anaphylaxis-angioedema-adult"]},
+    {"name": "Bone, joint and hand infection", "ids": ["septic-arthritis-adult", "septic-arthritis-paeds", "hand-infection-adult", "fracture-adult", "fracture-paeds", "sofa"]},
+    {"name": "Hot joint in a child", "ids": ["septic-arthritis-paeds", "neonatal-sepsis", "fracture-paeds"]},
+    {"name": "Hand injuries and bites", "ids": ["hand-infection-adult", "envenomation-adult", "fracture-adult"]}
   ]
 }

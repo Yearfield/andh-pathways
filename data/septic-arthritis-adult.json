@@ -1,0 +1,791 @@
+{
+ "id": "septic-arthritis-adult",
+ "short": "Septic_Arthritis_Adult",
+ "title": "Septic arthritis (adult)",
+ "population": "Adults and adolescents with an acutely hot, swollen, painful joint (± acute osteomyelitis)",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-03",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 1,
+   "title": "Diagnostic criteria",
+   "items": [
+    {
+     "t": "Joint hot, swollen, very painful, restricted movement",
+     "s": "adultstg2026:13.4",
+     "b": 1
+    },
+    {
+     "t": "Signs of systemic infection (fever) usually present",
+     "s": "adultstg2026:13.4",
+     "b": 1
+    },
+    {
+     "t": "Joint aspirate turbid / pus (MCS, Gram, crystals)",
+     "s": "adultstg2026:13.5",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Joint ____ · onset ____ days · single ☐ / multiple ☐",
+     "d": 1,
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Refer / high risk = any one of",
+   "items": [
+    {
+     "t": "Every confirmed septic joint — early drainage by specialist",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Sepsis / shock",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Prosthetic joint",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Persistent fever on antibiotics (sub-periosteal abscess)",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Gonococcal + severe penicillin allergy",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Urethritis / PID / STI symptoms",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Haemophilia / anticoagulant",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Gout history",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Recent joint injection / trauma",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Diabetes, HIV, IV drug use",
+     "d": 1
+    },
+    {
+     "t": "Penicillin allergy (type)",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Prosthetic joint",
+     "d": 1
+    },
+    {
+     "t": "Antibiotics before arrival",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Joint"
+    },
+    {
+     "t": "Onset, can't bear weight / move",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Previous attacks (gout)",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "h": "Source"
+    },
+    {
+     "t": "Skin wound, discharge, dysuria",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Migratory arthralgia, rash, tenosynovitis (gonococcal)",
+     "d": 1
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Fever, rigors",
+     "s": "adultstg2026:13.4"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "HGT ____ · urine dipstick",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Joint"
+    },
+    {
+     "t": "Effusion, warmth, erythema",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Pain on any passive movement",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Other joints / tendons",
+     "d": 1
+    },
+    {
+     "h": "Source"
+    },
+    {
+     "t": "Skin / soft tissue focus",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Genital discharge",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Pustules (gonococcal)",
+     "d": 1
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Murmur (endocarditis)",
+     "d": 1
+    },
+    {
+     "t": "Tophi",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Immediate treatment",
+   "items": [
+    {
+     "t": "Blood cultures + joint aspirate BEFORE antibiotics",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Cefazolin 2 g IV 8-hourly (allergy: clindamycin 600 mg IV 8-hourly)",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Urethritis / PID: ceftriaxone 1 g IV daily × 1 wk + azithromycin 1 g PO once",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Rest, immobilise; ibuprofen 400 mg 8-hourly ± paracetamol",
+     "s": "adultstg2026:13.4",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Baseline X-ray of the joint",
+     "s": "adultstg2026:13.4",
+     "b": 1
+    },
+    {
+     "t": "Blood cultures; joint aspirate MCS",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "FBC, CRP, U&E, uric acid",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HIV, syphilis serology; urethral / cervical swab if STI",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Septic shock",
+     "d": 1
+    },
+    {
+     "t": "Prosthetic joint infection",
+     "d": 1
+    },
+    {
+     "t": "Osteomyelitis",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Endocarditis",
+     "d": 1
+    },
+    {
+     "t": "Haemophilia bleed (do not aspirate)",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Acute gout",
+     "s": "adultstg2026:13.4"
+    },
+    {
+     "t": "Necrotising soft tissue",
+     "d": 1
+    },
+    {
+     "t": "Spinal / vertebral infection",
+     "s": "adultstg2026:13.4"
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = SEPTIC ARTHRITIS (any) → cultures, IV cefazolin → REFER for early drainage by specialist surgeon",
+   "s": "adultstg2026:13.5",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT — IV antibiotics, immobilise and analgesia while awaiting drainage / transfer; continue on the inpatient chart",
+   "s": "adultstg2026:13.5",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day / week",
+  "phase_note": "Cultures before antibiotics · cefazolin IV ≥ 2 weeks → oral flucloxacillin to 4 weeks · drainage by specialist",
+  "columns": {
+   "feed": "Joint care",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Rest and immobilise the joint",
+    "s": "adultstg2026:13.4",
+    "b": 1
+   },
+   {
+    "t": "Temperature 4-hourly (persistent fever = abscess)",
+    "s": "adultstg2026:13.5",
+    "b": 1
+   },
+   {
+    "t": "Analgesia regularly",
+    "s": "adultstg2026:13.5",
+    "b": 1
+   },
+   {
+    "t": "Mobilise / physio once settling",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Start",
+    "lead": "Take cultures first, then antibiotics; refer for drainage the same day.",
+    "feed": [
+     {
+      "t": "Immobilise (splint / bed rest)",
+      "s": "adultstg2026:13.4",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Blood cultures, joint aspirate, X-ray",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Cefazolin 2 g IV 8-hourly",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     },
+     {
+      "t": "REFER for early drainage",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–3",
+    "phase": "IV",
+    "feed": [
+     {
+      "t": "Joint swelling, ROM",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Culture results → adjust",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Continue IV; analgesia",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 3–14",
+    "phase": "IV",
+    "feed": [
+     {
+      "t": "Physio when pain allows",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "CRP trend",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Fever persisting → seek sub-periosteal abscess → REFER",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 2",
+    "phase": "Switch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Good clinical response?",
+      "s": "adultstg2026:13.5"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Flucloxacillin 1 g PO 6-hourly (or clindamycin 450 mg 8-hourly)",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 4",
+    "phase": "Stop",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Complete 4 weeks total",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If gonococcal",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Urethral / cervical swab; HIV, syphilis",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Ceftriaxone 1 g IV daily × 1 week + azithromycin 1 g PO once",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     },
+     {
+      "t": "Severe penicillin allergy → refer",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     },
+     {
+      "t": "Treat partner(s)",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If penicillin allergy",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Allergy type documented",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Clindamycin 600 mg IV 8-hourly → 450 mg PO 8-hourly after 2 weeks to 4 weeks total",
+      "s": "adultstg2026:13.5",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If gout / bleed / unsure",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Crystals on aspirate; clotting history",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Haemophilia: do not aspirate — factor replacement / haematology",
+      "s": "adultstg2026:13.4",
+      "b": 1
+     },
+     {
+      "t": "Crystals do not exclude sepsis — keep antibiotics until cultures negative",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Cefazolin 2 g IV 8-hourly",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Flucloxacillin 1 g PO 6-hourly",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Clindamycin 600 mg IV / 450 mg PO 8-hourly",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Ceftriaxone 1 g IV daily × 1 wk + azithromycin 1 g once",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Ibuprofen 400 mg 8-hourly",
+     "s": "adultstg2026:13.5"
+    }
+   ]
+  },
+  {
+   "title": "Key rules",
+   "items": [
+    {
+     "t": "Cultures before antibiotics",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Total 4 weeks",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Drainage is important — discuss with specialist",
+     "s": "adultstg2026:13.4"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "All septic joints → specialist drainage",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Persistent pyrexia → abscess",
+     "s": "adultstg2026:13.5",
+     "b": 1
+    },
+    {
+     "t": "Pathological fracture → refer",
+     "s": "adultstg2026:13.5"
+    },
+    {
+     "t": "Shock → resuscitate, refer",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Afebrile, pain controlled",
+    "d": 1
+   },
+   {
+    "t": "Drained / specialist plan",
+    "s": "adultstg2026:13.5"
+   },
+   {
+    "t": "On oral therapy with good response",
+    "s": "adultstg2026:13.5"
+   },
+   {
+    "t": "End date (4 weeks) written",
+    "s": "adultstg2026:13.5"
+   },
+   {
+    "t": "Mobilising / physio plan",
+    "d": 1
+   },
+   {
+    "t": "STI partner treatment if gonococcal",
+    "d": 1
+   },
+   {
+    "t": "Return: fever, joint swelling returns",
+    "d": 1
+   },
+   {
+    "t": "Follow-up booked",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Review at end of 4 weeks",
+    "s": "adultstg2026:13.5"
+   },
+   {
+    "t": "Physio for stiffness",
+    "d": 1
+   },
+   {
+    "t": "Chronic osteomyelitis → refer",
+    "s": "adultstg2026:13.5"
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — septic arthritis",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR, BP, T, RR",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Joint",
+    "items": [
+     {
+      "t": "Pain, swelling, splint in place",
+      "s": "adultstg2026:13.4"
+     }
+    ]
+   },
+   {
+    "h": "Drugs",
+    "items": [
+     {
+      "t": "Antibiotic and analgesia times",
+      "s": "adultstg2026:13.5"
+     }
+    ]
+   },
+   {
+    "h": "Mobility",
+    "items": [
+     {
+      "t": "Rest / physio",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Fever persisting or new",
+    "s": "adultstg2026:13.5",
+    "b": 1
+   },
+   {
+    "t": "BP falling / confusion",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Rash or wheeze after antibiotic",
+    "d": 1
+   },
+   {
+    "t": "Pain uncontrolled",
+    "d": 1
+   }
+  ],
+  "totals": [
+   "Antibiotic doses",
+   "Analgesia doses",
+   "Oral (mL)",
+   "IV (mL)"
+  ]
+ }
+}
