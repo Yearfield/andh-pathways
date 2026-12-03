@@ -1,7 +1,7 @@
 // Bump VERSION whenever app files change. Data files (data/*.json) update automatically:
 // the saved copy is shown at once and refreshed quietly in the background, so an edit pushed to GitHub shows on the next open.
 // Weak or "connected but no internet" signal never holds a page up: with no saved copy the network gets 3 seconds.
-const VERSION = "andh-v118";
+const VERSION = "andh-v122";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/jad-logo.webp",
   "fonts/plex-sans-400.woff2", "fonts/plex-sans-700.woff2",
@@ -17,7 +17,7 @@ const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest"
   // anthropometry cards (JSON precached via index.json "scores"; who_lms.json = WHO LMS tables, 436 KB, listed above)
   "cards/anthropometry-paeds-0-5.pdf", "cards/anthropometry-paeds-5-19.pdf", "cards/anthropometry-adult.pdf",
   // table + formula cards (tables.js)
-  "cards/infusion-calculator.pdf", "cards/adrenaline-infusion-adult.pdf", "cards/adrenaline-infusion-paeds.pdf", "cards/phenytoin-loading.pdf", "cards/iron-anaemia-paeds.pdf", "cards/hunter-serotonin-toxicity.pdf", "cards/toxidromes.pdf",
+  "cards/infusion-calculator.pdf", "cards/adrenaline-infusion-adult.pdf", "cards/adrenaline-infusion-paeds.pdf", "cards/phenytoin-loading.pdf", "cards/iron-anaemia-paeds.pdf", "cards/hunter-serotonin-toxicity.pdf", "cards/toxidromes.pdf", "cards/ecg-calculator-adult.pdf", "cards/ecg-criteria-adult.pdf", "cards/ecg-calculator-paeds.pdf",
   "data/tonsillitis-paeds.json", "data/croup-paeds.json", "data/om-paeds.json", "data/om-adult.json", "data/sinusitis-paeds.json", "data/sinusitis-adult.json",
   "data/uti-adult.json", "data/uti-paeds.json", "data/vds.json", "data/uds.json", "data/pid.json"];
 

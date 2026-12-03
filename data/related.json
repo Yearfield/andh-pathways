@@ -58,6 +58,11 @@
     {"name": "Headache and back pain", "ids": ["headache-adult", "back-pain-adult", "meningitis-adult", "stroke", "tia", "tb-adult"]},
     {"name": "Infusions and vasopressors", "ids": ["infusion-calculator", "adrenaline-infusion-adult", "adrenaline-infusion-paeds", "anaphylaxis-angioedema-adult", "fluids-adult-shock", "fluids-paeds-shock"]},
     {"name": "Phenytoin and status epilepticus", "ids": ["phenytoin-loading", "seizures-adult", "seizures-paeds", "epilepsy-adult", "epilepsy-paeds"]},
-    {"name": "Anaemia and iron (child)", "ids": ["iron-deficiency-anaemia-paeds", "iron-anaemia-paeds", "sam", "ganzoni", "anthropometry-paeds-0-5"]}
+    {"name": "Anaemia and iron (child)", "ids": ["iron-deficiency-anaemia-paeds", "iron-anaemia-paeds", "sam", "ganzoni", "anthropometry-paeds-0-5"]},
+    {"name": "ECG interpretation", "ids": ["ecg-calculator-adult", "ecg-criteria-adult", "ecg-calculator-paeds", "acs-adult", "chest-pain", "grace", "tachyarrhythmia-adult", "brady-adult", "cardioversion-adult"]},
+    {"name": "QT prolongation and poisoning", "ids": ["ecg-calculator-adult", "ecg-calculator-paeds", "tca", "serotonin-toxicity", "toxidromes"]},
+    {"name": "Child ECG", "ids": ["ecg-calculator-paeds", "tet-spell-paeds", "vitals-paeds"]},
+    {"name": "Cough and stridor (child)", "ids": ["pertussis-paeds", "croup-paeds", "bronchiolitis-paeds", "lrti-paeds", "asthma-acute-paeds", "tb-paeds", "vitals-paeds"]},
+    {"name": "Sore throat", "ids": ["strep-throat-paeds", "strep-throat-adult", "tonsillitis-paeds", "sinusitis-paeds", "sinusitis-adult", "croup-paeds", "anaphylaxis-angioedema-adult"]}
   ]
 }

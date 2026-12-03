@@ -1130,7 +1130,7 @@ async function scoreView(id, tab, key) {
 }
 
 /* ---------- calculator + range cards (index type "calculator" / "range"; first examples: blood gas) ---------- */
-const TYPE_LABEL = { scale: "Scale", score: "Score", grade: "Grade", calculator: "Calculator", range: "Causes", dose: "Dose" };
+const TYPE_LABEL = { scale: "Scale", score: "Score", grade: "Grade", calculator: "Calculator", range: "Reference", dose: "Dose" };
 const LV_COL = { amber: "#b7791f", orange: "#c2410c", red: "#b91c1c", purple: "#6d28d9" };
 const CAUSE_NAMES = { HAGMA: "High-AG metabolic acidosis", NAGMA: "Normal-AG metabolic acidosis", OG: "Raised osmolar gap", RAc: "Respiratory acidosis", RAl: "Respiratory alkalosis", MAl: "Metabolic alkalosis" };
 const BG_IN = [["ph", "pH", "", 1], ["pco2", "pCO₂", "", 1], ["hco3", "HCO₃⁻", "mmol/L", 1], ["na", "Na⁺", "mmol/L"], ["k", "K⁺", "mmol/L"], ["cl", "Cl⁻", "mmol/L"],

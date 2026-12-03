@@ -148,6 +148,8 @@
     {"id": "WHOFER", "short": "WHO ferritin 2020", "title": "WHO guideline on use of ferritin concentrations to assess iron status, 2020", "edition": "", "offset": 0, "type": "online", "url": "https://www.who.int/publications/i/item/9789240000124"},
     {"id": "HUNTER", "short": "Dunkley 2003", "title": "Dunkley EJC et al. The Hunter Serotonin Toxicity Criteria, QJM 2003;96:635–642", "edition": "", "offset": 0, "alias": "dunkley2003"},
     {"id": "AUSTIN", "short": "Austin 2023", "title": "Austin Health / Victorian Poisons Information Centre — Serotonin toxicity guideline, 2023", "edition": "", "offset": 0, "alias": "austin2023"},
-    {"id": "ANDH", "short": "ANDH local", "title": "ANDH clinician craft / local practice (not in STG)", "edition": "", "offset": 0}
+    {"id": "ANDH", "short": "ANDH local", "title": "ANDH clinician craft / local practice (not in STG)", "edition": "", "offset": 0},
+    {"id": "UDMI4", "short": "UDMI4 2018", "title": "Thygesen K et al. Fourth Universal Definition of Myocardial Infarction, 2018 (ST-elevation cut-points)", "edition": "2018", "offset": 0},
+    {"id": "rchpert2025", "short": "RCH 2025", "title": "RCH Melbourne Clinical Practice Guideline — Whooping cough (pertussis) (May 2025)", "edition": "2025", "offset": 0}
   ]
 }

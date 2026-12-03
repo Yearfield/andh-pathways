@@ -1,7 +1,7 @@
 // Cross-links and search: ONE catalogue of everything in the app (pathways, hubs, procedures, scales, fluids)
 // plus "related" lookups. Pure functions over data/index.json and data/related.json, so they can be unit-tested (tests/links.test.mjs).
 
-const TYPE_LABEL = { scale: "Scale", score: "Score", grade: "Grade", calculator: "Calculator", range: "Causes", dose: "Dose" };
+const TYPE_LABEL = { scale: "Scale", score: "Score", grade: "Grade", calculator: "Calculator", range: "Reference", dose: "Dose" };
 // population bucket: "ob" | "both" | "paeds" | "adult" (text before the first "(" or ";" only, later clauses are exclusions)
 export const bucket = p => (p = String(p || "").split(/\s*[(;]/, 1)[0], /obstet/i.test(p) ? "ob" : (/adult/i.test(p) && /paed|child/i.test(p)) ? "both"
   : /paed|child|neonat|infant/i.test(p) ? "paeds" : "adult");

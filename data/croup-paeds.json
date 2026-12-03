@@ -1,152 +1,114 @@
 {
  "id": "croup-paeds",
- "short": "Stridor / croup (child)",
- "title": "Stridor — acute viral laryngotracheobronchitis (croup), child",
- "population": "Child 28 days – 12 years with acute stridor; managed in casualty / ward over the first 24 hours",
+ "short": "Croup_Paeds",
+ "title": "Croup (acute viral laryngotracheobronchitis) — child",
+ "population": "Children with acute stridor and barking cough after an URTI (commonest 6 months – 2 years)",
  "hospital": "Albert Nzula District Hospital",
  "level": "District",
- "updated": "2026-10-02",
+ "updated": "2026-12-03",
  "sources": [
   "paedstg2026",
-  "phcstg2026",
-  "imci2022"
+  "phcstg2026"
  ],
- "dagger_note": "† = clinical or local addition, not in the SA guideline",
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
  "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
  "admission": [
   {
-   "n": 0,
-   "title": "Not this pathway — these have their own pathways",
-   "items": [
-    {
-     "t": "Wheeze without stridor → LRTI / bronchiolitis / asthma",
-     "b": 1
-    },
-    {
-     "t": "Sore throat, drooling, no barking cough → Sore throat pathway",
-     "b": 1
-    },
-    {
-     "t": "Neonate < 28 days → discuss / REFER",
-     "d": 1,
-     "b": 1
-    },
-    {
-     "t": "Anaphylaxis with shock → resuscitation protocol",
-     "s": "paedstg2026:1.5",
-     "b": 1
-    }
-   ]
-  },
-  {
    "n": 1,
-   "title": "Croup = previously healthy child with",
+   "title": "Diagnostic criteria",
    "items": [
     {
-     "t": "Barking cough + stridor 1–2 days after a URTI",
+     "t": "Previously healthy child, 1–2 days after an URTI",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Progressive airway obstruction",
-     "s": "paedstg2026:15.31"
-    },
-    {
-     "t": "Mild fever may be present",
-     "s": "paedstg2026:15.31"
-    },
-    {
-     "t": "Commonest age 6 months – 2 years",
-     "s": "paedstg2026:15.30"
-    },
-    {
-     "t": "Stridor becomes SOFTER as obstruction worsens",
+     "t": "Barking cough + stridor (progressive airway obstruction)",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Age ____  Wt ____ kg  SpO₂ ____ % RA",
-     "k": "value"
+     "t": "Mild fever only",
+     "s": "paedstg2026:15.31",
+     "b": 1
+    },
+    {
+     "t": "Stridor gets SOFTER as obstruction worsens",
+     "s": "paedstg2026:15.31",
+     "b": 1
+    },
+    {
+     "t": "Keep child calm on caregiver's lap — do not examine the throat if epiglottitis possible",
+     "s": "paedstg2026:15.29",
+     "d": 1
     }
    ]
   },
   {
    "n": 2,
-   "title": "Severity grade — ADMIT if grade ≥ 2 or any extra sign",
+   "title": "Grade (PAED 15.31 table) — tick",
    "items": [
     {
-     "t": "Grade 1 — inspiratory stridor only",
+     "t": "Grade 1: inspiratory stridor only",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Grade 2 — inspiratory + expiratory stridor (passive expiration)",
+     "t": "Grade 2: inspiratory + expiratory stridor, passive expiration",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Grade 3 — inspiratory + expiratory stridor, active expiration with abdominal muscles, pulsus paradoxus",
+     "t": "Grade 3: insp + exp stridor, ACTIVE expiration (abdominal muscles), pulsus paradoxus",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Grade 4 — cyanosis, apathy, marked retractions, impending apnoea",
+     "t": "Grade 4: cyanosis, apathy, marked retractions, impending apnoea",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Chest indrawing · rapid breathing",
-     "s": "phcstg2026:17.20",
+     "t": "ANY RED FLAG (§9)",
      "b": 1
-    },
-    {
-     "t": "Altered consciousness · unable to drink / feed",
-     "s": "phcstg2026:17.20",
-     "b": 1
-    },
-    {
-     "t": "Uncertain diagnosis",
-     "s": "paedstg2026:15.33"
     }
    ]
   },
   {
    "n": 3,
-   "title": "Road to Health Book (RtHB) / referral letter",
+   "title": "Road to Health booklet",
    "items": [
     {
-     "t": "Immunisations (measles, diphtheria, Hib)",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    },
-    {
-     "t": "Steroid / adrenaline already given (dose, time)",
-     "s": "phcstg2026:17.20",
-     "b": 1
-    },
-    {
-     "t": "Previous episodes (recurrent → papilloma)",
+     "t": "Immunisations — hexavalent (Hib, diphtheria)",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "HIV exposure / status",
-     "d": 1
+     "t": "Measles exposure / rash",
+     "s": "paedstg2026:15.32"
     },
     {
-     "t": "Measles contact",
+     "t": "Previous croup / stridor episodes",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Known allergy",
+     "t": "Prematurity, intubation history",
      "d": 1
     },
     {
-     "t": "Growth curve",
+     "t": "Growth",
      "d": 1
     },
     {
-     "t": "Congenital airway problem",
+     "t": "HIV",
      "d": 1
+    },
+    {
+     "t": "Steroid given already (clinic)",
+     "s": "phcstg2026:17.20"
+    },
+    {
+     "t": "Choking episode",
+     "s": "paedstg2026:15.31"
     }
    ]
   },
@@ -158,43 +120,29 @@
      "h": "Onset"
     },
     {
-     "t": "URTI prodrome 1–2 days",
+     "t": "URTI prodrome vs sudden onset (foreign body)",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Sudden onset, no prodrome (foreign body / angio-oedema)",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    },
-    {
-     "t": "Choking episode while eating / playing",
-     "d": 1
-    },
-    {
-     "h": "Other features"
-    },
-    {
-     "t": "High fever, dysphagia, drooling, sitting forward",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    },
-    {
-     "t": "Measles rash · cold sores (herpes)",
+     "t": "Choking, allergen, swelling (angio-oedema)",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Recurrent obstruction",
+     "h": "Toxicity"
+    },
+    {
+     "t": "High fever, drooling, cannot swallow",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "New food, drug, sting (allergy)",
-     "d": 1
+     "t": "Muffled voice, sits forward",
+     "s": "paedstg2026:15.29"
     },
     {
-     "h": "Feeding"
+     "h": "Function"
     },
     {
-     "t": "Drinking / feeding",
+     "t": "Drinking / feeding, consciousness",
      "s": "phcstg2026:17.20"
     }
    ]
@@ -202,20 +150,26 @@
   {
    "n": 5,
    "title": "Vitals and measurements",
-   "note": "Abnormal = outside age norms (IMCI) or the child's documented baseline",
+   "note": "Abnormal = outside age-appropriate norms or the child's documented baseline",
    "items": [
     {
-     "t": "Fever",
+     "t": "Abnormal HR for age",
      "k": "yn"
     },
     {
-     "t": "Tachycardia for age",
-     "s": "paedstg2026:15.31",
+     "t": "Abnormal RR / respiratory distress for age",
      "k": "yn"
     },
     {
-     "t": "Tachypnoea for age",
-     "s": "phcstg2026:17.20",
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Poor perfusion (cap refill, cold peripheries)",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
      "k": "yn"
     },
     {
@@ -224,44 +178,33 @@
      "k": "yn"
     },
     {
-     "t": "SpO₂ < 90% room air",
-     "s": "imci2022:25",
-     "k": "yn"
-    },
-    {
-     "t": "Cyanosis",
+     "t": "Cyanosis / SpO₂ low",
      "s": "paedstg2026:15.31",
      "k": "yn"
     },
     {
-     "t": "Apathy / drowsy",
-     "s": "paedstg2026:15.31",
-     "k": "yn"
+     "h": "Bedside"
     },
     {
-     "t": "Unable to drink",
-     "s": "phcstg2026:17.20",
-     "k": "yn"
+     "t": "SpO₂ ____ % · weight ____ kg",
+     "d": 1,
+     "k": "sub"
     }
    ]
   },
   {
    "n": 6,
-   "title": "Examination — keep the child calm",
+   "title": "Examination (minimal handling)",
    "items": [
     {
      "h": "Airway"
     },
     {
-     "t": "Inspiratory stridor",
+     "t": "Stridor: inspiratory / expiratory",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Expiratory stridor",
-     "s": "paedstg2026:15.31"
-    },
-    {
-     "t": "Active expiration (abdominal)",
+     "t": "Active expiration",
      "s": "paedstg2026:15.31"
     },
     {
@@ -269,63 +212,58 @@
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Marked retractions",
+     "h": "Other dx"
+    },
+    {
+     "t": "Membrane in throat (diphtheria)",
      "s": "paedstg2026:15.31"
     },
     {
-     "h": "Mouth and skin"
-    },
-    {
-     "t": "Drooling (epiglottitis)",
+     "t": "Drooling, toxic (epiglottitis)",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Membrane (diphtheria)",
+     "t": "Urticaria / lip swelling",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Cold sores / measles rash",
+     "h": "Systemic"
+    },
+    {
+     "t": "Measles rash, herpes lesions",
      "s": "paedstg2026:15.32"
     },
     {
-     "t": "Urticaria, lip / face swelling",
-     "d": 1
+     "t": "Hydration",
+     "s": "paedstg2026:15.31"
     },
     {
-     "h": "Chest"
-    },
-    {
-     "t": "Crackles / wheeze (pneumonia)",
-     "d": 1
+     "t": "Extra findings: ________",
+     "k": "value"
     }
    ]
   },
   {
    "n": 7,
-   "title": "Croup grade now — re-grade after every neb",
+   "title": "Immediate treatment by grade",
    "items": [
     {
-     "t": "Grade: 1 · 2 · 3 · 4 (circle)   Time ____",
-     "b": 1,
-     "k": "value"
-    },
-    {
-     "t": "Grade 1: steroid only",
+     "t": "ALL: prednisone 2 mg/kg PO once (or dexamethasone 0.5 mg/kg IV/IM once)",
      "s": "paedstg2026:15.32",
      "b": 1
     },
     {
-     "t": "Grade 2: steroid + adrenaline neb",
+     "t": "Grade ≥ 2: nebulised adrenaline 1:1000 1 mL + NaCl 1 mL with O₂, every 15–30 min",
      "s": "paedstg2026:15.32",
      "b": 1
     },
     {
-     "t": "Grade 3: as grade 2; no improvement in 1 h → intubate, REFER",
+     "t": "Grade 3 no better in 1 h or grade 4 → intubate (bag-mask if unable) → REFER",
      "s": "paedstg2026:15.32",
      "b": 1
     },
     {
-     "t": "Grade 4: intubate / bag-mask, REFER urgently",
+     "t": "Measles or herpes → no steroid",
      "s": "paedstg2026:15.32",
      "b": 1
     }
@@ -333,26 +271,27 @@
   },
   {
    "n": 8,
-   "title": "Pulse oximetry — no blood gas",
+   "title": "Work-up",
    "items": [
     {
-     "t": "SpO₂ ____ % on ____ L/min O₂",
-     "b": 1,
-     "k": "value"
-    },
-    {
-     "t": "O₂ to keep SpO₂ 93–95%",
-     "s": "phcstg2026:17.20",
-     "b": 1
-    },
-    {
-     "t": "Do NOT do ABG — clinical grade is more reliable",
+     "t": "Clinical — no ABG",
      "s": "paedstg2026:15.31",
      "b": 1
     },
     {
-     "t": "Falling SpO₂ = late sign",
-     "d": 1
+     "t": "No neck X-ray if epiglottitis possible",
+     "s": "paedstg2026:15.29",
+     "b": 1
+    },
+    {
+     "t": "Throat swab if membrane (diphtheria)",
+     "s": "paedstg2026:8.9",
+     "b": 1
+    },
+    {
+     "t": "HGT if not drinking",
+     "d": 1,
+     "b": 1
     }
    ]
   },
@@ -361,27 +300,39 @@
    "title": "Red flags to rule out on arrival",
    "items": [
     {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
      "t": "Epiglottitis",
-     "s": "paedstg2026:15.31",
-     "b": 1
+     "s": "paedstg2026:15.29"
     },
     {
-     "t": "Bacterial tracheitis",
-     "s": "paedstg2026:17.4",
-     "b": 1
-    },
-    {
-     "t": "Foreign body",
-     "s": "paedstg2026:15.31",
-     "b": 1
+     "t": "Foreign body (sudden)",
+     "s": "paedstg2026:15.31"
     },
     {
      "t": "Angio-oedema / anaphylaxis",
-     "s": "paedstg2026:15.31",
-     "b": 1
+     "s": "paedstg2026:15.31"
     },
     {
-     "t": "Diphtheria",
+     "t": "Diphtheria (membrane)",
+     "s": "paedstg2026:15.31"
+    },
+    {
+     "t": "Bacterial tracheitis",
      "s": "paedstg2026:15.31"
     },
     {
@@ -389,453 +340,117 @@
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Grade 4 obstruction",
-     "s": "paedstg2026:15.31"
-    },
-    {
-     "t": "Measles / herpes (no steroid)",
-     "s": "paedstg2026:15.32"
-    },
-    {
      "t": "Recurrent (papilloma)",
      "s": "paedstg2026:15.31"
     },
     {
-     "t": "Pneumonia co-infection",
-     "s": "paedstg2026:17.4"
-    },
-    {
-     "t": "Exhaustion / soft stridor",
+     "t": "Soft stridor + exhaustion",
      "s": "paedstg2026:15.31"
-    },
-    {
-     "t": "Unable to drink",
-     "s": "phcstg2026:17.20"
     }
    ]
   }
  ],
  "decision": [
   {
-   "t": "10. Grade 3 not improving in 1 h, grade 4, intubated, epiglottitis, tracheitis, foreign body or uncertain diagnosis → REFER",
-   "s": "paedstg2026:15.33"
+   "t": "10. Diagnosis = GRADE 3 not improving in 1 h, GRADE 4, epiglottitis, foreign body or uncertain diagnosis → airway → REFER (intubated if possible)",
+   "s": "paedstg2026:15.33",
+   "b": 1
   },
   {
-   "t": "11. Grade 1 → steroid, observe · Grade 2 → ADMIT: steroid + adrenaline nebs on the hourly chart",
-   "s": "paedstg2026:15.32"
-  }
- ],
- "differentials": [
-  {
-   "dx": "Epiglottitis",
-   "branch": "If epiglottitis / tracheitis",
-   "features": [
-    {
-     "t": "High fever, dysphagia, drooling, muffled voice, sits upright head forward, mouth open",
-     "s": "paedstg2026:15.29"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Clinical — do not examine throat, no X-ray",
-     "s": "paedstg2026:15.29",
-     "b": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Secure the airway BEFORE IV line or bloods; prepare BVM, ETT, needle cricothyroidotomy",
-     "s": "paedstg2026:15.30",
-     "b": 1
-    },
-    {
-     "t": "Ceftriaxone 50 mg/kg IV once daily × 7 d once airway secure",
-     "s": "paedstg2026:15.30",
-     "b": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — all, once airway secured",
-     "s": "paedstg2026:15.30",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Bacterial tracheitis",
-   "branch": "If epiglottitis / tracheitis",
-   "features": [
-    {
-     "t": "Toxic, insidious onset, brassy cough, neck pain, dysphagia, NO drooling; poor response to adrenaline",
-     "s": "paedstg2026:17.4"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Lateral neck X-ray: hazy tracheal air column · blood culture",
-     "s": "paedstg2026:17.4",
-     "b": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Ceftriaxone 80 mg/kg IV once daily",
-     "s": "paedstg2026:17.4",
-     "b": 1
-    },
-    {
-     "t": "Paracetamol 15 mg/kg/dose PO 6-hourly as needed",
-     "s": "paedstg2026:17.3"
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — if intubation needed",
-     "s": "paedstg2026:17.4",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Foreign body aspiration",
-   "features": [
-    {
-     "t": "Sudden onset, no prodrome, otherwise healthy",
-     "s": "phcstg2026:17.19"
-    },
-    {
-     "t": "Choking episode",
-     "d": 1
-    }
-   ],
-   "confirm": [
-    {
-     "t": "CXR / lateral neck X-ray (may be normal)",
-     "d": 1,
-     "b": 1
-    },
-    {
-     "t": "REFER for bronchoscopy",
-     "d": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Keep calm; O₂; do not attempt blind finger sweep",
-     "d": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — suspected foreign body",
-     "s": "phcstg2026:17.20",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Angio-oedema / anaphylaxis",
-   "features": [
-    {
-     "t": "Acute onset without prodrome; swelling, urticaria",
-     "s": "paedstg2026:15.31"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Clinical",
-     "d": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Adrenaline 1:1000 IM 0.01 mL/kg (10 mcg/kg), max 0.5 mL, repeat every 5 min as needed",
-     "s": "paedstg2026:1.5",
-     "b": 1
-    },
-    {
-     "t": "Grade ≥ 2: adrenaline 1:1000 1 mL + NaCl 0.9% 1 mL nebulised with O₂",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "If airway not controlled",
-     "d": 1
-    }
-   ]
-  },
-  {
-   "dx": "Diphtheria",
-   "features": [
-    {
-     "t": "Incomplete immunisation + membrane in the upper airway",
-     "s": "paedstg2026:15.31"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Nose / throat swab + membrane culture — tell the lab 'suspected diphtheria'",
-     "s": "paedstg2026:8.10",
-     "b": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "N95 mask; isolate; notify (NICD 082 883 9920)",
-     "s": "paedstg2026:8.9",
-     "b": 1
-    },
-    {
-     "t": "Unable to swallow: benzylpenicillin 50 000 units/kg IV 6-hourly · able: phenoxymethylpenicillin 15 mg/kg PO 6-hourly (max 500 mg); 14 d total",
-     "s": "paedstg2026:8.10",
-     "b": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — all (antitoxin)",
-     "s": "paedstg2026:8.11",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Retropharyngeal abscess",
-   "features": [
-    {
-     "t": "Fever, dysphagia, drooling, neck extension / torticollis, midline posterior pharyngeal swelling; stridor if severe",
-     "s": "paedstg2026:17.1"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Lateral neck X-ray (prevertebral space widened, air, loss of lordosis) · blood culture",
-     "s": "paedstg2026:17.1",
-     "b": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Amoxicillin/clavulanic acid 25 mg/kg/dose IV 8-hourly (caution > 15 mg/kg/day clavulanate)",
-     "s": "paedstg2026:6.7",
-     "b": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — all (ENT drainage)",
-     "s": "paedstg2026:17.2",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Viral croup",
-   "branch": "0 min",
-   "features": [
-    {
-     "t": "Barking cough + stridor after URTI prodrome, mild fever",
-     "s": "paedstg2026:15.31"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "Clinical grade 1–4",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Prednisone 2 mg/kg PO single dose (max < 2 y 20 mg · 2–5 y 30 mg · 6–12 y 40 mg)",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "Grade ≥ 2: adrenaline 1:1000 1 mL + NaCl 0.9% 1 mL nebulised with O₂",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "If grade 3 not improving in 1 h, or grade 4",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "dx": "Laryngeal papilloma",
-   "features": [
-    {
-     "t": "Recurrent upper airway obstruction, hoarse voice",
-     "s": "paedstg2026:15.31"
-    }
-   ],
-   "confirm": [
-    {
-     "t": "REFER for laryngoscopy",
-     "d": 1
-    }
-   ],
-   "manage": [
-    {
-     "t": "Treat the acute episode as croup",
-     "d": 1
-    }
-   ],
-   "refer": [
-    {
-     "t": "Y — elective ENT",
-     "d": 1
-    }
-   ]
+   "t": "11. ADMIT grade 2–3 responding (high care) / observe grade 1 — steroid, adrenaline nebs; continue on the croup chart",
+   "s": "paedstg2026:15.31",
+   "b": 1
   }
  ],
  "chart": {
   "unit": "Time",
-  "phase_note": "Steroid for all grades · adrenaline nebs for grade ≥ 2 · re-grade after every neb · no ABG · branch rows only if needed",
+  "phase_note": "Steroid once · adrenaline nebs to grade · reassess every 15–30 min · intubate + refer if grade 3 not improving at 1 h or grade 4",
   "columns": {
-   "feed": "O₂, fluids & care",
-   "tests": "Monitoring & tests",
-   "treatment": "Treatment & actions"
+   "feed": "Fluids & position",
+   "tests": "Grade / obs",
+   "treatment": "Treatment"
   },
   "standing": [
    {
-    "t": "Croup grade, SpO₂, heart rate, RR: before and 15–30 min after each adrenaline neb, then hourly × 4 h, then 2-hourly",
+    "t": "SpO₂, HR, RR and grade every 15–30 min on nebs",
+    "s": "paedstg2026:15.31",
+    "b": 1
+   },
+   {
+    "t": "Child on caregiver's lap; minimal handling",
     "d": 1,
     "b": 1
    },
    {
-    "t": "O₂ to keep SpO₂ 93–95%",
+    "t": "Oral fluids if able to swallow",
     "s": "phcstg2026:17.20",
     "b": 1
    },
    {
-    "t": "Keep calm on caregiver's lap; avoid distressing procedures",
-    "s": "phcstg2026:17.20"
+    "t": "Bag-mask, suction, intubation kit at bedside",
+    "s": "paedstg2026:15.32",
+    "b": 1
    },
    {
-    "t": "Oral fluids if swallowing; record intake and urine",
-    "s": "phcstg2026:17.20"
-   },
-   {
-    "t": "No arterial blood gas — grade clinically",
-    "s": "paedstg2026:15.31"
+    "t": "Record on the nursing record",
+    "k": "info"
    }
   ],
   "rows": [
    {
     "label": "0 min",
     "phase": "Arrival",
-    "lead": "Keep the child calm on the caregiver's lap. Grade the obstruction, then treat. Check the letter for steroid or adrenaline already given.",
+    "lead": "Grade the stridor, give the steroid, start adrenaline if grade ≥ 2.",
     "feed": [
      {
-      "t": "O₂ to keep SpO₂ 93–95%",
-      "s": "phcstg2026:17.20",
-      "b": 1
-     },
-     {
-      "t": "Nebulise with O₂ (6–8 L/min)",
-      "s": "phcstg2026:17.20"
-     },
-     {
-      "t": "Oral fluids if able to swallow",
-      "s": "phcstg2026:17.20"
+      "t": "Sit upright, calm",
+      "d": 1
      }
     ],
     "tests": [
      {
-      "t": "SpO₂, heart rate, RR",
+      "t": "Grade ____ · SpO₂ ____",
       "s": "paedstg2026:15.31",
-      "b": 1
-     },
-     {
-      "t": "No ABG; no bloods unless intubation planned",
-      "s": "paedstg2026:15.31",
-      "b": 1
-     },
-     {
-      "t": "Glucose if not drinking",
-      "d": 1,
       "b": 1
      }
     ],
     "treatment": [
      {
-      "h": "All grades — steroid"
-     },
-     {
-      "t": "Prednisone 2 mg/kg PO single dose (max < 2 y 20 mg · 2–5 y 30 mg · 6–12 y 40 mg)",
+      "t": "Prednisone 2 mg/kg PO once (max 20 mg < 2 y · 30 mg 2–5 y · 40 mg 6–12 y)",
       "s": "paedstg2026:15.32",
       "b": 1
      },
      {
-      "t": "OR dexamethasone 0.5 mg/kg IV / IM single dose",
+      "t": "OR dexamethasone 0.5 mg/kg IV/IM once",
       "s": "paedstg2026:15.32",
       "b": 1
      },
      {
-      "t": "Avoid steroids in measles or herpes infection",
-      "s": "paedstg2026:15.32"
-     },
-     {
-      "h": "Grade ≥ 2"
-     },
-     {
-      "t": "Grade ≥ 2: adrenaline 1:1000 1 mL + NaCl 0.9% 1 mL nebulised with O₂",
+      "t": "Grade ≥ 2: adrenaline 1:1000 1 mL + NaCl 0.9% 1 mL neb with O₂",
       "s": "paedstg2026:15.32",
       "b": 1
-     },
-     {
-      "t": "Repeat every 15–30 min until expiratory stridor is abolished",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     },
-     {
-      "h": "Grade 4"
-     },
-     {
-      "t": "Intubate / bag-mask; REFER urgently",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     },
-     {
-      "h": "Fever"
-     },
-     {
-      "t": "Paracetamol 15 mg/kg/dose PO 6-hourly as needed",
-      "s": "paedstg2026:17.3"
      }
     ]
    },
    {
     "label": "15–30 min",
-    "phase": "First re-grade",
+    "phase": "Reassess",
     "feed": [
      {
-      "t": "—"
+      "t": "—",
+      "k": "info"
      }
     ],
     "tests": [
      {
-      "t": "Re-grade, SpO₂, HR, RR",
-      "s": "paedstg2026:15.31",
+      "t": "Expiratory stridor gone?",
+      "s": "paedstg2026:15.32",
       "b": 1
      }
     ],
     "treatment": [
      {
-      "t": "Expiratory stridor still present: repeat adrenaline neb",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     },
-     {
-      "t": "Worse / grade 4: intubate, REFER",
+      "t": "Repeat adrenaline neb every 15–30 min until expiratory obstruction abolished",
       "s": "paedstg2026:15.32",
       "b": 1
      }
@@ -843,128 +458,142 @@
    },
    {
     "label": "1 h",
-    "phase": "Decision",
+    "phase": "Decide",
     "feed": [
      {
-      "t": "—"
+      "t": "—",
+      "k": "info"
      }
     ],
     "tests": [
      {
-      "t": "Re-grade",
-      "s": "paedstg2026:15.31",
+      "t": "Grade 3 still?",
+      "s": "paedstg2026:15.32",
       "b": 1
      }
     ],
     "treatment": [
      {
-      "t": "Grade 3 not improving within 1 h of adrenaline: intubate (preferably under GA), REFER",
+      "t": "Grade 3 no improvement → intubate (preferably under GA) → REFER",
       "s": "paedstg2026:15.32",
       "b": 1
      },
      {
-      "t": "Improving: reduce the frequency of nebs with time",
-      "s": "paedstg2026:15.32"
-     },
-     {
-      "t": "Grade 1 after steroid, drinking: observe; plan discharge",
-      "d": 1
+      "t": "Improving → space nebs out",
+      "s": "paedstg2026:15.32",
+      "b": 1
      }
     ]
    },
    {
-    "label": "2 h",
-    "phase": "Observe",
+    "label": "2–12 h",
+    "phase": "Ward",
     "feed": [
      {
-      "t": "Oral fluids",
+      "t": "Oral fluids; IV if unable to drink",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Hourly obs; stridor at rest?",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Nebs only if expiratory stridor returns",
+      "s": "paedstg2026:15.32",
+      "b": 1
+     },
+     {
+      "t": "Stridor at rest returns → re-grade, restart nebs",
+      "s": "paedstg2026:15.32"
+     }
+    ]
+   },
+   {
+    "label": "24 h",
+    "phase": "Discharge?",
+    "feed": [
+     {
+      "t": "Drinking well",
       "s": "phcstg2026:17.20"
      }
     ],
     "tests": [
      {
-      "t": "Re-grade hourly",
+      "t": "No stridor at rest",
       "d": 1
      }
     ],
     "treatment": [
      {
-      "t": "Observe ≥ 2 h after the last adrenaline neb for rebound",
-      "d": 1,
+      "t": "Prednisone daily to complete 5 days (PAED)",
+      "s": "paedstg2026:15.32",
       "b": 1
      },
      {
-      "t": "Stridor returns: repeat adrenaline neb",
-      "s": "paedstg2026:15.32"
+      "t": "Discharge criteria (side 2)",
+      "k": "info"
      }
     ]
    },
    {
-    "label": "If not responding",
-    "phase": "Grade 3–4",
-    "feed": [
-     {
-      "t": "100% warm humidified O₂",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     }
-    ],
-    "tests": [
-     {
-      "t": "Prepare intubation (smaller tube than usual)",
-      "d": 1,
-      "b": 1
-     }
-    ],
-    "treatment": [
-     {
-      "t": "Grade 3 not improving within 1 h of adrenaline: intubate (preferably under GA), REFER",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     },
-     {
-      "t": "Grade 4: continue steroid + adrenaline neb with 100% warm humidified O₂; intubate; if unable, bag-mask and REFER urgently",
-      "s": "paedstg2026:15.32",
-      "b": 1
-     },
-     {
-      "t": "Intubated children → ICU (REFER)",
-      "s": "paedstg2026:15.33",
-      "b": 1
-     }
-    ]
-   },
-   {
-    "label": "If epiglottitis / tracheitis",
+    "label": "If grade 4",
     "phase": "Branch",
     "feed": [
      {
-      "t": "Sitting up with caregiver; do not lie down",
-      "s": "paedstg2026:15.30",
-      "b": 1
+      "t": "NPO",
+      "d": 1
      }
     ],
     "tests": [
      {
-      "t": "Bloods and swabs only once airway is secure",
-      "s": "paedstg2026:15.30",
+      "t": "SpO₂ continuous",
+      "d": 1,
       "b": 1
      }
     ],
     "treatment": [
      {
-      "t": "Ceftriaxone 50 mg/kg IV once daily × 7 d once airway secure",
-      "s": "paedstg2026:15.30",
+      "t": "Adrenaline neb with 100% warm humidified O₂; continue steroid",
+      "s": "paedstg2026:15.32",
       "b": 1
      },
      {
-      "t": "Ceftriaxone 80 mg/kg IV once daily",
-      "s": "paedstg2026:17.4",
+      "t": "Emergency intubation; if unable, bag-mask ventilate → REFER urgently",
+      "s": "paedstg2026:15.32",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If epiglottitis / FB",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Do not lie down; no throat exam",
+      "s": "paedstg2026:15.29",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "No X-ray, no IV before airway",
+      "s": "paedstg2026:15.29",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Epiglottitis: ceftriaxone 50 mg/kg IV daily (PHC: 80 mg/kg IM once) → REFER all",
+      "s": "paedstg2026:15.29",
       "b": 1
      },
      {
-      "t": "REFER all once airway secured; transport sitting up; inform receiving hospital",
-      "s": "paedstg2026:15.30",
+      "t": "Foreign body → REFER",
+      "s": "phcstg2026:17.20",
       "b": 1
      }
     ]
@@ -974,78 +603,25 @@
     "phase": "Branch",
     "feed": [
      {
-      "t": "—"
+      "t": "—",
+      "k": "info"
      }
     ],
     "tests": [
      {
-      "t": "Blood culture if bacterial suspected",
-      "d": 1,
-      "b": 1
+      "t": "Toxic, high fever, purulent secretions",
+      "s": "paedstg2026:15.31"
      }
     ],
     "treatment": [
      {
-      "t": "Suspected herpes: aciclovir 10–15 mg/kg IV 8-hourly × 5–7 d",
-      "s": "paedstg2026:15.32"
-     },
-     {
-      "t": "Suspected bacterial infection: amoxicillin/clavulanic acid 25 mg/kg/dose IV 8-hourly",
-      "s": "paedstg2026:6.7"
-     },
-     {
-      "t": "No steroid if herpes or measles",
+      "t": "Herpes: aciclovir IV 10–15 mg/kg 8-hourly × 5–7 d (no steroid)",
       "s": "paedstg2026:15.32",
       "b": 1
-     }
-    ]
-   },
-   {
-    "label": "4–12 h",
-    "phase": "Ward",
-    "feed": [
-     {
-      "t": "Wean O₂ when SpO₂ stays 93–95% in air",
-      "d": 1
-     }
-    ],
-    "tests": [
-     {
-      "t": "Re-grade 2-hourly",
-      "d": 1
-     }
-    ],
-    "treatment": [
-     {
-      "t": "Grade 2 persisting: continue nebs, reduce frequency as improving",
-      "s": "paedstg2026:15.32"
      },
      {
-      "t": "Needing nebs every 15–30 min after 4 h → discuss / REFER",
-      "d": 1,
-      "b": 1
-     }
-    ]
-   },
-   {
-    "label": "12–24 h",
-    "phase": "Discharge?",
-    "feed": [
-     {
-      "t": "Drinking well",
-      "d": 1
-     }
-    ],
-    "tests": [
-     {
-      "t": "Re-grade",
-      "d": 1
-     }
-    ],
-    "treatment": [
-     {
-      "t": "No stridor at rest and ≥ 4 h since last neb → discharge (criteria below)",
-      "d": 1,
+      "t": "Bacterial: amoxicillin/clavulanate IV 25 mg/kg",
+      "s": "paedstg2026:15.32",
       "b": 1
      }
     ]
@@ -1054,139 +630,81 @@
  },
  "boxes": [
   {
-   "title": "Steroid · adrenaline",
+   "title": "Doses",
    "items": [
     {
-     "h": "Steroid — all grades"
-    },
-    {
-     "t": "Prednisone 2 mg/kg PO single dose (max < 2 y 20 mg · 2–5 y 30 mg · 6–12 y 40 mg)",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "OR dexamethasone 0.5 mg/kg IV / IM single dose",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "Avoid steroids in measles or herpes infection",
+     "t": "Prednisone 2 mg/kg once, max 20 / 30 / 40 mg by age, 5 d (PAED)",
      "s": "paedstg2026:15.32"
     },
     {
-     "h": "Adrenaline — grade ≥ 2"
-    },
-    {
-     "t": "Grade ≥ 2: adrenaline 1:1000 1 mL + NaCl 0.9% 1 mL nebulised with O₂",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "Repeat every 15–30 min until expiratory stridor is abolished",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "Improving: reduce the frequency of nebs with time",
-     "s": "paedstg2026:15.32"
-    }
-   ]
-  },
-  {
-   "title": "Not responding · other causes",
-   "items": [
-    {
-     "t": "Grade 3 not improving within 1 h of adrenaline: intubate (preferably under GA), REFER",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "t": "Grade 4: continue steroid + adrenaline neb with 100% warm humidified O₂; intubate; if unable, bag-mask and REFER urgently",
-     "s": "paedstg2026:15.32",
-     "b": 1
-    },
-    {
-     "h": "Other"
-    },
-    {
-     "t": "Suspected herpes: aciclovir 10–15 mg/kg IV 8-hourly × 5–7 d",
+     "t": "Dexamethasone 0.5 mg/kg IV/IM once",
      "s": "paedstg2026:15.32"
     },
     {
-     "t": "Suspected bacterial infection: amoxicillin/clavulanic acid 25 mg/kg/dose IV 8-hourly",
-     "s": "paedstg2026:6.7"
+     "t": "Adrenaline 1:1000 1 mL + NaCl 1 mL neb every 15–30 min",
+     "s": "paedstg2026:15.32"
     },
     {
-     "t": "Ceftriaxone 80 mg/kg IV once daily",
-     "s": "paedstg2026:17.4",
-     "b": 1
-    },
-    {
-     "t": "Ceftriaxone 50 mg/kg IV once daily × 7 d once airway secure",
-     "s": "paedstg2026:15.30",
-     "b": 1
-    }
-   ]
-  },
-  {
-   "title": "Stop · escalate · REFER",
-   "items": [
-    {
-     "h": "Call the doctor"
-    },
-    {
-     "t": "Stridor softer but child more tired",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    },
-    {
-     "t": "Cyanosis, apathy, marked retractions",
-     "s": "paedstg2026:15.31",
-     "b": 1
-    },
-    {
-     "t": "SpO₂ below 93% on O₂",
+     "t": "Transfer neb: 2 mL + 2 mL, O₂ 6–8 L/min, every 15 min (PHC)",
      "s": "phcstg2026:17.20"
     },
     {
-     "t": "Drooling, high fever, cannot swallow",
-     "s": "paedstg2026:15.31"
+     "t": "O₂ during transfer: SpO₂ 93–95%",
+     "s": "phcstg2026:17.20"
+    }
+   ]
+  },
+  {
+   "title": "Discrepancies",
+   "items": [
+    {
+     "t": "Prednisone: PAED 2 mg/kg (age caps, 5 d) vs PHC 1–2 mg/kg single dose",
+     "s": "phcstg2026:17.19"
     },
     {
-     "h": "REFER"
+     "t": "Adrenaline neb: 1 mL + 1 mL (PAED / PHC table) vs 2 mL + 2 mL (PHC awaiting transfer)",
+     "s": "phcstg2026:17.20"
     },
     {
-     "t": "Grade 3 not improving in 1 h · grade 4 · intubated",
+     "t": "Epiglottitis ceftriaxone: 50 mg/kg IV daily (PAED) vs 80 mg/kg IM once (PHC)",
+     "s": "paedstg2026:15.29"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Grade 3 no better at 1 h → intubate + REFER",
+     "s": "paedstg2026:15.32",
+     "b": 1
+    },
+    {
+     "t": "Grade 4 → intubate + REFER",
      "s": "paedstg2026:15.33",
      "b": 1
     },
     {
-     "t": "Uncertain diagnosis · foreign body · epiglottitis",
+     "t": "Uncertain diagnosis → REFER",
      "s": "paedstg2026:15.33",
      "b": 1
     },
     {
-     "t": "SpO₂ 93–95% during transfer; continue nebs",
+     "t": "Not drinking, altered consciousness → urgent referral",
      "s": "phcstg2026:17.20"
     }
    ]
   }
  ],
  "discharge": {
-  "title": "Discharge criteria — all six must be met",
+  "title": "Discharge criteria — all must be met",
   "items": [
    {
     "t": "No stridor at rest",
-    "d": 1,
-    "b": 1
+    "d": 1
    },
    {
-    "t": "≥ 4 h since last adrenaline neb",
-    "d": 1,
-    "b": 1
-   },
-   {
-    "t": "SpO₂ ≥ 93% in room air",
+    "t": "No adrenaline neb for ≥ 4 h",
     "d": 1
    },
    {
@@ -1194,12 +712,24 @@
     "s": "phcstg2026:17.20"
    },
    {
-    "t": "Steroid given (dose, time on letter)",
+    "t": "SpO₂ normal for child in air",
+    "d": 1
+   },
+   {
+    "t": "Steroid course supplied",
     "s": "paedstg2026:15.32"
    },
    {
-    "t": "Caregiver knows to return if stridor at rest",
+    "t": "Caregiver can return quickly",
     "d": 1
+   },
+   {
+    "t": "Return: noisy breathing at rest, indrawing, drooling, blue",
+    "d": 1
+   },
+   {
+    "t": "Grade 1 → non-urgent review",
+    "s": "phcstg2026:17.21"
    }
   ]
  },
@@ -1207,92 +737,86 @@
   "title": "Follow up",
   "items": [
    {
-    "t": "PHC review in 1–2 days",
+    "t": "Clinic in 1–2 days if discharged",
     "d": 1
    },
    {
-    "t": "Return at once: stridor at rest, indrawing, not drinking, drowsy",
-    "s": "phcstg2026:17.20",
-    "b": 1
-   },
-   {
-    "t": "Recurrent croup → ENT referral (papilloma)",
+    "t": "Recurrent croup → refer (papilloma)",
     "s": "paedstg2026:15.31"
    },
    {
-    "t": "Catch-up immunisations (measles, diphtheria, Hib)",
+    "t": "Catch up EPI",
     "d": 1
    }
   ]
  },
  "nursing": {
-  "title": "24-hour croup observation record — grade, SpO₂ and adrenaline nebs",
-  "period": "one sheet per 24 hours; 15-minute rows in the first hour, then widening",
+  "title": "Croup observation record — 15-minute rows (6 h per sheet)",
+  "period": "6 hours: 15-min rows for 2 h, then 30-min",
   "params": [
    {
-    "h": "Grade and oxygen",
+    "h": "Grade",
     "items": [
      {
-      "t": "Croup grade, SpO₂, heart rate, RR: before and 15–30 min after each adrenaline neb, then hourly × 4 h, then 2-hourly",
-      "d": 1,
-      "b": 1
-     },
-     {
-      "t": "O₂ to keep SpO₂ 93–95%",
-      "s": "phcstg2026:17.20",
-      "b": 1
-     }
-    ]
-   },
-   {
-    "h": "Comfort · fluids",
-    "items": [
-     {
-      "t": "Keep calm on caregiver's lap; avoid distressing procedures",
-      "s": "phcstg2026:17.20"
-     },
-     {
-      "t": "Oral fluids if swallowing; record intake and urine",
-      "s": "phcstg2026:17.20"
-     }
-    ]
-   },
-   {
-    "h": "Note",
-    "items": [
-     {
-      "t": "No arterial blood gas — grade clinically",
+      "t": "1–4 (stridor insp / exp, active expiration)",
       "s": "paedstg2026:15.31"
+     }
+    ]
+   },
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "SpO₂, HR, RR",
+      "s": "paedstg2026:15.31"
+     }
+    ]
+   },
+   {
+    "h": "Nebs",
+    "items": [
+     {
+      "t": "Adrenaline neb time",
+      "s": "paedstg2026:15.32"
+     }
+    ]
+   },
+   {
+    "h": "Child",
+    "items": [
+     {
+      "t": "Colour, alertness, drinking",
+      "s": "phcstg2026:17.20"
      }
     ]
    }
   ],
   "call": [
    {
-    "t": "grade rises or stridor at rest returns",
+    "t": "Grade worsening or cyanosis",
     "s": "paedstg2026:15.31",
     "b": 1
    },
    {
-    "t": "stridor softer but child more tired, cyanosis, apathy",
+    "t": "Drowsy / apathetic",
     "s": "paedstg2026:15.31",
     "b": 1
    },
    {
-    "t": "SpO₂ below 93% on O₂",
-    "s": "phcstg2026:17.20",
+    "t": "Stridor softer but working harder",
+    "s": "paedstg2026:15.31",
     "b": 1
    },
    {
-    "t": "drooling or cannot swallow",
+    "t": "Drooling / cannot swallow",
     "s": "paedstg2026:15.31"
    }
   ],
   "totals": [
-   "Adrenaline nebs (n)",
-   "Time of last neb",
-   "Steroid dose / time",
-   "Oral intake (mL)"
+   "Adrenaline nebs",
+   "Highest grade",
+   "Oral fluid (mL)",
+   "O₂ (L/min)"
   ]
  }
 }

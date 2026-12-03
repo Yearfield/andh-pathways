@@ -1,0 +1,858 @@
+{
+ "id": "pertussis-paeds",
+ "short": "Pertussis_Paeds",
+ "title": "Pertussis (whooping cough) — infant / child",
+ "population": "Infants and children with suspected or confirmed pertussis; infants < 6 months are the main admissions. Household contacts on the same set",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-03",
+ "sources": [
+  "paedstg2026",
+  "phcstg2026",
+  "rchpert2025"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 1,
+   "title": "Diagnostic criteria — suspect if",
+   "items": [
+    {
+     "t": "Paroxysmal cough ± inspiratory whoop (whoop absent in young infants)",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Post-tussive vomiting; subconjunctival haemorrhages",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Young infant: apnoea / cyanosis instead of whoop",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Treat suspected cases before confirmation — PCR nasopharyngeal aspirate",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Cough started ____ (date) · phase ☐ catarrhal ☐ paroxysmal ☐ convalescent",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Admit = any one of",
+   "items": [
+    {
+     "t": "Infant < 6 months",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Apnoea or cyanosis, with or without cough",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Hypoxia / respiratory distress",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Unable to feed",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pneumonia, seizures, encephalopathy",
+     "s": "paedstg2026:8.30",
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Road to Health booklet",
+   "items": [
+    {
+     "t": "Hexavalent doses: 6 / 10 / 14 wk, 18 mo",
+     "s": "phcstg2026:13.3"
+    },
+    {
+     "t": "Mother Tdap in pregnancy (26–34 wk)",
+     "s": "phcstg2026:13.7"
+    },
+    {
+     "t": "GA, birth weight",
+     "d": 1
+    },
+    {
+     "t": "Growth curve",
+     "d": 1
+    },
+    {
+     "t": "HIV exposure / status",
+     "d": 1
+    },
+    {
+     "t": "Sick household contacts (cough)",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Infant < 6 mo or pregnant woman at home",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Previous admissions",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Cough"
+    },
+    {
+     "t": "Duration, paroxysms per day",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Whoop, vomiting after cough",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "h": "Danger"
+    },
+    {
+     "t": "Blue spells, apnoea, colour change",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Convulsions, drowsiness",
+     "s": "paedstg2026:8.30"
+    },
+    {
+     "h": "Feeding"
+    },
+    {
+     "t": "Volume, vomiting, wet nappies",
+     "s": "paedstg2026:8.29"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside age-appropriate norms or the child's documented baseline",
+   "items": [
+    {
+     "t": "Abnormal HR for age",
+     "k": "yn"
+    },
+    {
+     "t": "Abnormal RR / respiratory distress for age",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Poor perfusion (cap refill, cold peripheries)",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Hypoxic (SpO₂ low) → oxygen",
+     "s": "paedstg2026:8.29",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "SpO₂ ____ % · HGT ____",
+     "d": 1,
+     "k": "sub"
+    },
+    {
+     "t": "Weight ____ kg",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Respiratory"
+    },
+    {
+     "t": "Observe a paroxysm: colour, SpO₂, HR",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Chest signs (pneumonia)",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "h": "Complications"
+    },
+    {
+     "t": "Subconjunctival haemorrhage",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Hernia, rib pain, pneumothorax",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "h": "Neuro"
+    },
+    {
+     "t": "Seizures, encephalopathy",
+     "s": "paedstg2026:8.30"
+    },
+    {
+     "t": "Dehydration",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ____________________",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Severity now",
+   "items": [
+    {
+     "t": "Apnoea / bradycardia / cyanosis with paroxysms ☐ Y ☐ N · SpO₂ ____",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "k": "value"
+    },
+    {
+     "t": "Hypoxic → oxygen 1–2 L/min nasal prongs",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Apnoea or respiratory failure → bag-mask, respiratory support, REFER",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "Notify (NMC) and start contact tracing today",
+     "s": "paedstg2026:xlv",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "PCR nasopharyngeal aspirate",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "FBC (lymphocytosis — often absent in infants)",
+     "s": "paedstg2026:8.29",
+     "b": 1
+    },
+    {
+     "t": "CXR only if unwell infant < 6 mo / pneumonia",
+     "s": "rchpert2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HGT",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Apnoea / cyanotic spells",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Seizures",
+     "s": "paedstg2026:8.30"
+    },
+    {
+     "t": "Encephalopathy",
+     "s": "paedstg2026:8.30"
+    },
+    {
+     "t": "Pneumonia",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Pulmonary hypertension (very ill infant)",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Dehydration / not feeding",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Foreign body (sudden cough)",
+     "d": 1
+    },
+    {
+     "t": "TB contact",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = APNOEA needing ventilation, respiratory failure, seizures, encephalopathy or ICU need → stabilise → REFER",
+   "s": "paedstg2026:8.30",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT (droplet isolation) — azithromycin, oxygen if hypoxic, feeds; continue on the inpatient chart. Well child > 6 mo → treat at home + contacts",
+   "s": "paedstg2026:8.29",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day",
+  "phase_note": "Isolate · azithromycin 5 days · watch paroxysms for apnoea / desaturation · feeds · notify and treat contacts",
+  "columns": {
+   "feed": "Feeds & fluids",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Droplet precautions: 5 days on antibiotics (21 days if none)",
+    "s": "paedstg2026:8.29",
+    "b": 1
+   },
+   {
+    "t": "SpO₂ monitor for infants; record every paroxysm (colour, SpO₂, HR)",
+    "s": "rchpert2025:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Oxygen 1–2 L/min nasal prongs if hypoxic",
+    "s": "paedstg2026:8.29",
+    "b": 1
+   },
+   {
+    "t": "Suction and bag-mask at the bedside",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Admit",
+    "lead": "Start azithromycin before the PCR returns; notify today.",
+    "feed": [
+     {
+      "t": "Oral feeds; NG feeds if not managing",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "PCR nasopharyngeal aspirate",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "FBC",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Azithromycin < 6 mo: 10 mg/kg daily × 5 d",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "≥ 6 mo: 10 mg/kg (max 500 mg) day 1, then 5 mg/kg (max 250 mg) days 2–5",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "Notify NMC; list household contacts",
+      "s": "paedstg2026:xlv",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–2",
+    "phase": "Watch",
+    "feed": [
+     {
+      "t": "Intake vs needs; small frequent feeds after paroxysms",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Paroxysm count, desaturations",
+      "s": "rchpert2025:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Azithromycin day 2–3",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "Contacts started on prophylaxis",
+      "s": "paedstg2026:8.30",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 3–5",
+    "phase": "Course",
+    "feed": [
+     {
+      "t": "Weight check",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Complete 5 days azithromycin",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "Isolation can stop after 5 days of antibiotic",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Discharge",
+    "phase": "Home",
+    "feed": [
+     {
+      "t": "Feeding adequately",
+      "s": "rchpert2025:web",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Paroxysms without hypoxia / bradycardia",
+      "s": "rchpert2025:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Catch up EPI (hexavalent)",
+      "s": "phcstg2026:13.3",
+      "b": 1
+     },
+     {
+      "t": "Cough may last up to 3 months — explain",
+      "s": "paedstg2026:8.29"
+     }
+    ]
+   },
+   {
+    "label": "If apnoea / cyanosis",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "NG feeds, NPO if recurrent apnoea",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "SpO₂ continuous, HGT",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Stimulate, suction, bag-mask; oxygen",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     },
+     {
+      "t": "Recurrent / respiratory failure → REFER (ICU)",
+      "s": "paedstg2026:8.30",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If pneumonia",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "CXR",
+      "s": "rchpert2025:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Treat as pneumonia per STG ch 15 in addition to azithromycin",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Hypoxic → oxygen",
+      "s": "paedstg2026:8.29",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If seizures / encephalopathy",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "HGT, Na⁺",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Seizure pathway",
+      "d": 1
+     },
+     {
+      "t": "REFER for evaluation",
+      "s": "paedstg2026:8.30",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Contacts",
+    "phase": "Prophylaxis",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "List: household, HCWs, infants < 6 mo, pregnant",
+      "s": "rchpert2025:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "All household + close HCW contacts: azithromycin as for treatment",
+      "s": "paedstg2026:8.30",
+      "b": 1
+     },
+     {
+      "t": "Give within 14 days of contact (21 d for infants < 6 mo)",
+      "s": "rchpert2025:web",
+      "d": 1
+     },
+     {
+      "t": "Update EPI; Tdap if pregnant 26–34 wk",
+      "s": "phcstg2026:13.7"
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Azithromycin < 6 mo: 10 mg/kg/day × 5 d",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "≥ 6 mo: 10 mg/kg day 1 (max 500 mg), 5 mg/kg days 2–5 (max 250 mg)",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Oxygen 1–2 L/min nasal prongs",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Clarithromycin ≥ 1 mo 7.5 mg/kg 12-hourly × 7 d (alternative)",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Avoid erythromycin in infants (pyloric stenosis)",
+     "s": "rchpert2025:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Infection control",
+   "items": [
+    {
+     "t": "Droplet precautions 5 d on antibiotics / 21 d if not",
+     "s": "paedstg2026:8.29"
+    },
+    {
+     "t": "Notifiable — Category 1 (PAED annexure lists it under both categories)",
+     "s": "paedstg2026:xlv"
+    },
+    {
+     "t": "Exclude from school / crèche until 5 d of antibiotics",
+     "s": "rchpert2025:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Apnoea / respiratory failure → REFER",
+     "s": "paedstg2026:8.30",
+     "b": 1
+    },
+    {
+     "t": "Seizures / encephalopathy → REFER",
+     "s": "paedstg2026:8.30",
+     "b": 1
+    },
+    {
+     "t": "Very ill infant: think pulmonary hypertension",
+     "s": "rchpert2025:web",
+     "d": 1
+    },
+    {
+     "t": "Not feeding → NG",
+     "s": "paedstg2026:8.29"
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Paroxysms without hypoxia or bradycardia",
+    "s": "rchpert2025:web",
+    "d": 1
+   },
+   {
+    "t": "Feeding adequately",
+    "s": "rchpert2025:web",
+    "d": 1
+   },
+   {
+    "t": "Azithromycin course done or supply given",
+    "s": "paedstg2026:8.29"
+   },
+   {
+    "t": "Contacts given prophylaxis",
+    "s": "paedstg2026:8.30"
+   },
+   {
+    "t": "EPI catch-up arranged",
+    "s": "phcstg2026:13.3"
+   },
+   {
+    "t": "Notified",
+    "s": "paedstg2026:xlv"
+   },
+   {
+    "t": "Caregiver knows apnoea danger signs",
+    "d": 1
+   },
+   {
+    "t": "Return: blue spells, not feeding, convulsions",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Clinic 2–3 days after discharge (weight, feeds)",
+    "d": 1
+   },
+   {
+    "t": "Cough lasts weeks–3 months",
+    "s": "paedstg2026:8.29"
+   },
+   {
+    "t": "Complete EPI schedule",
+    "s": "phcstg2026:13.3"
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — pertussis (infant)",
+  "period": "24 hours, 2-hourly rows + every paroxysm",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR, RR, T, SpO₂ 2-hourly",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Paroxysms",
+    "items": [
+     {
+      "t": "Count; colour change, SpO₂ low, HR slow, apnoea",
+      "s": "rchpert2025:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Feeds",
+    "items": [
+     {
+      "t": "Volume, vomiting after cough",
+      "s": "paedstg2026:8.29"
+     }
+    ]
+   },
+   {
+    "h": "Isolation",
+    "items": [
+     {
+      "t": "Droplet precautions in place",
+      "s": "paedstg2026:8.29"
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Apnoea or cyanosis",
+    "s": "paedstg2026:8.29",
+    "b": 1
+   },
+   {
+    "t": "SpO₂ not recovering after paroxysm",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Convulsion / drowsy",
+    "s": "paedstg2026:8.30",
+    "b": 1
+   },
+   {
+    "t": "Feeds refused / vomiting all",
+    "d": 1
+   }
+  ],
+  "totals": [
+   "Paroxysms",
+   "Desaturations",
+   "Apnoeas",
+   "Intake (mL)"
+  ]
+ }
+}

@@ -1,23 +1,65 @@
 // tables.js — table + formula cards (infusion calculator, adrenaline infusions, phenytoin loading, anaemia & iron, Hunter criteria, toxidromes).
 // A card has inputs[], tables[] { title, head[], rows[][], s, d, note }, formulas[] { id, name, expr, vars, units }, optional components[] (read-only bands).
 // Loaded by app.js, which passes its helpers in. The pure functions (planFormulas, solve, fmt) are exported for tests/tables.test.mjs.
-// A formula is calculated only when its right-hand side is plain arithmetic over its own declared vars; anything else is shown as text.
+// A formula is calculated only when its right-hand side is plain arithmetic over its own declared vars (√ ∛ max min allowed),
+// or a list of cut-points chosen by sex / one number ("F 1.5 · M ≥ 40 y 2.0 · M < 40 y 2.5 mm"); anything else is shown as text.
 import { evalExpr } from "./anthro.js";
 
 /* ===================================== pure helpers ===================================== */
 const norm = s => String(s).replace(/[−–—]/g, "-").replace(/[×·]/g, "*").replace(/÷/g, "/");
 // left side "mL/h", "conc (mcg/mL)", "mg" -> the variable name another formula would use for it ("mlh", "conc", "mg")
 export const lhsKey = lhs => { const t = String(lhs).replace(/\(.*?\)/g, "").trim(); return /^mL\s*\/\s*h$/i.test(t) ? "mlh" : /^[A-Za-z_]\w*$/.test(t) ? t : null; };
-// Split "lhs = rhs" and decide whether the rhs can be evaluated: every identifier must be one of f.vars (matched without case).
+// A var whose declared unit is "M/F" is categorical (sex): it takes "M" or "F", not a number.
+const isCat = u => /^\s*M\s*\/\s*F\s*$/i.test(String(u || ""));
+const FNS = ["sqrt", "cbrt", "max", "min", "abs", "ln", "log10"];
+const CMP = { "<": (a, b) => a < b, "≤": (a, b) => a <= b, ">": (a, b) => a > b, "≥": (a, b) => a >= b };
+// One case of a cut-point list: [M|F] [cmp limit unit[:]] [cmp] value [unit] — "F 1.5", "M ≥ 40 y 2.0", "< 6 mo: < 490 ms"
+const CASE_RE = /^(?:([MF])\s+)?(?:([<≤>≥])\s*(\d+(?:\.\d+)?)\s*([a-z]+)?\s*:?\s*)?([<≤>≥])?\s*(\d+(?:\.\d+)?)\s*([a-z%]+)?$/i;
+// Cut-points chosen by sex and/or one numeric var, cases separated by " · " and read in order (first match wins).
+// Not calculated (null) unless every case parses, at least one case has a condition, and a condition's unit matches the var's declared unit.
+export function planCases(f) {
+  const parts = String(f.expr || "").split(/\s+·\s+/); if (parts.length < 2) return null;
+  const vars = f.vars || {}, keys = Object.keys(vars), cat = keys.find(k => isCat(vars[k])), numv = keys.filter(k => k !== cat), cases = [];
+  for (const s of parts) {
+    const m = s.trim().match(CASE_RE); if (!m) return null;
+    const [, sex, op, lim, cu, pre, val, vu] = m;
+    if (sex && !cat) return null;
+    if (op) { if (numv.length !== 1) return null; const u = String(vars[numv[0]]).trim().toLowerCase(); if (cu && u && cu.toLowerCase() !== u) return null; }
+    cases.push({ sex: sex ? sex.toUpperCase() : null, op: op || null, lim: op ? +lim : null, pre: pre || "", val: +val, raw: val, unit: vu || "" });
+  }
+  if (!cases.some(c => c.sex || c.op)) return null;
+  const used = [...(cases.some(c => c.sex) ? [cat] : []), ...(cases.some(c => c.op) ? [numv[0]] : [])];
+  return { id: f.id, calc: true, kind: "cases", lhs: "", out: null, cases, cat, num: numv[0], vars: used, unit: f.units || cases.map(c => c.unit).find(Boolean) || "" };
+}
+// First case whose conditions hold. A case that cannot be decided yet (sex or the number not entered) stops the search: null.
+export function pickCase(p, values, cats) {
+  for (const c of p.cases) {
+    if (c.sex) { const s = cats[p.cat]; if (!s) return null; if (s !== c.sex) continue; }
+    if (c.op) { const x = values[p.num]; if (!Number.isFinite(x)) return null; if (!CMP[c.op](x, c.lim)) continue; }
+    return c;
+  }
+  return null;
+}
+// Split "lhs = rhs" and decide whether the rhs can be evaluated: every identifier must be one of f.vars (matched without case) or a function.
 export function planFormula(f) {
+  const cp = planCases(f); if (cp) return cp;
   const expr = String(f.expr || ""), eq = expr.indexOf("="); // no "=" (e.g. Mentzer "MCV ÷ RBC"): the whole text is the right side
   const lhs = eq < 0 ? "" : expr.slice(0, eq).trim(); let rhs = (eq < 0 ? expr : expr.slice(eq + 1)).trim();
   if (/[<>≤≥=↑↓]/.test(rhs) || /\b(AND|OR)\b/.test(rhs)) return { id: f.id, calc: false };
   const keys = Object.keys(f.vars || {}), byLower = Object.fromEntries(keys.map(k => [k.toLowerCase(), k]));
+  if (keys.some(k => isCat(f.vars[k]))) return { id: f.id, calc: false };
   if ("mlh" in byLower) rhs = rhs.replace(/\bmL\s*\/\s*h\b/g, "mlh"); // "mL/h × conc" when the declared var is mlh
-  const ids = norm(rhs).match(/[A-Za-z_][A-Za-z_0-9]*/g) || [];
+  rhs = rhs.replace(/([√∛])\s*(\([^()]*\)|[A-Za-z_]\w*|\d+(?:\.\d+)?)/g, (_, r, x) => `${r === "√" ? "sqrt" : "cbrt"}(${x})`); // √RR -> sqrt(RR), ∛RR -> cbrt(RR)
+  // a var followed only by describing words up to the next operator stands for the var: "300 ÷ large squares R–R" -> "300 ÷ large", "STE ÷ S depth" -> "STE ÷ S"
+  [...keys].sort((a, b) => b.length - a.length).forEach(k => {
+    rhs = rhs.replace(new RegExp(`(^|[^\\w])(${k.replace(/\W/g, "\\$&")})((?:\\s+[A-Za-z][A-Za-z0-9–-]*)+)(?=\\s*$)`), (m, pre, key, words) =>
+      words.trim().split(/\s+/).some(w => w.toLowerCase() in byLower || FNS.includes(w.toLowerCase())) ? m : pre + key);
+  });
+  const fnAt = (s, i, id) => FNS.includes(id.toLowerCase()) && /^\s*\(/.test(s.slice(i + id.length));
+  const n = norm(rhs), ids = [], fnOk = [];
+  n.replace(/[A-Za-z_][A-Za-z_0-9]*/g, (id, i) => { (fnAt(n, i, id) ? fnOk : ids).push(id); return id; });
   if (!ids.length || ids.some(i => !(i.toLowerCase() in byLower))) return { id: f.id, calc: false };
-  rhs = norm(rhs).replace(/[A-Za-z_][A-Za-z_0-9]*/g, i => byLower[i.toLowerCase()]);
+  rhs = n.replace(/[A-Za-z_][A-Za-z_0-9]*/g, (id, i) => fnAt(n, i, id) ? id.toLowerCase() : byLower[id.toLowerCase()]);
   const vars = [...new Set(ids.map(i => byLower[i.toLowerCase()]))];
   try { evalExpr(rhs, Object.fromEntries(vars.map(v => [v, 1]))); } catch { return { id: f.id, calc: false }; }
   return { id: f.id, calc: true, lhs, out: lhsKey(lhs), rhs, vars };
@@ -30,14 +72,16 @@ export function planFormulas(formulas = []) {
   return plans;
 }
 const pos = v => { if (v === "" || v == null) return NaN; const n = +v; return Number.isFinite(n) && n >= 0 ? n : NaN; }; // 0 is allowed (0 mL syrup); a division by 0 gives no result
-// Values typed by the user win; a blank var takes the value of the single formula that produces it. Returns { values, derived, results }.
+// Values typed by the user win; a blank var takes the value of the single formula that produces it.
+// Returns { values, cats, derived, results, picked } — picked[id] is the chosen case of a cut-point formula.
 export function solve(plans, typed = {}) {
-  const values = {}, derived = {}, results = {};
-  Object.entries(typed).forEach(([k, v]) => { const n = pos(v); if (Number.isFinite(n)) values[k] = n; });
+  const values = {}, cats = {}, derived = {}, results = {}, picked = {};
+  Object.entries(typed).forEach(([k, v]) => { const s = String(v ?? "").trim().toUpperCase(); if (s === "M" || s === "F") { cats[k] = s; return; } const n = pos(v); if (Number.isFinite(n)) values[k] = n; });
   for (let pass = 0; pass < plans.length + 1; pass++) {
     let changed = false;
     plans.forEach(p => {
       if (!p.calc) return;
+      if (p.kind === "cases") { const c = pickCase(p, values, cats); picked[p.id] = c; results[p.id] = c ? c.val : NaN; return; }
       const ready = p.vars.every(v => Number.isFinite(values[v]));
       const r = ready ? evalExpr(p.rhs, values) : NaN;
       results[p.id] = Number.isFinite(r) && r >= 0 ? r : NaN;
@@ -45,7 +89,7 @@ export function solve(plans, typed = {}) {
     });
     if (!changed) break;
   }
-  return { values, derived, results };
+  return { values, cats, derived, results, picked };
 }
 // 3 significant figures, never fewer than the whole number: 0.18 · 2.5 · 41.7 · 1400
 export const fmt = x => !Number.isFinite(x) ? "—" : Math.abs(x) >= 100 ? String(Math.round(x)) : String(+x.toPrecision(3));
@@ -61,17 +105,30 @@ export function createTableCards(H) {
   function inputsHtml(d, plans) {
     const need = [...new Set(plans.filter(p => p.calc).flatMap(p => p.vars))];
     if (!need.length) return "";
+    const fu = {}; plans.filter(p => p.calc).forEach(p => { const f = d.formulas.find(x => x.id === p.id); p.vars.forEach(k => { fu[k] ||= String(f.vars?.[k] ?? ""); }); });
     const info = {}; (d.inputs || []).forEach(i => { info[i.id] = { label: i.label, unit: i.unit }; });
-    d.formulas.forEach(f => Object.entries(f.vars || {}).forEach(([k, u]) => { info[k] ||= { label: k, unit: u }; }));
+    // an input whose unit offers a choice ("y / mo") takes the unit the formula needs ("mo")
+    Object.entries(info).forEach(([k, i]) => { if (fu[k] && /\s\/\s/.test(i.unit || "") && !/\//.test(fu[k])) i.unit = fu[k]; });
+    // a var not in inputs[] is labelled by its key, or by its unit when that is a description ("large squares", "QRS count")
+    d.formulas.forEach(f => Object.entries(f.vars || {}).forEach(([k, u]) => { info[k] ||= /^[a-z]+(\s+[a-z]+)+$/i.test(String(u)) ? { label: u[0].toUpperCase() + u.slice(1), unit: "" } : { label: k, unit: u }; }));
     const order = [...(d.inputs || []).map(i => i.id).filter(k => need.includes(k)), ...need.filter(k => !(d.inputs || []).some(i => i.id === k))];
-    return card("Calculate", `<div class="pin"><div class="ngrid">${order.map(k => `<label class="ni"><span class="nl">${esc(info[k].label)}</span><span class="inp"><input type="number" inputmode="decimal" step="any" min="0" data-tv="${esc(k)}" value="${esc(V()[k] ?? "")}" autocomplete="off"><em>${esc(info[k].unit || "")}</em></span><span class="sub2" data-tauto="${esc(k)}"></span></label>`).join("")}</div>
+    const one = k => isCat(info[k].unit) || isCat(fu[k])
+      ? `<fieldset class="rg compact ni"><legend class="rgl nl">${esc(info[k].label)}</legend>${[["M", "Male"], ["F", "Female"]].map(([v, t]) =>
+        `<label class="ro"><input type="radio" name="tv-${esc(k)}" data-tv="${esc(k)}" value="${v}"${V()[k] === v ? " checked" : ""}>${t}</label>`).join("")}</fieldset>`
+      : `<label class="ni"><span class="nl">${esc(info[k].label)}</span><span class="inp"><input type="number" inputmode="decimal" step="any" min="0" data-tv="${esc(k)}" value="${esc(V()[k] ?? "")}" autocomplete="off"><em>${esc(info[k].unit || "")}</em></span><span class="sub2" data-tauto="${esc(k)}"></span></label>`;
+    return card("Calculate", `<div class="pin"><div class="ngrid">${order.map(one).join("")}</div>
       <div id="tc-out" aria-live="polite"></div><div class="toolrow" style="justify-content:flex-start"><button class="clr" data-treset>Clear</button></div></div>`);
   }
+  // no units given: a sum (no × ÷) of vars that share one unit has that unit — Sokolow "SV1 + max(RV5, RV6)" is in mm
+  const sumUnit = (f, p) => { const u = new Set(p.vars.map(v => String(f.vars?.[v] ?? "").trim())); return !/[*/]/.test(p.rhs || "") && u.size === 1 ? [...u][0] : ""; };
   function outHtml(d, plans) {
-    const { results, values } = solve(plans, V());
-    return plans.filter(p => p.calc).map(p => { const f = d.formulas.find(x => x.id === p.id), r = results[p.id], miss = p.vars.filter(v => !Number.isFinite(values[v]));
-      return `<div class="sbn l-grey"><b>${esc(f.name)}</b> <span class="zv">${Number.isFinite(r) ? `<b>${esc(fmt(r))}</b> ${esc(f.units || p.lhs)}` : "—"}</span>${mark(f)}
-        <div class="sub2"><code>${esc(f.expr)}</code>${Number.isFinite(r) ? "" : ` · enter ${miss.map(esc).join(", ")}`}</div></div>`; }).join("");
+    const { results, values, cats, picked } = solve(plans, V());
+    return plans.filter(p => p.calc).map(p => { const f = d.formulas.find(x => x.id === p.id), r = results[p.id], c = picked[p.id];
+      const miss = p.vars.filter(v => !Number.isFinite(values[v]) && !cats[v]);
+      const shown = p.kind === "cases" ? (c ? `<b>${esc(`${c.pre ? c.pre + " " : ""}${c.raw}`)}</b> ${esc(p.unit)}` : "—") : Number.isFinite(r) ? `<b>${esc(fmt(r))}</b> ${esc(f.units || p.lhs || sumUnit(f, p))}` : "—";
+      const why = Number.isFinite(r) ? "" : miss.length ? ` · enter ${miss.map(esc).join(", ")}` : p.kind === "cases" ? " · no cut-point listed for these values" : "";
+      return `<div class="sbn l-grey"><b>${esc(f.name)}</b> <span class="zv">${shown}</span>${mark(f)}
+        <div class="sub2"><code>${esc(f.expr)}</code>${typeof f.range === "string" && f.range ? ` · ${esc(f.range)}` : ""}${why}</div></div>`; }).join("");
   }
   const tableHtml = t => card(t.title, `<div class="tscroll"><table class="dtab"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r =>
     `<tr>${r.map((c, k) => k ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${t.note ? `<p class="hint" style="padding:6px 14px 12px">${esc(t.note)}</p>` : ""}`, mark(t));
@@ -104,6 +161,6 @@ export function createTableCards(H) {
   }
   const live = () => S.sc?.kind === "tables" && $("#tables22");
   document.addEventListener("input", ev => { const t = ev.target; if (!live() || !t.dataset?.tv) return; V()[t.dataset.tv] = t.value; update(); });
-  document.addEventListener("click", ev => { if (!live() || !ev.target.closest?.("[data-treset]")) return; S.sc.v = {}; $$("[data-tv]").forEach(i => { i.value = ""; }); update(); });
+  document.addEventListener("click", ev => { if (!live() || !ev.target.closest?.("[data-treset]")) return; S.sc.v = {}; $$("[data-tv]").forEach(i => { if (i.type === "radio") i.checked = false; else i.value = ""; }); update(); });
   return { render };
 }

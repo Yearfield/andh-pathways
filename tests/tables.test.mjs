@@ -33,6 +33,20 @@ t("0 is a valid entry: 2 × 55 mg tablets, 0 mL syrup, 10 kg = 11 mg/kg", () => 
 t("mL/h written in a formula reads the mlh var: 42 mL/h × 20 drops ÷ 60 = 14 drops/min; back-check 0.1 mcg/kg/min", () => { const r = solve(planFormulas(C.inf.formulas), { mlh: "42", conc: "10", wt: "70", df: "20" }).results; return (r.drops === 14 && near(r.dose_back, 0.1, 1e-9)) || JSON.stringify(r); });
 t("Mentzer (no '=' in the formula): MCV 60 ÷ RBC 5 = 12", () => solve(planFormulas(C.fe.formulas), { mcv: "60", rbc: "5" }).results.mentzer === 12);
 t("phenytoin 70 kg: 1400 mg, 28 mL, ≥ 28 min (mg feeds the next formulas)", () => { const r = solve(planFormulas(C.ph.formulas), { wt: "70" }).results; return (r.dose === 1400 && r.vial_ml === 28 && r.min_time_adult === 28) || JSON.stringify(r); });
+/* ----- ECG cards: √ ∛ max, describing words after a var, cut-points by sex / age ----- */
+const E = { a: load("ecg_calculator_adult"), p: load("ecg_calculator_paeds"), c: load("ecg_criteria_adult") };
+t("ECG adult: rates, RR and all four QTc formulas calculate; the half-RR rule is text", () => calcIds(E.a) === "rate_large,rate_small,rr,qtc_bazett,qtc_fridericia,qtc_framingham,qtc_hodges" || calcIds(E.a));
+t("ECG criteria: ST/S, Sokolow (max), Cornell and the V2–V3 cut-point calculate; the Sgarbossa word score is text", () => calcIds(E.c) === "st_s_ratio,sokolow,cornell,ste_v2v3" || calcIds(E.c));
+t("QT 400 ms at HR 100: RR 0.6 s feeds Bazett 516, Fridericia 474, Framingham 462; Hodges 470", () => { const r = solve(planFormulas(E.a.formulas), { HR: "100", QT: "400" }).results;
+  return (r.rr === 0.6 && near(r.qtc_bazett, 400 / Math.sqrt(0.6), 1e-9) && near(r.qtc_fridericia, 400 / Math.cbrt(0.6), 1e-9) && near(r.qtc_framingham, 461.6, 1e-9) && r.qtc_hodges === 470) || JSON.stringify(r); });
+t("'300 ÷ large squares R–R' reads the var large: 3 large squares = 100 bpm", () => solve(planFormulas(E.a.formulas), { large: "3" }).results.rate_large === 100);
+t("Sokolow uses the larger of R V5 / R V6: 15 + max(22, 25) = 40; Smith ST/S 2 ÷ 6", () => { const r = solve(planFormulas(E.c.formulas), { SV1: "15", RV5: "22", RV6: "25", STE: "2", S: "6" }).results; return (r.sokolow === 40 && near(r.st_s_ratio, 1 / 3, 1e-9)) || JSON.stringify(r); });
+t("V2–V3 cut-point: F 1.5 · M ≥ 40 y 2.0 · M < 40 y 2.5; age 40 counts as ≥ 40", () => { const p = planFormulas(E.c.formulas), v = x => solve(p, x).results.ste_v2v3;
+  return (v({ sex: "F" }) === 1.5 && v({ sex: "F", age: "25" }) === 1.5 && v({ sex: "M", age: "40" }) === 2 && v({ sex: "M", age: "39" }) === 2.5) || [v({ sex: "F" }), v({ sex: "M", age: "40" }), v({ sex: "M", age: "39" })].join(); });
+t("V2–V3 cut-point needs sex, and age for men: blank until both are known", () => { const p = planFormulas(E.c.formulas); return [{}, { sex: "M" }, { age: "50" }].every(x => Number.isNaN(solve(p, x).results.ste_v2v3)); });
+t("child QTc limit by age in months: 5 mo < 490, 6 mo < 440, blank without age", () => { const p = planFormulas(E.p.formulas), s = x => solve(p, x);
+  const a = s({ age: "5" }), b = s({ age: "6" }); return (a.results.qtc_limit === 490 && a.picked.qtc_limit.pre === "<" && b.results.qtc_limit === 440 && Number.isNaN(s({}).results.qtc_limit)) || JSON.stringify([a.results, b.results]); });
+t("a cut-point whose unit differs from the var's unit is not calculated", () => !planFormulas([{ id: "x", expr: "< 6 mo: 1 · ≥ 6 mo: 2", vars: { age: "y" } }])[0].calc);
 t("fmt: 3 significant figures, whole numbers from 100", () => fmt(0.18) === "0.18" && fmt(41.666) === "41.7" && fmt(1400) === "1400" && fmt(NaN) === "—");
 
 /* ----- every computed table agrees with the card's formulas ----- */

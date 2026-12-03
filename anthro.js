@@ -3,13 +3,13 @@
 // The JSON supplies every label, band, colour and sentence; this file only decides which band a number falls in.
 
 /* ===================================== pure helpers ===================================== */
-// Safe arithmetic evaluator for formulas[].expr (no eval): numbers, variables, + - × * / ÷ ^ ( ), sqrt/abs/min/max/ln/log10. Missing variable -> NaN.
+// Safe arithmetic evaluator for formulas[].expr (no eval): numbers, variables, + - × * / ÷ ^ ( ), sqrt/cbrt/abs/min/max/ln/log10. Missing variable -> NaN.
 export function evalExpr(expr, vars = {}) {
   const src = String(expr).replace(/[−–—]/g, "-").replace(/[×·]/g, "*").replace(/÷/g, "/");
   const tok = []; const re = /\s*(?:(\d+\.?\d*|\.\d+)|([A-Za-z_][A-Za-z_0-9]*)|(.))/gy; let m;
   while (re.lastIndex < src.length && (m = re.exec(src))) { if (m[1] != null) tok.push({ n: +m[1] }); else if (m[2]) tok.push({ id: m[2] }); else if (m[3]) tok.push({ op: m[3] }); }
   let i = 0; const peek = () => tok[i], op = o => peek() && peek().op === o && (i++, true);
-  const FN = { sqrt: Math.sqrt, abs: Math.abs, min: Math.min, max: Math.max, ln: Math.log, log10: Math.log10 };
+  const FN = { sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, min: Math.min, max: Math.max, ln: Math.log, log10: Math.log10 };
   function prim() {
     const t = tok[i++]; if (!t) throw new Error("unexpected end of formula");
     if (t.n != null) return t.n;

@@ -1,0 +1,350 @@
+{
+ "id": "ecg-criteria-adult",
+ "type": "score",
+ "short": "ECG_Criteria_Adult",
+ "folder": "ECG_Calculator",
+ "title": "ECG criteria — STEMI / OMI, Sgarbossa, LVH, RVH (adult)",
+ "population": "Adults",
+ "age_range": "adult",
+ "setting": "Casualty",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-11-30",
+ "badge": "STE · Sgarbossa · LVH/RVH",
+ "tags": [
+  "cardiac",
+  "ECG",
+  "ACS",
+  "STEMI",
+  "LBBB",
+  "hypertrophy",
+  "adult"
+ ],
+ "sources": [
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  },
+  {
+   "id": "LITFL",
+   "title": "Life in the Fast Lane ECG Library (litfl.com, accessed 30 Nov 2026) — rate, PR, QRS, QT, axis, LVH, RVH, Sgarbossa, inferior STEMI/OMI, paediatric ECG pages",
+   "type": "reference",
+   "country": "AU",
+   "url": "https://litfl.com/ecg-library/"
+  },
+  {
+   "id": "UDMI4",
+   "title": "Thygesen K et al. Fourth Universal Definition of Myocardial Infarction, 2018 (ST-elevation cut-points)",
+   "type": "guideline",
+   "country": "intl"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG; LITFL ECG Library is the main source (page slug shown). Paper 25 mm/s, 10 mm/mV",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "unit": "y"
+  },
+  {
+   "id": "sex",
+   "label": "Sex",
+   "unit": "M/F"
+  },
+  {
+   "id": "STE",
+   "label": "ST elevation",
+   "unit": "mm"
+  },
+  {
+   "id": "S",
+   "label": "Preceding S depth",
+   "unit": "mm"
+  },
+  {
+   "id": "SV1",
+   "label": "S V1",
+   "unit": "mm"
+  },
+  {
+   "id": "RV56",
+   "label": "R V5/V6",
+   "unit": "mm"
+  },
+  {
+   "id": "RaVL",
+   "label": "R aVL",
+   "unit": "mm"
+  },
+  {
+   "id": "SV3",
+   "label": "S V3",
+   "unit": "mm"
+  }
+ ],
+ "top_question": {
+  "t": "STEMI = ischaemic pain + new ST elevation at the J-point in ≥ 2 contiguous leads (cut-points below) — repeat ECG every 20–30 min if not diagnostic",
+  "s": "HOSP:3.4"
+ },
+ "components": [
+  {
+   "key": "STE",
+   "name": "ST elevation cut-points (J-point, 2 contiguous leads)",
+   "range": "UDMI4 via LITFL",
+   "s": "UDMI4",
+   "items": [
+    {
+     "band": "V2–V3",
+     "label": "Men ≥ 40 y: ≥ 2 mm · men < 40 y: ≥ 2.5 mm · women: ≥ 1.5 mm",
+     "level": "red",
+     "s": "UDMI4",
+     "d": true
+    },
+    {
+     "band": "Others",
+     "label": "≥ 1 mm in all other leads",
+     "level": "red",
+     "s": "UDMI4",
+     "d": true
+    },
+    {
+     "band": "Posterior",
+     "label": "ST depression V1–V3 + tall R / upright T → add V7–V9 (≥ 0.5 mm)",
+     "level": "amber",
+     "s": "UDMI4",
+     "d": true
+    },
+    {
+     "band": "Inferior OMI",
+     "label": "Any STE in 2 inferior leads + ST depression in aVL",
+     "level": "amber",
+     "s": "LITFL:inferior-stemi",
+     "d": true
+    },
+    {
+     "band": "aVR",
+     "label": "STE aVR + widespread ST depression = LMCA / 3-vessel",
+     "level": "amber",
+     "s": "LITFL:lmca-avr",
+     "d": true
+    }
+   ]
+  },
+  {
+   "key": "SG",
+   "name": "LBBB / paced — Smith-modified Sgarbossa (ANY = OMI)",
+   "range": "orig: score ≥ 3",
+   "s": "LITFL:sgarbossa-criteria",
+   "items": [
+    {
+     "band": "1 (5 pts)",
+     "label": "Concordant STE ≥ 1 mm in ≥ 1 lead",
+     "level": "red",
+     "s": "LITFL:sgarbossa-criteria",
+     "d": true
+    },
+    {
+     "band": "2 (3 pts)",
+     "label": "Concordant ST depression ≥ 1 mm in ≥ 1 of V1–V3",
+     "level": "red",
+     "s": "LITFL:sgarbossa-criteria",
+     "d": true
+    },
+    {
+     "band": "3 Smith",
+     "label": "Discordant STE ≥ 1 mm and ST/S ≥ 25 % of preceding S depth",
+     "level": "red",
+     "s": "LITFL:sgarbossa-criteria",
+     "d": true
+    },
+    {
+     "band": "3 orig (2 pts)",
+     "label": "Discordant STE > 5 mm (original rule; sens 36 %)",
+     "level": "grey",
+     "s": "LITFL:sgarbossa-criteria",
+     "d": true
+    }
+   ]
+  },
+  {
+   "key": "LVH",
+   "name": "LVH voltage (specific, insensitive)",
+   "range": "any one",
+   "s": "LITFL:lvh",
+   "items": [
+    {
+     "band": "Sokolow–Lyon",
+     "label": "S V1 + R V5 or V6 ≥ 35 mm",
+     "level": "blue",
+     "s": "LITFL:lvh",
+     "d": true
+    },
+    {
+     "band": "Cornell",
+     "label": "R aVL + S V3 > 28 mm (M) · > 20 mm (F)",
+     "level": "blue",
+     "s": "LITFL:lvh",
+     "d": true
+    },
+    {
+     "band": "Peguero",
+     "label": "deepest S any lead + S V4 ≥ 28 mm (M) · ≥ 23 mm (F)",
+     "level": "blue",
+     "s": "LITFL:lvh",
+     "d": true
+    }
+   ]
+  },
+  {
+   "key": "RVH",
+   "name": "RVH (QRS < 120 ms)",
+   "range": "supporting: P pulmonale, RV strain",
+   "s": "LITFL:rvh",
+   "items": [
+    {
+     "band": "Axis",
+     "label": "RAD ≥ +110°",
+     "level": "blue",
+     "s": "LITFL:rvh",
+     "d": true
+    },
+    {
+     "band": "V1",
+     "label": "Dominant R: > 7 mm or R/S > 1",
+     "level": "blue",
+     "s": "LITFL:rvh",
+     "d": true
+    },
+    {
+     "band": "V5–V6",
+     "label": "Dominant S: > 7 mm or R/S < 1",
+     "level": "blue",
+     "s": "LITFL:rvh",
+     "d": true
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "formulas": [
+  {
+   "id": "st_s_ratio",
+   "name": "Smith ST/S ratio",
+   "expr": "ratio = STE ÷ S depth",
+   "vars": {
+    "STE": "mm (discordant)",
+    "S": "mm"
+   },
+   "range": "≥ 0.25 with STE ≥ 1 mm = positive",
+   "d": true,
+   "s": "LITFL:sgarbossa-criteria"
+  },
+  {
+   "id": "sgarbossa_score",
+   "name": "Original Sgarbossa",
+   "expr": "5 × concordant STE + 3 × concordant STD V1–3 + 2 × discordant STE > 5 mm",
+   "vars": {},
+   "range": "≥ 3 positive (spec 90 %)",
+   "d": true,
+   "s": "LITFL:sgarbossa-criteria"
+  },
+  {
+   "id": "sokolow",
+   "name": "Sokolow–Lyon",
+   "expr": "SV1 + max(RV5, RV6)",
+   "vars": {
+    "SV1": "mm",
+    "RV5": "mm",
+    "RV6": "mm"
+   },
+   "range": "≥ 35 mm",
+   "d": true,
+   "s": "LITFL:lvh"
+  },
+  {
+   "id": "cornell",
+   "name": "Cornell",
+   "expr": "RaVL + SV3",
+   "vars": {
+    "RaVL": "mm",
+    "SV3": "mm"
+   },
+   "range": "> 28 (M) · > 20 (F) mm",
+   "d": true,
+   "s": "LITFL:lvh"
+  },
+  {
+   "id": "ste_v2v3",
+   "name": "V2–V3 cut-point",
+   "expr": "F 1.5 · M ≥ 40 y 2.0 · M < 40 y 2.5 mm",
+   "vars": {
+    "sex": "M/F",
+    "age": "y"
+   },
+   "d": true,
+   "s": "UDMI4"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "STEMI = persistent ST elevation OR new / presumed new LBBB → aspirin 150 mg + clopidogrel + thrombolysis",
+   "level": "red",
+   "s": "HOSP:3.4"
+  },
+  {
+   "t": "Thrombolyse if pain ≤ 6 h (or > 6 h with ongoing pain): streptokinase 1.5 MU in 100 mL NaCl over 30–60 min",
+   "level": "red",
+   "s": "HOSP:3.4"
+  },
+  {
+   "t": "Failed reperfusion: < 50 % ST resolution at 90 min in the lead with greatest STE → REFER",
+   "level": "amber",
+   "s": "HOSP:3.9"
+  },
+  {
+   "t": "Not diagnostic: repeat ECG every 20–30 min; do not wait for troponin",
+   "level": "amber",
+   "s": "HOSP:3.4"
+  },
+  {
+   "t": "LBBB: STG says treat new LBBB as STEMI; LITFL/Smith — use Sgarbossa to decide",
+   "level": "blue",
+   "d": true,
+   "s": "LITFL:sgarbossa-criteria"
+  }
+ ],
+ "notes": [
+  {
+   "t": "Contiguous: II-III-aVF · I-aVL-V5-V6 · V1→V6 in order",
+   "d": true,
+   "s": "UDMI4"
+  },
+  {
+   "t": "Hyperacute T / de Winter T = STEMI equivalent",
+   "d": true,
+   "s": "LITFL:anterior-stemi"
+  },
+  {
+   "t": "STE III > II + STE V1 → RV infarct: add right-sided leads",
+   "d": true,
+   "s": "LITFL:inferior-stemi"
+  },
+  {
+   "t": "LVH voltage can be normal < 40 y, slim, athletes",
+   "d": true,
+   "s": "LITFL:qrs-interval"
+  },
+  {
+   "t": "LVH / LBBB / BER / pericarditis mimic STEMI",
+   "d": true,
+   "s": "LITFL:omi"
+  },
+  {
+   "t": "No RVH voltage criteria apply in RBBB",
+   "d": true,
+   "s": "LITFL:rvh"
+  }
+ ]
+}

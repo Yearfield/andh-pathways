@@ -1,0 +1,391 @@
+{
+ "id": "ecg-calculator-adult",
+ "type": "calculator",
+ "short": "ECG_Calculator_Adult",
+ "folder": "ECG_Calculator",
+ "title": "ECG calculator — rate, intervals, QTc, axis (adult)",
+ "population": "Adults (≥ 16 y)",
+ "age_range": "adult",
+ "setting": "Casualty / ward",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-11-30",
+ "badge": "QTc · axis · intervals",
+ "tags": [
+  "cardiac",
+  "ECG",
+  "calculation",
+  "QTc",
+  "toxicology",
+  "adult"
+ ],
+ "sources": [
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  },
+  {
+   "id": "LITFL",
+   "title": "Life in the Fast Lane ECG Library (litfl.com, accessed 30 Nov 2026) — rate, PR, QRS, QT, axis, LVH, RVH, Sgarbossa, inferior STEMI/OMI, paediatric ECG pages",
+   "type": "reference",
+   "country": "AU",
+   "url": "https://litfl.com/ecg-library/"
+  },
+  {
+   "id": "PHC",
+   "title": "STG & EML Primary Health Care, 2024 ed. (updated Jul 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG; LITFL ECG Library is the main source (page slug shown). Paper 25 mm/s, 10 mm/mV",
+ "inputs": [
+  {
+   "id": "HR",
+   "label": "Heart rate",
+   "unit": "bpm"
+  },
+  {
+   "id": "QT",
+   "label": "QT (longest of II / V5–6)",
+   "unit": "ms"
+  },
+  {
+   "id": "sex",
+   "label": "Sex",
+   "unit": "M/F"
+  },
+  {
+   "id": "leadI",
+   "label": "QRS lead I",
+   "unit": "+/−"
+  },
+  {
+   "id": "aVF",
+   "label": "QRS aVF",
+   "unit": "+/−"
+  },
+  {
+   "id": "II",
+   "label": "QRS II",
+   "unit": "+/−"
+  }
+ ],
+ "top_question": {
+  "t": "Check calibration first: 25 mm/s (1 small square = 40 ms, 1 large = 200 ms) and 10 mm = 1 mV",
+  "s": "LITFL:rate",
+  "d": true
+ },
+ "components": [],
+ "tables": [
+  {
+   "title": "Rate from R–R (25 mm/s) — computed",
+   "head": [
+    "Large squares",
+    "1",
+    "1.5",
+    "2",
+    "2.5",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7.5",
+    "10"
+   ],
+   "rows": [
+    [
+     "bpm",
+     "300",
+     "200",
+     "150",
+     "120",
+     "100",
+     "75",
+     "60",
+     "50",
+     "40",
+     "30"
+    ],
+    [
+     "Small squares",
+     "5",
+     "7.5",
+     "10",
+     "12.5",
+     "15",
+     "20",
+     "25",
+     "30",
+     "37.5",
+     "50"
+    ]
+   ],
+   "s": "LITFL:rate",
+   "d": 1
+  },
+  {
+   "title": "Axis — quadrant + lead II",
+   "head": [
+    "Lead I",
+    "aVF",
+    "Lead II",
+    "Axis",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "+",
+     "+",
+     "+",
+     "0 to +90°",
+     "Normal"
+    ],
+    [
+     "+",
+     "−",
+     "+",
+     "0 to −30°",
+     "Normal"
+    ],
+    [
+     "+",
+     "−",
+     "−",
+     "−30 to −90°",
+     "LAD"
+    ],
+    [
+     "−",
+     "+",
+     "",
+     "+90 to 180°",
+     "RAD"
+    ],
+    [
+     "−",
+     "−",
+     "",
+     "−90 to 180°",
+     "Extreme (northwest)"
+    ]
+   ],
+   "s": "LITFL:ecg-axis-interpretation",
+   "d": 1,
+   "note": "Isoelectric lead → axis is 90° to it. LAD: LAFB, LBBB, LVH, inferior MI, paced, WPW. RAD: RVH, PE / RV strain, lateral MI, COPD, hyperkalaemia, Na-channel blockade (TCA), LPFB, normal in children / tall thin."
+  },
+  {
+   "title": "Intervals",
+   "head": [
+    "Measure",
+    "Normal",
+    "Abnormal"
+   ],
+   "rows": [
+    [
+     "PR",
+     "120–200 ms (3–5 small sq)",
+     "< 120 pre-excitation / junctional · > 200 1st-degree block"
+    ],
+    [
+     "QRS",
+     "70–100 ms",
+     "> 100 abnormal · ≥ 120 BBB / ventricular"
+    ],
+    [
+     "QTc",
+     "M ≤ 440 · F ≤ 460 ms",
+     "> 500 torsades risk · < 350 short QT"
+    ],
+    [
+     "P wave",
+     "< 3 mm tall, < 120 ms",
+     "tall = RAE · wide / notched = LAE"
+    ]
+   ],
+   "s": "LITFL:pr-qrs-qt-interval · ecg-exam-template",
+   "d": 1
+  }
+ ],
+ "formulas": [
+  {
+   "id": "rate_large",
+   "name": "Rate (regular)",
+   "expr": "HR = 300 ÷ large squares R–R",
+   "vars": {
+    "large": "large squares"
+   },
+   "units": "bpm",
+   "d": true,
+   "s": "LITFL:rate"
+  },
+  {
+   "id": "rate_small",
+   "name": "Rate (fast)",
+   "expr": "HR = 1500 ÷ small squares R–R",
+   "vars": {
+    "small": "small squares"
+   },
+   "units": "bpm",
+   "d": true,
+   "s": "LITFL:rate"
+  },
+  {
+   "id": "rate_6s",
+   "name": "Rate (irregular)",
+   "expr": "HR = QRS in 10-s strip × 6",
+   "vars": {
+    "n": "QRS count"
+   },
+   "units": "bpm",
+   "d": true,
+   "s": "LITFL:rate"
+  },
+  {
+   "id": "rr",
+   "name": "RR",
+   "expr": "RR (s) = 60 ÷ HR",
+   "vars": {
+    "HR": "bpm"
+   },
+   "units": "s",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "id": "qtc_bazett",
+   "name": "Bazett",
+   "expr": "QTc = QT ÷ √RR",
+   "vars": {
+    "QT": "ms",
+    "RR": "s"
+   },
+   "units": "ms",
+   "range": "HR 60–100",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "id": "qtc_fridericia",
+   "name": "Fridericia",
+   "expr": "QTc = QT ÷ ∛RR",
+   "vars": {
+    "QT": "ms",
+    "RR": "s"
+   },
+   "units": "ms",
+   "range": "HR < 60 or > 100",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "id": "qtc_framingham",
+   "name": "Framingham",
+   "expr": "QTc = QT + 154 × (1 − RR)",
+   "vars": {
+    "QT": "ms",
+    "RR": "s"
+   },
+   "units": "ms",
+   "range": "HR < 60 or > 100",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "id": "qtc_hodges",
+   "name": "Hodges",
+   "expr": "QTc = QT + 1.75 × (HR − 60)",
+   "vars": {
+    "QT": "ms",
+    "HR": "bpm"
+   },
+   "units": "ms",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "id": "half_rr",
+   "name": "Half-RR rule",
+   "expr": "QT < ½ RR → QT probably normal",
+   "vars": {},
+   "d": true,
+   "s": "LITFL:qt-interval"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "TCA poisoning: QRS > 100 ms → sodium bicarbonate 8.4% 1–2 mL/kg IV (aim pH 7.45–7.55)",
+   "level": "red",
+   "s": "HOSP:19.22"
+  },
+  {
+   "t": "Tachycardia, QRS > 0.12 s = wide complex (VT): correct electrolytes, consider toxins",
+   "level": "red",
+   "s": "PHC:21.14"
+  },
+  {
+   "t": "Torsades (long QT): stop QT-prolonging drugs, correct K⁺, MgSO₄ 2 g IV over 5–10 min",
+   "level": "red",
+   "s": "HOSP:3.25"
+  },
+  {
+   "t": "Hyperkalaemia with ECG changes (wide QRS, peaked T): calcium gluconate 10% 10 mL over 10 min, repeat if changes persist after 5 min",
+   "level": "amber",
+   "s": "HOSP:7.10"
+  },
+  {
+   "t": "Brady < 50 + hypotension: think inferior MI, hyperkalaemia, drugs, hypothermia, hypoxia, hypothyroid",
+   "level": "amber",
+   "s": "HOSP:3.27"
+  },
+  {
+   "t": "QTc prolonged → stop QT-prolonging medicines, correct K⁺ (Mg²⁺, Ca²⁺ †)",
+   "level": "blue",
+   "s": "HOSP:3.25"
+  }
+ ],
+ "notes": [
+  {
+   "t": "Measure QT in the lead with the longest QT; average 3–5 beats",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "End of T = tangent of steepest down-slope",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "Include U wave only if > 1 mm and fused to T",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "Bazett over-corrects > 100 bpm, under-corrects < 60",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "At exactly 60 bpm QTc = QT (no correction)",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "Rate: LITFL normal 50–100 bpm (60–100 for sinus rhythm page)",
+   "d": true,
+   "s": "LITFL:rate"
+  },
+  {
+   "t": "Long QT causes: ↓K, ↓Mg, ↓Ca, hypothermia, ischaemia, ↑ICP, drugs, congenital",
+   "d": true,
+   "s": "LITFL:qt-interval"
+  },
+  {
+   "t": "Machine reading can miscount peaked T / small QRS — check by hand",
+   "d": true,
+   "s": "LITFL:rate"
+  }
+ ]
+}
