@@ -1,0 +1,272 @@
+{
+ "id": "abdominal-wall-mass",
+ "type": "range",
+ "short": "Abdominal_Wall_Mass",
+ "folder": "Abdominal_Wall_Mass",
+ "title": "Describing an abdominal wall mass — examination and ultrasound",
+ "population": "All ages",
+ "age_range": "all",
+ "setting": "Casualty / OPD / surgical",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-12-14",
+ "badge": "wall vs intra-abdominal",
+ "tags": [
+  "surgery",
+  "examination",
+  "hernia",
+  "ultrasound",
+  "documentation"
+ ],
+ "sources": [
+  {
+   "id": "ANDH",
+   "title": "ANDH clinician craft / local practice (not in a guideline)",
+   "type": "local",
+   "country": "ZA"
+  },
+  {
+   "id": "CARNETT",
+   "title": "Yale SH et al. Fothergill and Carnett signs and rectus sheath hematoma, J Rural Med 2020;15:130–131",
+   "type": "paper",
+   "country": "US"
+  },
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  },
+  {
+   "id": "USWALL",
+   "title": "Draghi F et al. Abdominal wall sonography: a pictorial review, J Ultrasound 2020;23:265–278",
+   "type": "paper",
+   "country": "IT"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG / Maternity guideline (source named). Numbers are from the cited pages; recheck against the patient",
+ "inputs": [
+  {
+   "id": "size",
+   "label": "Size (3 planes)",
+   "unit": "cm"
+  },
+  {
+   "id": "site",
+   "label": "Site (region, distance from umbilicus / landmark)",
+   "unit": ""
+  }
+ ],
+ "top_question": {
+  "t": "Irreducible, tender, red, or with vomiting / distension = strangulated hernia until proven otherwise → NPO, IV, REFER theatre",
+  "s": "ANDH",
+  "d": true
+ },
+ "components": [
+  {
+   "key": "E",
+   "name": "Examine — say all of these",
+   "range": "SITE · SIZE · SHAPE · SURFACE · EDGE",
+   "s": "ANDH",
+   "items": [
+    {
+     "band": "Site",
+     "label": "Region (9 regions), cm from umbilicus / ASIS / scar; midline vs lateral (linea semilunaris)",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Size · shape",
+     "label": "cm in 3 planes; round / oval / irregular",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Surface · edge",
+     "label": "Smooth / nodular; well- vs ill-defined",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Consistency",
+     "label": "Soft (lipoma) · fluctuant (abscess) · firm · hard (malignant, desmoid)",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Temp · tender",
+     "label": "Warm, red, tender = inflammation / strangulation",
+     "level": "amber",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Mobility",
+     "label": "Moves with skin / over muscle / fixed",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Cough · reduce",
+     "label": "Cough impulse; reducible / irreducible",
+     "level": "amber",
+     "s": "ANDH",
+     "d": true
+    },
+    {
+     "band": "Other",
+     "label": "Pulsatile, bruit, transillumination, percussion, regional nodes, scars",
+     "level": "blue",
+     "s": "ANDH",
+     "d": true
+    }
+   ]
+  },
+  {
+   "key": "W",
+   "name": "Wall or inside? — tense the rectus (head / leg raise)",
+   "range": "",
+   "s": "CARNETT",
+   "items": [
+    {
+     "band": "Stays / more",
+     "label": "Mass still palpable, tenderness same or worse → ABDOMINAL WALL (Carnett +, Fothergill sign for rectus sheath haematoma)",
+     "level": "green",
+     "s": "CARNETT",
+     "d": true
+    },
+    {
+     "band": "Disappears",
+     "label": "Mass / tenderness less → INTRA-ABDOMINAL",
+     "level": "amber",
+     "s": "CARNETT",
+     "d": true
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Ultrasound report — write each line",
+   "head": [
+    "Item",
+    "Describe"
+   ],
+   "rows": [
+    [
+     "Layer",
+     "Subcutaneous fat / rectus muscle / rectus sheath / pre-peritoneal / through a defect"
+    ],
+    [
+     "Size · shape",
+     "3 diameters (mm); margins well / ill-defined"
+    ],
+    [
+     "Echo",
+     "Anechoic (fluid) · hypo · hyper (fat) · mixed; septa, debris, gas, calcification"
+    ],
+    [
+     "Doppler",
+     "No / peripheral / internal flow"
+    ],
+    [
+     "Dynamic",
+     "Compressible? Valsalva / standing: content moves through defect (hernia)"
+    ],
+    [
+     "Defect",
+     "Neck width (mm); content: fat, bowel (peristalsis), fluid; bowel wall thickened / free fluid = ischaemia"
+    ],
+    [
+     "Pattern",
+     "Lipoma: hyperechoic, compressible, no flow · haematoma: in rectus sheath, evolving · abscess: fluid + hyperaemia · desmoid / tumour: solid, flow, fixed"
+    ]
+   ],
+   "s": "USWALL",
+   "d": 1
+  }
+ ],
+ "formulas": [
+  {
+   "id": "volume",
+   "name": "Ellipsoid volume",
+   "expr": "V = L × W × H × 0.52",
+   "vars": {
+    "L": "cm",
+    "W": "cm",
+    "H": "cm"
+   },
+   "units": "mL",
+   "d": true,
+   "s": "ANDH"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "Irreducible / tender hernia, vomiting, distension → bowel obstruction pathway, REFER",
+   "level": "red",
+   "d": 1,
+   "s": "ANDH"
+  },
+  {
+   "t": "Anticoagulated + sudden painful mass below umbilicus → rectus sheath haematoma: Hb, INR, US",
+   "level": "amber",
+   "d": 1,
+   "s": "CARNETT"
+  },
+  {
+   "t": "Hard, fixed, enlarging, > 5 cm or deep to fascia → REFER (sarcoma / desmoid); no excision here",
+   "level": "amber",
+   "d": 1,
+   "s": "USWALL"
+  },
+  {
+   "t": "Cyclical pain in a Caesarean scar → scar endometrioma",
+   "level": "blue",
+   "d": 1,
+   "s": "USWALL"
+  },
+  {
+   "t": "Fluctuant, warm → abscess: drain, cellulitis antibiotics per STG",
+   "level": "green",
+   "s": "HOSP:4.2"
+  }
+ ],
+ "notes": [
+  {
+   "t": "Examine standing and lying; ask to cough",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Check groins and all scars",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Umbilical hernia in children usually closes — refer if large / persists",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Percussion: resonant over bowel in a hernia",
+   "d": true,
+   "s": "CARNETT"
+  },
+  {
+   "t": "Draw a diagram in the notes",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Spigelian hernia hides under external oblique — US with Valsalva",
+   "d": true,
+   "s": "USWALL"
+  }
+ ]
+}

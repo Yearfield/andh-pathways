@@ -1,0 +1,896 @@
+{
+ "id": "lead-poisoning-adult",
+ "short": "Lead_Poisoning_Adult",
+ "title": "Lead poisoning (adult)",
+ "population": "Adults with occupational or environmental lead exposure, raised blood lead, colic, anaemia, neuropathy or encephalopathy",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "paedstg2026",
+  "pic2026",
+  "austinpb2026",
+  "nycchel2024",
+  "cdclead"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 1,
+   "title": "Diagnostic criteria",
+   "items": [
+    {
+     "t": "Venous blood lead (BLL) raised — 3 mL EDTA tube; capillary results must be confirmed venous",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "BLL ____ µg/dL (÷ 20.7 = µmol/L) · date ____",
+     "s": "austinpb2026:web",
+     "d": 1,
+     "k": "value"
+    },
+    {
+     "t": "Exposure source identified (§3)",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "FBC: anaemia, basophilic stippling",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Colic, constipation, neuropathy (wrist / foot drop), anaemia",
+     "s": "pic2026:slides",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Admit / refer = any one of",
+   "items": [
+    {
+     "t": "Encephalopathy: vomiting, lethargy, seizures, coma (usually BLL > 100 µg/dL)",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "BLL > 100 µg/dL → admit + chelate → REFER",
+     "s": "austinpb2026:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Symptomatic with BLL in chelation range",
+     "s": "austinpb2026:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Cannot be removed from the source (home / work)",
+     "s": "nycchel2024:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Lead foreign body / paint chips on X-ray",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Exposure history — sources in SA",
+   "items": [
+    {
+     "t": "Old flaking paint / renovation dust",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Battery recycling, smelting, scrap metal",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "Radiator repair, welding, construction",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "Firing ranges, bullets, sinkers",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "Glazed pottery, soldered cans / pipes",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "Traditional remedies, cosmetics (kohl / surma)",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "Mining / industrial dust on clothes",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Others exposed at home / work",
+     "s": "cdclead:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Gut"
+    },
+    {
+     "t": "Colic, constipation, vomiting, anorexia",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Pica / hand-to-mouth",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "h": "Brain / nerves"
+    },
+    {
+     "t": "Headache, poor concentration, weakness",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Seizures, drowsiness",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "h": "Diet"
+    },
+    {
+     "t": "Iron / calcium poor diet",
+     "s": "pic2026:slides",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Hypertension",
+     "s": "pic2026:slides",
+     "d": 1,
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "HGT ____ · Hb ____",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Neuro"
+    },
+    {
+     "t": "GCS, papilloedema",
+     "d": 1
+    },
+    {
+     "t": "Wrist / foot drop",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Ataxia",
+     "d": 1
+    },
+    {
+     "h": "General"
+    },
+    {
+     "t": "Pallor",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Gum lead line (Burton)",
+     "d": 1
+    },
+    {
+     "t": "Abdominal tenderness",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "h": "Growth"
+    },
+    {
+     "t": "Weight loss",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Immediate actions",
+   "items": [
+    {
+     "t": "REMOVE FROM SOURCE — quickest and safest way to lower BLL",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Phone Poisons Helpline 0861 555 777 (UFS 082 491 0160)",
+     "s": "adultstg2026:19.1",
+     "b": 1
+    },
+    {
+     "t": "Paint chips / pellets in gut on AXR → whole bowel irrigation / removal (discuss)",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Seizures → benzodiazepine per seizure pathway; no LP if encephalopathic (raised ICP)",
+     "s": "adultstg2026:14.16",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Venous BLL (repeat to confirm)",
+     "s": "cdclead:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "FBC + smear, ferritin / iron",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "U&E, creatinine, LFT, calcium, urate",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "AXR (paint chips); long-bone X-ray (lead lines) if child",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Lead encephalopathy",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Status epilepticus",
+     "s": "adultstg2026:14.16"
+    },
+    {
+     "t": "Severe anaemia",
+     "d": 1
+    },
+    {
+     "t": "AKI",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Ongoing ingestion (foreign body)",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Pregnancy (fetal risk)",
+     "d": 1
+    },
+    {
+     "t": "Iron deficiency",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Other household cases",
+     "s": "cdclead:web",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = LEAD ENCEPHALOPATHY or BLL needing chelation → stabilise, call Poisons Centre → REFER for chelation / ICU",
+   "s": "pic2026:slides",
+   "d": 1,
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT (symptomatic / source at home) or OUTPATIENT (remove source, iron + calcium, repeat BLL 2 weeks) — notify Category 2; continue on the inpatient chart",
+   "s": "pic2026:slides",
+   "d": 1,
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day",
+  "phase_note": "Remove source → Poisons Centre advice → chelation only if indicated (Section 21, toxicologist) → BLL at 2 weeks → household / workplace screening",
+  "columns": {
+   "feed": "Diet & exposure",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Neuro obs (GCS, seizures) 4-hourly",
+    "s": "pic2026:slides",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Intake / output (keep urine flowing during EDTA)",
+    "s": "nycchel2024:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "No further exposure: clothes, food, hands",
+    "s": "pic2026:slides",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Iron- and calcium-rich diet",
+    "s": "pic2026:slides",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Identify",
+    "lead": "Venous BLL, source, Poisons Centre call; notify.",
+    "feed": [
+     {
+      "t": "Iron / calcium diet; hand washing",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Venous BLL, FBC + smear, U&E, LFT, Ca; AXR",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Remove from source; notify Category 2",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Poisons Helpline 0861 555 777",
+      "s": "adultstg2026:19.1",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–2",
+    "phase": "Decide",
+    "feed": [
+     {
+      "t": "Exposure stopped?",
+      "s": "pic2026:slides",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "BLL result vs action band (score card)",
+      "s": "austinpb2026:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BLL 50–70 symptomatic / persistent 3 months, or ≥ 70: chelation per toxicologist (Section 21 DMSA / CaNa₂EDTA)",
+      "s": "austinpb2026:web",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "BLL > 100 µg/dL → admit + chelate → REFER",
+      "s": "austinpb2026:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–5",
+    "phase": "Chelate",
+    "feed": [
+     {
+      "t": "Oral fluids, urine output",
+      "s": "nycchel2024:web",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "FBC, U&E, LFT during chelation",
+      "s": "nycchel2024:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Chelation only as directed (toxicologist); stop iron while chelating",
+      "s": "nycchel2024:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 2",
+    "phase": "Repeat",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Repeat BLL 2 weeks after removal",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Still high / symptoms → DMSA course (toxicologist)",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Iron deficiency: treat per STG once chelation done",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 4+",
+    "phase": "Follow up",
+    "feed": [
+     {
+      "t": "Home / workplace made lead-safe",
+      "s": "nycchel2024:web",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "BLL every 1–3 months until falling",
+      "s": "nycchel2024:web",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Occupational health: remove from lead work if > 20 µg/dL",
+      "s": "austinpb2026:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If encephalopathy",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "NPO; restrict fluids to maintenance (cerebral oedema)",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "No LP; glucose, Na",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Seizures: benzodiazepine, then phenytoin per seizure pathway",
+      "s": "adultstg2026:14.16",
+      "b": 1
+     },
+     {
+      "t": "REFER ICU urgently for EDTA infusion + succimer / BAL (toxicologist)",
+      "s": "nycchel2024:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If gut foreign body",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "AXR: chips / pellets / sinker",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Whole bowel irrigation / endoscopic or surgical removal → REFER",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Repeat AXR until clear",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "Household / work",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "BLL for siblings / co-workers / pregnant contacts",
+      "s": "cdclead:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Environmental health via notification",
+      "s": "pic2026:slides",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Action bands (µg/dL)",
+   "items": [
+    {
+     "t": "10–50: remove source, repeat 1 month",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "50–70: chelate if symptomatic / 3 months",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "70–100: chelate",
+     "s": "austinpb2026:web",
+     "d": 1
+    },
+    {
+     "t": "> 100: chelate + admit",
+     "s": "austinpb2026:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Contacts",
+   "items": [
+    {
+     "t": "National Poisons Helpline 0861 555 777",
+     "s": "adultstg2026:19.1"
+    },
+    {
+     "t": "UFS Poisons line 082 491 0160",
+     "s": "adultstg2026:19.1"
+    },
+    {
+     "t": "AfriTox database (afritox.co.za)",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Notifiable Category 2",
+     "s": "pic2026:slides",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Drowsy / seizing → ICU",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "BLL rising despite removal → look for source",
+     "s": "pic2026:slides",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Chelation agents are Section 21 — order through toxicologist",
+     "s": "pic2026:slides",
+     "d": 1
+    },
+    {
+     "t": "Stop iron during chelation",
+     "s": "nycchel2024:web",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "No encephalopathy, eating",
+    "d": 1
+   },
+   {
+    "t": "Discharged to a lead-safe home",
+    "s": "nycchel2024:web",
+    "d": 1
+   },
+   {
+    "t": "Source removed / workplace notified",
+    "s": "pic2026:slides",
+    "d": 1
+   },
+   {
+    "t": "Notified Category 2",
+    "s": "pic2026:slides",
+    "d": 1
+   },
+   {
+    "t": "BLL repeat booked (2 weeks)",
+    "s": "pic2026:slides",
+    "d": 1
+   },
+   {
+    "t": "Iron / calcium plan",
+    "s": "pic2026:slides",
+    "d": 1
+   },
+   {
+    "t": "Contacts tested",
+    "s": "cdclead:web",
+    "d": 1
+   },
+   {
+    "t": "Return: vomiting, drowsiness, seizures",
+    "s": "pic2026:slides",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "BLL 2 weeks, then 1–3-monthly",
+    "s": "nycchel2024:web",
+    "d": 1
+   },
+   {
+    "t": "Occupational health",
+    "s": "cdclead:web",
+    "d": 1
+   },
+   {
+    "t": "FBC / iron",
+    "s": "pic2026:slides",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — lead poisoning (adult)",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Neuro",
+    "items": [
+     {
+      "t": "GCS, irritability, seizures",
+      "s": "pic2026:slides",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR, BP, T, RR",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Fluid",
+    "items": [
+     {
+      "t": "Intake, urine output (EDTA)",
+      "s": "nycchel2024:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Gut",
+    "items": [
+     {
+      "t": "Vomiting, colic, stools (chips passed)",
+      "s": "pic2026:slides",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Seizure, drowsiness, persistent vomiting",
+    "s": "pic2026:slides",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Urine output falling on chelation",
+    "s": "nycchel2024:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Headache + rising BP (raised ICP)",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Pica on the ward",
+    "d": 1
+   }
+  ],
+  "totals": [
+   "Intake (mL)",
+   "Urine (mL)",
+   "Chelation doses",
+   "Stools"
+  ]
+ }
+}

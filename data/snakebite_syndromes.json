@@ -1,0 +1,181 @@
+{
+ "id": "snakebite-syndromes",
+ "type": "range",
+ "short": "Snakebite_Syndromes",
+ "folder": "Snakebite_Syndromes",
+ "title": "Snakebite — treat the syndrome, not the photo",
+ "population": "All ages",
+ "age_range": "all",
+ "setting": "Casualty",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-12-14",
+ "badge": "cyto · neuro · mixed · haemo",
+ "tags": [
+  "envenomation",
+  "snakebite",
+  "toxicology",
+  "antivenom"
+ ],
+ "sources": [
+  {
+   "id": "ANDH",
+   "title": "ANDH clinician craft / local practice (not in a guideline)",
+   "type": "local",
+   "country": "ZA"
+  },
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  },
+  {
+   "id": "PHC",
+   "title": "STG & EML Primary Health Care, 2024 ed. (updated 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG / Maternity guideline (source named). Numbers are from the cited pages; recheck against the patient",
+ "inputs": [
+  {
+   "id": "time",
+   "label": "Time of bite",
+   "unit": "h"
+  },
+  {
+   "id": "swell",
+   "label": "Swelling edge (marked hourly)",
+   "unit": "cm"
+  }
+ ],
+ "top_question": {
+  "t": "Most snakes are never identified and photos are unreliable — observe ALL bites 24 h and manage by the syndrome that develops",
+  "s": "HOSP:19.2"
+ },
+ "components": [],
+ "tables": [
+  {
+   "title": "Envenomation syndromes in South Africa",
+   "head": [
+    "Syndrome",
+    "Snakes",
+    "Features",
+    "Antivenom"
+   ],
+   "rows": [
+    [
+     "Cytotoxic",
+     "Puff adder, Gaboon adder, spitting cobras (Mozambique, black-necked, zebra), stiletto snake, night adders, horned adders",
+     "Pain, swelling, bruising, blisters, necrosis, nodes, hypotension, coagulopathy",
+     "Polyvalent only for puff adder, Gaboon, Mozambique spitting cobra (+ unidentified with progressive severe swelling)"
+    ],
+    [
+     "Neurotoxic",
+     "Black / green mamba, non-spitting cobras (Cape, forest, snouted)",
+     "Pins and needles, metallic taste, blurred vision, ptosis, drooling, dysphagia, weakness → respiratory paralysis",
+     "Polyvalent for all (80–100 mL; up to 200 mL black mamba)"
+    ],
+    [
+     "Mixed",
+     "RINKHALS, berg adder, Péringuey's / desert mountain adder, garter, shield-nose, coral snake",
+     "Cytotoxic + neurotoxic; rinkhals also spits (venom in eye)",
+     "Polyvalent for rinkhals only; NOT effective for berg / small adders"
+    ],
+    [
+     "Haemotoxic",
+     "Boomslang, vine / twig snakes",
+     "Bleeding, may start > 24 h",
+     "Boomslang monovalent only"
+    ]
+   ],
+   "s": "HOSP:19.3"
+  }
+ ],
+ "formulas": [
+  {
+   "id": "cyto_dose",
+   "name": "Cytotoxic (unidentified)",
+   "expr": "50 mL polyvalent (puff adder 80 mL, Mozambique spitting cobra 100 mL)",
+   "vars": {},
+   "s": "HOSP:19.5"
+  },
+  {
+   "id": "neuro_dose",
+   "name": "Neurotoxic",
+   "expr": "80–100 mL (up to 200 mL black mamba)",
+   "vars": {},
+   "s": "HOSP:19.6"
+  },
+  {
+   "id": "give",
+   "name": "Give",
+   "expr": "adrenaline 0.25 mL 1:1000 SC first → antivenom in NaCl 200 mL over 30 min",
+   "vars": {},
+   "s": "HOSP:19.5"
+  },
+  {
+   "id": "wbct",
+   "name": "Clotting test (boomslang)",
+   "expr": "5 mL blood, dry glass tube, 20 min — repeat over days",
+   "vars": {},
+   "s": "HOSP:19.6"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "Any sign of neurotoxicity",
+   "level": "red",
+   "s": "HOSP:19.5"
+  },
+  {
+   "t": "Identified puff adder / Gaboon / Mozambique spitting cobra / rinkhals OR unidentified snake + progressive severe cytotoxicity",
+   "level": "red",
+   "s": "HOSP:19.5"
+  },
+  {
+   "t": "Severe = whole hand / foot in 1 h · to knee / elbow < 6 h · whole limb < 12 h · > 5 cm/h · necrosis · airway · Hb < 8, platelets < 100",
+   "level": "amber",
+   "s": "HOSP:19.5"
+  },
+  {
+   "t": "Same dose adults and children; be ready for anaphylaxis (10–30 %)",
+   "level": "amber",
+   "s": "HOSP:19.4"
+  },
+  {
+   "t": "Free State highveld / grassland: rinkhals and puff adder are the likely culprits — treat as mixed cyto-neurotoxic until proven otherwise",
+   "level": "blue",
+   "d": 1,
+   "s": "ANDH"
+  }
+ ],
+ "notes": [
+  {
+   "t": "No tourniquet, no cutting / sucking",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Crepe bandage only for neurotoxic bites (PHC)",
+   "s": "PHC:21.41"
+  },
+  {
+   "t": "No NSAIDs; morphine with caution in neurotoxic bites",
+   "s": "HOSP:19.4"
+  },
+  {
+   "t": "Fasciotomy seldom indicated",
+   "s": "HOSP:19.3"
+  },
+  {
+   "t": "Tetanus toxoid if none in 5 years",
+   "s": "HOSP:19.3"
+  },
+  {
+   "t": "Venom in eye → irrigation card; no antivenom in eye",
+   "s": "HOSP:19.7"
+  }
+ ]
+}

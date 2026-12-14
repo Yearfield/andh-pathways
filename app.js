@@ -635,7 +635,7 @@ function doses(d) {
       return g.h ? (f ? `<b>${esc(g.h.h)}</b> ${esc(f)}` : `<b>${esc(g.h.h)}</b>`) : esc(f); }).filter(Boolean);
     const shut = (S.bxc[d.id] ||= new Set()).has(i);
     return `<article class="box ${shut ? "closed" : ""}" id="b${i}"><h2><button class="bhead" data-box="${i}" aria-expanded="${!shut}"><span>${esc(b.title)}</span>${ico("down")}</button></h2>
-      <ul class="bsum" data-box-sum="${i}">${sum.map(x => `<li>${x}</li>`).join("")}</ul>${groups.map(g => `<div class="drug">
+      ${b.note ? `<div class="note bnote">${esc(b.note)}</div>` : ""}<ul class="bsum" data-box-sum="${i}">${sum.map(x => `<li>${x}</li>`).join("")}</ul>${groups.map(g => `<div class="drug">
       ${g.h ? `<div class="dh"><h3>${esc(g.h.h)}${dag(g.h)}</h3>${chip(g.h.s)}</div>` : ""}${g.lines.map(it => doseLine(d, it, g.h && g.h.s)).join("")}</div>`).join("")}</article>`;
   };
   const body = d.boxes.map(box).join("") +
@@ -774,7 +774,7 @@ function findIndex(d) {
     ["feed", "tests", "treatment"].forEach((k, seg) => add("Timeline", w + " · " + shortCol(c[k]), go, r[k], { seg })); });
   (d.differentials || []).forEach((x, i) => { const go = base + "differentials/" + i;
     add("Differentials", x.dx, go, [x.dx]); ["features", "confirm", "manage", "refer"].forEach(k => add("Differentials", x.dx, go, x[k])); });
-  d.boxes.forEach(b => { add("Doses", b.title, base + "doses", [b.title]); add("Doses", b.title, base + "doses", b.items); });
+  d.boxes.forEach(b => { add("Doses", b.title, base + "doses", [b.title, b.note].filter(Boolean)); add("Doses", b.title, base + "doses", b.items); }); // box note: an optional caveat line under the box title
   add("Doses", d.discharge.title, base + "doses", d.discharge.items); add("Doses", d.followup.title, base + "doses", d.followup.items);
   const n = d.nursing; add("Nursing", "Call the doctor", base + "nursing", n.call);
   (n.params || []).forEach(p => add("Nursing", p.h, base + "nursing", p.items)); add("Nursing", "Totals", base + "nursing", n.totals); add("Nursing", "Record sheet", base + "nursing", n.columns);

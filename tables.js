@@ -45,10 +45,17 @@ export function planFormula(f) {
   const cp = planCases(f); if (cp) return cp;
   const expr = String(f.expr || ""), eq = expr.indexOf("="); // no "=" (e.g. Mentzer "MCV ÷ RBC"): the whole text is the right side
   const lhs = eq < 0 ? "" : expr.slice(0, eq).trim(); let rhs = (eq < 0 ? expr : expr.slice(eq + 1)).trim();
-  if (/[<>≤≥=↑↓]/.test(rhs) || /\b(AND|OR)\b/.test(rhs)) return { id: f.id, calc: false };
-  const keys = Object.keys(f.vars || {}), byLower = Object.fromEntries(keys.map(k => [k.toLowerCase(), k]));
+  const keys = Object.keys(f.vars || {}), byLower = Object.fromEntries(keys.map(k => [k.toLowerCase(), k])), unit = k => String(f.vars[k] ?? "").trim();
   if (keys.some(k => isCat(f.vars[k]))) return { id: f.id, calc: false };
+  const reEsc = s => s.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&");
   if ("mlh" in byLower) rhs = rhs.replace(/\bmL\s*\/\s*h\b/g, "mlh"); // "mL/h × conc" when the declared var is mlh
+  // a compound unit written in place of its var: "µmol/L = µg/dL ÷ 20.7" with bll in µg/dL -> "bll ÷ 20.7" (only when one var has that unit)
+  keys.forEach(k => { const u = unit(k); if (/\//.test(u) && keys.filter(x => unit(x) === u).length === 1) rhs = rhs.split(u).join(` ${k} `); });
+  // a var's own unit written after it: "height cm × weight kg" -> "height × weight"
+  keys.forEach(k => { const u = unit(k); if (u && u !== "date") rhs = rhs.replace(new RegExp(`(^|[^\\w])(${reEsc(k)})\\s+${reEsc(u)}(?![\\w])`, "gi"), "$1$2"); });
+  const dates = keys.filter(k => unit(k) === "date");
+  if (dates.length) rhs = rhs.replace(/(\d+(?:\.\d+)?)\s*(?:days?|d)\b/g, "$1").replace(/\s*\([^()]*=[^()]*\)\s*$/, ""); // "EDD − 280 days" -> "EDD − 280"; drop a "(= +1 year − 3 months + 7 days)" remark
+  if (/[<>≤≥=↑↓]/.test(rhs) || /\b(AND|OR)\b/.test(rhs)) return { id: f.id, calc: false };
   rhs = rhs.replace(/([√∛])\s*(\([^()]*\)|[A-Za-z_]\w*|\d+(?:\.\d+)?)/g, (_, r, x) => `${r === "√" ? "sqrt" : "cbrt"}(${x})`); // √RR -> sqrt(RR), ∛RR -> cbrt(RR)
   // a var followed only by describing words up to the next operator stands for the var: "300 ÷ large squares R–R" -> "300 ÷ large", "STE ÷ S depth" -> "STE ÷ S"
   [...keys].sort((a, b) => b.length - a.length).forEach(k => {
@@ -62,16 +69,31 @@ export function planFormula(f) {
   rhs = n.replace(/[A-Za-z_][A-Za-z_0-9]*/g, (id, i) => fnAt(n, i, id) ? id.toLowerCase() : byLower[id.toLowerCase()]);
   const vars = [...new Set(ids.map(i => byLower[i.toLowerCase()]))];
   try { evalExpr(rhs, Object.fromEntries(vars.map(v => [v, 1]))); } catch { return { id: f.id, calc: false }; }
-  return { id: f.id, calc: true, lhs, out: lhsKey(lhs), rhs, vars };
+  // with date vars the result is a date (EDD − 280) or a number of days (today − LMP): moving every date by 1000 days moves a date result by 1000
+  let rkind = null;
+  const dv = vars.filter(v => dates.includes(v));
+  if (dv.length) {
+    const at = s => evalExpr(rhs, Object.fromEntries(vars.map(v => [v, (dates.includes(v) ? 20000 + s : 7)])));
+    const shift = at(1000) - at(0);
+    if (Math.abs(shift - 1000) < 1e-9) rkind = "date"; else if (Math.abs(shift) < 1e-9) rkind = "days"; else return { id: f.id, calc: false };
+  }
+  return { id: f.id, calc: true, lhs, out: lhsKey(lhs), rhs, vars, rkind };
 }
 // All formulas of a card. A value feeds other formulas only when exactly one formula produces that name (four "mL/h" formulas feed nothing).
+// A result named like another formula's var in other letter case ("LMP" vs lmp) feeds that var.
 export function planFormulas(formulas = []) {
   const plans = formulas.map(planFormula), count = {};
+  const varKeys = Object.fromEntries(formulas.flatMap(f => Object.keys(f.vars || {})).map(k => [k.toLowerCase(), k]));
+  plans.forEach(p => { if (p.calc && p.out && !Object.values(varKeys).includes(p.out) && varKeys[p.out.toLowerCase()]) p.out = varKeys[p.out.toLowerCase()]; });
   plans.forEach(p => { if (p.calc && p.out) count[p.out] = (count[p.out] || 0) + 1; });
   plans.forEach(p => { p.feeds = !!(p.calc && p.out && count[p.out] === 1); });
   return plans;
 }
-const pos = v => { if (v === "" || v == null) return NaN; const n = +v; return Number.isFinite(n) && n >= 0 ? n : NaN; }; // 0 is allowed (0 mL syrup); a division by 0 gives no result
+// a date typed as yyyy-mm-dd becomes a day number (days since 1970-01-01, UTC); day numbers format back to yyyy-mm-dd
+export const dayNum = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s ?? "").trim()); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) / 864e5 : NaN; };
+export const fmtDate = n => Number.isFinite(n) ? new Date(Math.round(n) * 864e5).toISOString().slice(0, 10) : "—";
+export const fmtDays = n => { if (!Number.isFinite(n)) return "—"; const d = Math.round(n); return `${Math.floor(d / 7)} w ${d % 7} d (${d} days)`; };
+const pos = v => { if (v === "" || v == null) return NaN; const dn = dayNum(v); if (Number.isFinite(dn)) return dn; const n = +v; return Number.isFinite(n) && n >= 0 ? n : NaN; }; // 0 is allowed (0 mL syrup); a division by 0 gives no result
 // Values typed by the user win; a blank var takes the value of the single formula that produces it.
 // Returns { values, cats, derived, results, picked } — picked[id] is the chosen case of a cut-point formula.
 export function solve(plans, typed = {}) {
@@ -112,7 +134,11 @@ export function createTableCards(H) {
     // a var not in inputs[] is labelled by its key, or by its unit when that is a description ("large squares", "QRS count")
     d.formulas.forEach(f => Object.entries(f.vars || {}).forEach(([k, u]) => { info[k] ||= /^[a-z]+(\s+[a-z]+)+$/i.test(String(u)) ? { label: u[0].toUpperCase() + u.slice(1), unit: "" } : { label: k, unit: u }; }));
     const order = [...(d.inputs || []).map(i => i.id).filter(k => need.includes(k)), ...need.filter(k => !(d.inputs || []).some(i => i.id === k))];
-    const one = k => isCat(info[k].unit) || isCat(fu[k])
+    const isDate = k => S.sc.dates.has(k);
+    if (isDate("today") && V().today == null) { const n = new Date(); V().today = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`; } // date var "today" starts at today
+    const one = k => isDate(k)
+      ? `<label class="ni"><span class="nl">${esc(info[k].label)}</span><span class="inp"><input type="date" data-tv="${esc(k)}" value="${esc(V()[k] ?? "")}" autocomplete="off"></span><span class="sub2" data-tauto="${esc(k)}"></span></label>`
+      : isCat(info[k].unit) || isCat(fu[k])
       ? `<fieldset class="rg compact ni"><legend class="rgl nl">${esc(info[k].label)}</legend>${[["M", "Male"], ["F", "Female"]].map(([v, t]) =>
         `<label class="ro"><input type="radio" name="tv-${esc(k)}" data-tv="${esc(k)}" value="${v}"${V()[k] === v ? " checked" : ""}>${t}</label>`).join("")}</fieldset>`
       : `<label class="ni"><span class="nl">${esc(info[k].label)}</span><span class="inp"><input type="number" inputmode="decimal" step="any" min="0" data-tv="${esc(k)}" value="${esc(V()[k] ?? "")}" autocomplete="off"><em>${esc(info[k].unit || "")}</em></span><span class="sub2" data-tauto="${esc(k)}"></span></label>`;
@@ -125,7 +151,7 @@ export function createTableCards(H) {
     const { results, values, cats, picked } = solve(plans, V());
     return plans.filter(p => p.calc).map(p => { const f = d.formulas.find(x => x.id === p.id), r = results[p.id], c = picked[p.id];
       const miss = p.vars.filter(v => !Number.isFinite(values[v]) && !cats[v]);
-      const shown = p.kind === "cases" ? (c ? `<b>${esc(`${c.pre ? c.pre + " " : ""}${c.raw}`)}</b> ${esc(p.unit)}` : "—") : Number.isFinite(r) ? `<b>${esc(fmt(r))}</b> ${esc(f.units || p.lhs || sumUnit(f, p))}` : "—";
+      const shown = p.kind === "cases" ? (c ? `<b>${esc(`${c.pre ? c.pre + " " : ""}${c.raw}`)}</b> ${esc(p.unit)}` : "—") : !Number.isFinite(r) ? "—" : p.rkind === "date" ? `<b>${esc(fmtDate(r))}</b>` : p.rkind === "days" ? `<b>${esc(fmtDays(r))}</b>` : `<b>${esc(fmt(r))}</b> ${esc(f.units || p.lhs || sumUnit(f, p))}`;
       const why = Number.isFinite(r) ? "" : miss.length ? ` · enter ${miss.map(esc).join(", ")}` : p.kind === "cases" ? " · no cut-point listed for these values" : "";
       return `<div class="sbn l-grey"><b>${esc(f.name)}</b> <span class="zv">${shown}</span>${mark(f)}
         <div class="sub2"><code>${esc(f.expr)}</code>${typeof f.range === "string" && f.range ? ` · ${esc(f.range)}` : ""}${why}</div></div>`; }).join("");
@@ -139,6 +165,7 @@ export function createTableCards(H) {
     if (!S.sc || S.sc.id !== id) { S.sc = { id, d, e, v: {}, kind: "tables", cor: new Set() }; const w = srcCheck(d); if (w.length) console.warn(`Card ${id}:\n - ` + w.join("\n - ")); }
     S.sc.d = d; S.sc.e = e; S.sc.kind = "tables";
     const plans = S.sc.plans = planFormulas(d.formulas);
+    S.sc.dates = new Set([...(d.inputs || []).filter(i => i.unit === "date").map(i => i.id), ...d.formulas.flatMap(f => Object.entries(f.vars || {}).filter(([, u]) => u === "date").map(([k]) => k))]); // vars typed as dates
     const textOnly = d.formulas.filter((f, i) => !plans[i].calc);
     app.innerHTML = cardHeader(d, TYPE_LABEL[d.type] || "Card").replace("{{extra}}", "") + `<main class="fade scorepage sc22 vit" id="tables22"><p class="hint">${esc(d.setting)} · ${esc(d.hospital)} · updated ${esc(d.updated)}. ${esc(d.dagger_note || "")}</p>
       ${d.top_question ? `<div class="sbn l-amber"><b>${esc(d.top_question.t)}</b>${mark(d.top_question)}</div>` : ""}
@@ -157,10 +184,11 @@ export function createTableCards(H) {
     const d = S.sc?.d; if (!d || !$("#tc-out")) return;
     const { derived, values } = solve(S.sc.plans, V());
     $("#tc-out").innerHTML = outHtml(d, S.sc.plans);
-    $$("[data-tauto]").forEach(el => { const k = el.dataset.tauto, from = derived[k]; el.textContent = from ? `= ${fmt(values[k])} from ${d.formulas.find(f => f.id === from).name}` : ""; });
+    $$("[data-tauto]").forEach(el => { const k = el.dataset.tauto, from = derived[k]; el.textContent = from ? `= ${S.sc.dates.has(k) ? fmtDate(values[k]) : fmt(values[k])} from ${d.formulas.find(f => f.id === from).name}` : ""; });
   }
   const live = () => S.sc?.kind === "tables" && $("#tables22");
   document.addEventListener("input", ev => { const t = ev.target; if (!live() || !t.dataset?.tv) return; V()[t.dataset.tv] = t.value; update(); });
-  document.addEventListener("click", ev => { if (!live() || !ev.target.closest?.("[data-treset]")) return; S.sc.v = {}; $$("[data-tv]").forEach(i => { if (i.type === "radio") i.checked = false; else i.value = ""; }); update(); });
+  document.addEventListener("click", ev => { if (!live() || !ev.target.closest?.("[data-treset]")) return; const today = S.sc.v.today; S.sc.v = {}; $$("[data-tv]").forEach(i => { if (i.type === "radio") i.checked = false; else i.value = ""; });
+    if (S.sc.dates.has("today") && today) { S.sc.v.today = today; const i = $('[data-tv="today"]'); if (i) i.value = today; } update(); }); // Clear keeps today's date
   return { render };
 }

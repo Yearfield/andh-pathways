@@ -1,0 +1,1087 @@
+{
+ "id": "neck-swelling-paeds",
+ "short": "Neck_Swelling_Paeds",
+ "title": "Acute swelling at the jaw / upper neck — mumps or Ludwig's? (child)",
+ "population": "Children and adolescents with acute swelling at the angle of the jaw, below the jaw or under the chin",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "paedstg2026",
+  "phcstg2026",
+  "statludwig2025"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Stridor / drooling with sore throat → Croup_Paeds (epiglottitis) / Strep_Throat_Paeds (PTA)",
+     "s": "paedstg2026:15.29",
+     "b": 1
+    },
+    {
+     "t": "Neonate → neonatal team",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Trauma / bites → trauma pathway",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "AIRWAY FIRST — any of these = resus, senior, REFER",
+   "items": [
+    {
+     "t": "Stridor, voice change, cannot lie flat, sits forward",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Drooling / cannot swallow saliva",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    },
+    {
+     "t": "Floor of mouth raised, tongue pushed up / out",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Swelling BOTH sides below the jaw AND under the chin, woody hard",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Do not lie the child down; no throat exam if epiglottitis possible; nebulised adrenaline and IV steroid are bridges only",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Where is the swelling? (palpate with child sitting)",
+   "items": [
+    {
+     "t": "PAROTID: in front of / below the ear, fills the angle of the jaw, lifts the earlobe; doughy, tender; red Stensen duct opposite upper 2nd molar",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "SUBMANDIBULAR: below the body of the mandible, angle of jaw still felt",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "SUBMENTAL + bilateral submandibular + raised floor of mouth = LUDWIG'S",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Discrete mobile lumps along the neck = lymph nodes",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Side ☐ R ☐ L ☐ both · size ____ cm · fluctuant ☐",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Road to Health booklet",
+   "items": [
+    {
+     "t": "Immunisations (hexavalent, measles)",
+     "s": "paedstg2026:8.9"
+    },
+    {
+     "t": "Mumps contact 2–3 weeks ago",
+     "s": "phcstg2026:10.15"
+    },
+    {
+     "t": "Dental caries / recent extraction",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "t": "HIV status (parotid = test)",
+     "s": "phcstg2026:11.28"
+    },
+    {
+     "t": "TB contact",
+     "s": "paedstg2026:17.1"
+    },
+    {
+     "t": "Growth / SAM",
+     "d": 1
+    },
+    {
+     "t": "Sickle cell / immunosuppression",
+     "s": "statludwig2025:web",
+     "d": 1
+    },
+    {
+     "t": "Antibiotics already given",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Onset"
+    },
+    {
+     "t": "Fever then jaw pain on chewing (mumps)",
+     "s": "phcstg2026:10.15"
+    },
+    {
+     "t": "Toothache then swelling (dental)",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "h": "Danger"
+    },
+    {
+     "t": "Difficulty swallowing / breathing, voice change",
+     "s": "paedstg2026:17.1"
+    },
+    {
+     "t": "Cannot open mouth (trismus)",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "h": "Mumps complications"
+    },
+    {
+     "t": "Abdominal pain, testicular pain, headache / vomiting",
+     "s": "phcstg2026:10.16"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside age-appropriate norms or the child's documented baseline",
+   "items": [
+    {
+     "t": "Abnormal HR for age",
+     "k": "yn"
+    },
+    {
+     "t": "Abnormal RR / respiratory distress for age",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Poor perfusion (cap refill, cold peripheries)",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Toxic-looking",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "SpO₂ ____ · HGT ____ · weight ____ kg",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Mouth (if safe)"
+    },
+    {
+     "t": "Teeth: caries, abscess, tapping pain",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "t": "Floor of mouth, tongue position",
+     "s": "statludwig2025:web",
+     "d": 1
+    },
+    {
+     "t": "Tonsils, uvula, membrane",
+     "s": "paedstg2026:17.3"
+    },
+    {
+     "h": "Neck"
+    },
+    {
+     "t": "Angle of jaw obscured?",
+     "d": 1
+    },
+    {
+     "t": "Woody / fluctuant / warm",
+     "s": "statludwig2025:web",
+     "d": 1
+    },
+    {
+     "t": "Neck extension / torticollis",
+     "s": "paedstg2026:17.1"
+    },
+    {
+     "h": "Elsewhere"
+    },
+    {
+     "t": "Testes, abdomen, meningism",
+     "s": "phcstg2026:10.16"
+    },
+    {
+     "t": "Generalised nodes, oral thrush",
+     "s": "phcstg2026:11.28"
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Immediate treatment",
+   "items": [
+    {
+     "t": "Mumps: paracetamol 10–15 mg/kg 6-hourly, fluids, soft food, isolate",
+     "s": "phcstg2026:10.15",
+     "b": 1
+    },
+    {
+     "t": "Dental abscess (no airway signs): amoxicillin 10–20 mg/kg 8-hourly + metronidazole 7.5 mg/kg 8-hourly × 5 d, refer dentist",
+     "s": "phcstg2026:1.2",
+     "b": 1
+    },
+    {
+     "t": "Ludwig's / deep neck infection: IV amoxicillin/clavulanate 25 mg/kg now (deep-neck dose, PAED 17.1) — do not wait for transfer",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    },
+    {
+     "t": "Hydrate IV / NGT if not swallowing",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Blood cultures (deep neck infection)",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    },
+    {
+     "t": "Lateral neck X-ray only if airway safe (retropharyngeal)",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    },
+    {
+     "t": "Ultrasound neck (abscess vs cellulitis vs nodes)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HIV test (parotid enlargement)",
+     "s": "phcstg2026:11.28",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Ludwig's angina",
+     "s": "statludwig2025:web",
+     "d": 1
+    },
+    {
+     "t": "Retropharyngeal abscess",
+     "s": "paedstg2026:17.1"
+    },
+    {
+     "t": "Peritonsillar abscess",
+     "s": "paedstg2026:17.3"
+    },
+    {
+     "t": "Epiglottitis",
+     "s": "paedstg2026:15.29"
+    },
+    {
+     "t": "Diphtheria (bull neck)",
+     "s": "paedstg2026:8.9"
+    },
+    {
+     "t": "Mumps meningo-encephalitis",
+     "s": "phcstg2026:10.16"
+    },
+    {
+     "t": "Orchitis / pancreatitis",
+     "s": "phcstg2026:10.16"
+    },
+    {
+     "t": "TB / HIV nodes",
+     "s": "paedstg2026:17.1"
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = LUDWIG'S / deep neck abscess / airway threat → airway, IV antibiotics → REFER ENT / maxillofacial (± PICU) urgently",
+   "s": "statludwig2025:web",
+   "d": 1,
+   "b": 1
+  },
+  {
+   "t": "11. MUMPS (non-toxic, parotid) → home with analgesia + isolation; ADMIT if not drinking or complications — continue on the inpatient chart",
+   "s": "phcstg2026:10.15",
+   "b": 1
+  }
+ ],
+ "differentials": [
+  {
+   "dx": "Ludwig's angina (floor-of-mouth cellulitis)",
+   "branch": "If Ludwig's / deep neck",
+   "features": [
+    {
+     "t": "Bilateral brawny submandibular + submental swelling, raised floor of mouth, elevated tongue, drooling, trismus, dental source, toxic",
+     "s": "statludwig2025:web",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical; do not delay airway for imaging; blood cultures",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Airway (senior, sitting up); amoxicillin/clavulanate IV 25 mg/kg; adjunct IV steroid / nebulised adrenaline",
+     "s": "statludwig2025:web",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — urgent ENT / maxillofacial, PICU",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Retropharyngeal abscess",
+   "branch": "If Ludwig's / deep neck",
+   "features": [
+    {
+     "t": "Fever, dysphagia, drooling, neck extension / torticollis, midline posterior pharyngeal swelling; stridor if severe",
+     "s": "paedstg2026:17.1"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Lateral neck X-ray (prevertebral widening); blood cultures",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Amoxicillin/clavulanate IV 25 mg/kg; hydrate; protect airway",
+     "s": "paedstg2026:17.1"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — all, ENT drainage",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Peritonsillar abscess",
+   "branch": "If Ludwig's / deep neck",
+   "features": [
+    {
+     "t": "Sore throat, drooling, trismus, uvula pushed across, unilateral",
+     "s": "paedstg2026:17.3"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical; blood culture",
+     "s": "paedstg2026:17.3",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Amoxicillin/clavulanate IV 25 mg/kg → PO 45 mg/kg 12-hourly (Strep_Throat_Paeds)",
+     "s": "paedstg2026:17.3"
+    }
+   ],
+   "refer": [
+    {
+     "t": "If drainage needed / not responding",
+     "s": "paedstg2026:17.3",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Diphtheria",
+   "branch": "If Ludwig's / deep neck",
+   "features": [
+    {
+     "t": "Bull neck, grey adherent membrane, low-grade fever, unvaccinated",
+     "s": "paedstg2026:8.9"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Throat / membrane swab — tell lab; notify NICD",
+     "s": "paedstg2026:8.9",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Isolate (N95), penicillin, diphtheria antitoxin",
+     "s": "paedstg2026:8.10"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y",
+     "s": "paedstg2026:8.11",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Dental abscess with facial cellulitis",
+   "branch": "If dental / bacterial",
+   "features": [
+    {
+     "t": "Toothache, swelling next to tooth / face, pain on tapping, restricted opening",
+     "s": "phcstg2026:1.2"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Look at the teeth; US if fluctuant",
+     "s": "phcstg2026:1.2",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Amoxicillin 10–20 mg/kg 8-hourly + metronidazole 7.5 mg/kg 8-hourly × 5 d",
+     "s": "phcstg2026:1.2"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Dentist; spreading below jaw → treat as Ludwig's",
+     "s": "phcstg2026:1.2",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Acute suppurative parotitis",
+   "branch": "If dental / bacterial",
+   "features": [
+    {
+     "t": "Unilateral, red, very tender parotid, pus from Stensen duct on massage; dehydrated / ill child",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Pus swab; US for abscess",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Hydrate; IV / oral anti-staphylococcal antibiotic (cloxacillin)",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "If abscess",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Mumps parotitis",
+   "branch": "If mumps",
+   "features": [
+    {
+     "t": "Fever, pain on chewing, tender doughy swelling at angle of jaw, one side then the other, contact 2–3 weeks earlier",
+     "s": "phcstg2026:10.15"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical",
+     "s": "phcstg2026:10.15",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Paracetamol, fluids, soft food, oral hygiene; isolate until swelling subsides",
+     "s": "phcstg2026:10.15"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Abdominal pain, orchitis, meningo-encephalitis",
+     "s": "phcstg2026:10.16",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Cervical lymphadenitis (bacterial, TB, HIV)",
+   "branch": "If dental / bacterial",
+   "features": [
+    {
+     "t": "Discrete node(s), angle of jaw palpable; TB contact, HIV; persistent parotid enlargement in HIV",
+     "s": "phcstg2026:11.28"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "US, HIV test, TB work-up",
+     "s": "phcstg2026:11.28",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Treat cause (TB / HIV pathways)",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "If fluctuant / not resolving",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "chart": {
+  "unit": "Time / day",
+  "phase_note": "Airway first → decide parotid vs floor of mouth → IV antibiotic for deep infection now → refer drainage · mumps: supportive, isolate",
+  "columns": {
+   "feed": "Airway & fluids",
+   "tests": "Tests",
+   "treatment": "Treatment (per kg)"
+  },
+  "standing": [
+   {
+    "t": "Sit up; never lie a drooling child flat",
+    "s": "statludwig2025:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "SpO₂, RR, voice, drooling hourly if deep infection",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Mark swelling edges with pen + time",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Fluids: oral / IV / NGT if not swallowing",
+    "s": "paedstg2026:17.1",
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "0 h",
+    "phase": "Airway",
+    "lead": "Airway check first; then site the swelling; antibiotics now if deep infection.",
+    "feed": [
+     {
+      "t": "Oxygen if SpO₂ low; airway kit at bedside",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Blood culture (deep infection); HIV test",
+      "s": "paedstg2026:17.1",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Deep infection: amoxicillin/clavulanate IV 25 mg/kg 8-hourly",
+      "s": "paedstg2026:17.1",
+      "b": 1
+     },
+     {
+      "t": "Paracetamol 10–15 mg/kg 6-hourly",
+      "s": "phcstg2026:10.15",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "1–6 h",
+    "phase": "Watch",
+    "feed": [
+     {
+      "t": "Swallowing saliva?",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Swelling past pen line? US neck",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Any airway sign → REFER now (ENT / PICU)",
+      "s": "statludwig2025:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1–2",
+    "phase": "Ward",
+    "feed": [
+     {
+      "t": "Soft food, fluids",
+      "s": "phcstg2026:10.15"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Culture result",
+      "s": "paedstg2026:17.1"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Improving → continue; not → drainage referral",
+      "s": "paedstg2026:17.1",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 3–7",
+    "phase": "Step down",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Oral amoxicillin/clavulanate 45 mg/kg 12-hourly to complete 14 d (deep neck)",
+      "s": "paedstg2026:17.2",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Discharge",
+    "phase": "Home",
+    "feed": [
+     {
+      "t": "Eating and drinking",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Dental follow-up for source",
+      "s": "phcstg2026:1.2",
+      "b": 1
+     },
+     {
+      "t": "Mumps: school 1 week after swelling started",
+      "s": "phcstg2026:10.15"
+     }
+    ]
+   },
+   {
+    "label": "If Ludwig's / deep neck",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "NPO, IV fluids, sitting up",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "No imaging that delays airway",
+      "s": "statludwig2025:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Amoxicillin/clavulanate IV 25 mg/kg; consider IV dexamethasone and nebulised adrenaline as bridge",
+      "s": "statludwig2025:web",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "REFER urgently: ENT / maxillofacial; intubation by most experienced",
+      "s": "statludwig2025:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If dental / bacterial",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Oral fluids",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Teeth; pus swab",
+      "s": "phcstg2026:1.2"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Amoxicillin 10–20 mg/kg 8-hourly + metronidazole 7.5 mg/kg 8-hourly × 5 d",
+      "s": "phcstg2026:1.2",
+      "b": 1
+     },
+     {
+      "t": "Suppurative parotitis: cloxacillin, hydrate",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If mumps",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Fluids, soft food, oral hygiene",
+      "s": "phcstg2026:10.15",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Testes, abdomen, meningism daily",
+      "s": "phcstg2026:10.16",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Paracetamol; isolate (infectious 3 d before to 7 d after swelling)",
+      "s": "phcstg2026:10.15",
+      "b": 1
+     },
+     {
+      "t": "Complication → refer",
+      "s": "phcstg2026:10.16",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Amoxicillin/clavulanate IV 25 mg/kg → PO 45 mg/kg 12-hourly (max 1.5 g)",
+     "s": "paedstg2026:17.2"
+    },
+    {
+     "t": "Amoxicillin 10–20 mg/kg 8-hourly × 5 d (dental)",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "t": "Metronidazole 7.5 mg/kg 8-hourly × 5 d",
+     "s": "phcstg2026:1.2"
+    },
+    {
+     "t": "Paracetamol 10–15 mg/kg 6-hourly",
+     "s": "phcstg2026:10.15"
+    }
+   ]
+  },
+  {
+   "title": "Mumps vs Ludwig's",
+   "items": [
+    {
+     "t": "Mumps: angle of jaw filled, earlobe lifted, can swallow, not toxic",
+     "s": "phcstg2026:10.15"
+    },
+    {
+     "t": "Ludwig's: below jaw + under chin both sides, tongue raised, drooling, toxic",
+     "s": "statludwig2025:web",
+     "d": 1
+    },
+    {
+     "t": "No SA STG section on Ludwig's — StatPearls used; antibiotic dose borrowed from PAED 17.1",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Stridor / drooling / tongue raised → REFER now",
+     "s": "statludwig2025:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Retropharyngeal → REFER all",
+     "s": "paedstg2026:17.1",
+     "b": 1
+    },
+    {
+     "t": "Mumps + abdominal / testicular pain / meningism → refer",
+     "s": "phcstg2026:10.16",
+     "b": 1
+    },
+    {
+     "t": "Membrane → diphtheria, notify",
+     "s": "paedstg2026:8.9"
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "No airway signs; swallowing",
+    "d": 1
+   },
+   {
+    "t": "Afebrile 24 h (bacterial)",
+    "d": 1
+   },
+   {
+    "t": "Oral antibiotic supply + end date",
+    "s": "paedstg2026:17.2"
+   },
+   {
+    "t": "Dental review booked",
+    "s": "phcstg2026:1.2"
+   },
+   {
+    "t": "HIV result acted on",
+    "s": "phcstg2026:11.28"
+   },
+   {
+    "t": "Mumps: isolation advice, school 1 week",
+    "s": "phcstg2026:10.15"
+   },
+   {
+    "t": "Return: drooling, noisy breathing, cannot swallow",
+    "d": 1
+   },
+   {
+    "t": "Return: testicular / abdominal pain, headache",
+    "s": "phcstg2026:10.16"
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Review 48 h (bacterial)",
+    "d": 1
+   },
+   {
+    "t": "Dentist",
+    "s": "phcstg2026:1.2"
+   },
+   {
+    "t": "Catch up immunisations",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — neck swelling (child)",
+  "period": "24 hours, 2-hourly rows",
+  "params": [
+   {
+    "h": "Airway",
+    "items": [
+     {
+      "t": "Drooling, voice, stridor, position",
+      "s": "statludwig2025:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "RR, SpO₂, HR, T",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Swelling",
+    "items": [
+     {
+      "t": "Past pen line? tongue / floor of mouth",
+      "s": "statludwig2025:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Intake",
+    "items": [
+     {
+      "t": "Oral / IV fluids",
+      "s": "paedstg2026:17.1"
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Drooling, stridor, voice change",
+    "s": "statludwig2025:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "SpO₂ falling, cannot lie down",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Swelling spreading past line",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Testicular / abdominal pain (mumps)",
+    "s": "phcstg2026:10.16"
+   }
+  ],
+  "totals": [
+   "Intake (mL)",
+   "Urine",
+   "Antibiotic doses",
+   "Paracetamol doses"
+  ]
+ }
+}

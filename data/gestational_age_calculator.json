@@ -1,0 +1,293 @@
+{
+ "id": "gestational-age-calculator",
+ "type": "calculator",
+ "short": "Gestational_Age",
+ "folder": "Gestational_Age",
+ "title": "Gestational age from EDD / LMP / ultrasound",
+ "population": "Pregnant women",
+ "age_range": "pregnancy",
+ "setting": "ANC / labour ward / casualty",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-12-14",
+ "badge": "EDD − 280 d = LMP",
+ "tags": [
+  "obstetrics",
+  "antenatal",
+  "dating",
+  "calculation"
+ ],
+ "sources": [
+  {
+   "id": "ACOG",
+   "title": "ACOG/AIUM/SMFM Committee Opinion 700: Methods for estimating the due date, 2017 (reaffirmed 2022)",
+   "type": "guideline",
+   "country": "US"
+  },
+  {
+   "id": "ANDH",
+   "title": "ANDH clinician craft / local practice (not in a guideline)",
+   "type": "local",
+   "country": "ZA"
+  },
+  {
+   "id": "MAT",
+   "title": "National Integrated Maternal and Perinatal Care Guidelines for South Africa, 5th ed. 2024",
+   "type": "guideline",
+   "country": "ZA"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG / Maternity guideline (source named). Numbers are from the cited pages; recheck against the patient",
+ "inputs": [
+  {
+   "id": "today",
+   "label": "Today",
+   "unit": "date"
+  },
+  {
+   "id": "edd",
+   "label": "EDD",
+   "unit": "date"
+  },
+  {
+   "id": "lmp",
+   "label": "LMP (first day)",
+   "unit": "date"
+  },
+  {
+   "id": "cycle",
+   "label": "Usual cycle",
+   "unit": "days"
+  },
+  {
+   "id": "us_ga",
+   "label": "Ultrasound GA",
+   "unit": "weeks+days"
+  }
+ ],
+ "top_question": {
+  "t": "Use the FIRST recorded estimate (and its EDD) for the rest of the pregnancy — change only with important new information; write the method on the card",
+  "s": "MAT:36"
+ },
+ "components": [],
+ "tables": [
+  {
+   "title": "Days before EDD → gestational age (weeks+days) — computed",
+   "head": [
+    "Days to EDD",
+    "GA",
+    "Days to EDD",
+    "GA"
+   ],
+   "rows": [
+    [
+     "0",
+     "40+0",
+     "70",
+     "30+0"
+    ],
+    [
+     "7",
+     "39+0",
+     "84",
+     "28+0"
+    ],
+    [
+     "14",
+     "38+0",
+     "112",
+     "24+0"
+    ],
+    [
+     "21",
+     "37+0",
+     "140",
+     "20+0"
+    ],
+    [
+     "28",
+     "36+0",
+     "168",
+     "16+0"
+    ],
+    [
+     "42",
+     "34+0",
+     "196",
+     "12+0"
+    ],
+    [
+     "56",
+     "32+0",
+     "",
+     ""
+    ]
+   ],
+   "d": 1,
+   "note": "Past the EDD: GA = 40+0 plus days past EDD (e.g. 10 days past = 41+3)."
+  },
+  {
+   "title": "When ultrasound replaces LMP dating (redate if difference is MORE than)",
+   "head": [
+    "GA at scan",
+    "Measure",
+    "Redate if >"
+   ],
+   "rows": [
+    [
+     "≤ 8+6 wk",
+     "CRL",
+     "5 days"
+    ],
+    [
+     "9+0 – 13+6",
+     "CRL",
+     "7 days"
+    ],
+    [
+     "14+0 – 15+6",
+     "BPD, HC, AC, FL",
+     "7 days"
+    ],
+    [
+     "16+0 – 21+6",
+     "BPD, HC, AC, FL",
+     "10 days"
+    ],
+    [
+     "22+0 – 27+6",
+     "BPD, HC, AC, FL",
+     "14 days"
+    ],
+    [
+     "≥ 28+0",
+     "BPD, HC, AC, FL",
+     "21 days (beware SGA)"
+    ]
+   ],
+   "s": "ACOG",
+   "d": 1
+  }
+ ],
+ "formulas": [
+  {
+   "id": "ga_from_edd",
+   "name": "GA from EDD",
+   "expr": "GA (days) = 280 − (EDD − today)",
+   "vars": {
+    "edd": "date",
+    "today": "date"
+   },
+   "units": "days → weeks+days",
+   "d": true,
+   "s": "ACOG"
+  },
+  {
+   "id": "lmp_from_edd",
+   "name": "LMP from EDD",
+   "expr": "LMP = EDD − 280 days",
+   "vars": {
+    "edd": "date"
+   },
+   "d": true,
+   "s": "ACOG"
+  },
+  {
+   "id": "edd_from_lmp",
+   "name": "EDD from LMP (Naegele)",
+   "expr": "EDD = LMP + 280 d (= +1 year − 3 months + 7 days)",
+   "vars": {
+    "lmp": "date"
+   },
+   "d": true,
+   "s": "ACOG"
+  },
+  {
+   "id": "ga_from_lmp",
+   "name": "GA from LMP",
+   "expr": "GA (days) = today − LMP",
+   "vars": {
+    "lmp": "date",
+    "today": "date"
+   },
+   "s": "MAT:36"
+  },
+  {
+   "id": "cycle_adj",
+   "name": "Long / short cycle",
+   "expr": "EDD + (cycle − 28) days",
+   "vars": {
+    "cycle": "days"
+   },
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "id": "us_edd",
+   "name": "EDD from scan",
+   "expr": "EDD = scan date + (280 − US GA days)",
+   "vars": {
+    "us_ga": "days"
+   },
+   "d": true,
+   "s": "ACOG"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "LMP valid only if sure, regular cycles, and SFH / palpation agree (within 2–3 wk below umbilicus, 4 wk above)",
+   "level": "green",
+   "s": "MAT:36"
+  },
+  {
+   "t": "LMP unknown / unreliable → SFH plotted on the 50th centile of the SFH chart (singleton, no early scan)",
+   "level": "amber",
+   "s": "MAT:36"
+  },
+  {
+   "t": "SFH of little value < 20 cm and ≥ 35 cm",
+   "level": "amber",
+   "s": "MAT:36"
+  },
+  {
+   "t": "Ultrasound before 24 wk: reasonably accurate. After 24 wk: less reliable — use only if no other dating and biometry concordant",
+   "level": "blue",
+   "s": "MAT:36"
+  },
+  {
+   "t": "Around 20 wk: ≥ 10 days discordance between BPD, FL, AC → refer within 1 week",
+   "level": "red",
+   "s": "MAT:168"
+  }
+ ],
+ "notes": [
+  {
+   "t": "SFH only from 18 weeks",
+   "s": "MAT:35"
+  },
+  {
+   "t": "One routine scan at 18–24 wk where available",
+   "s": "MAT:168"
+  },
+  {
+   "t": "Late booker, no scan: dating uncertain — say so on the card",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Hormonal contraception / recent pregnancy → LMP unreliable",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "t": "Third-trimester scan: small fetus may be SGA, not wrong dates",
+   "d": true,
+   "s": "ACOG"
+  },
+  {
+   "t": "Write GA as weeks+days (e.g. 34+2)",
+   "d": true,
+   "s": "ANDH"
+  }
+ ]
+}

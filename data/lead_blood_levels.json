@@ -1,0 +1,270 @@
+{
+ "id": "lead-blood-levels",
+ "type": "range",
+ "short": "Lead_Blood_Levels",
+ "folder": "Lead_Poisoning",
+ "title": "Lead poisoning — blood lead level (BLL) action bands",
+ "population": "Children and adults",
+ "age_range": "all",
+ "setting": "Ward / OPD",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-12-14",
+ "badge": "µg/dL ÷ 20.7 = µmol/L",
+ "tags": [
+  "toxicology",
+  "lead",
+  "poisoning",
+  "paediatric",
+  "occupational",
+  "chelation"
+ ],
+ "sources": [
+  {
+   "id": "ANDH",
+   "title": "ANDH clinician craft / local practice (not in a guideline)",
+   "type": "local",
+   "country": "ZA"
+  },
+  {
+   "id": "AUSTIN",
+   "title": "Austin Clinical Toxicology Service guideline: Lead (Pb), v4, 2026",
+   "type": "guideline",
+   "country": "AU"
+  },
+  {
+   "id": "CDC",
+   "title": "CDC Childhood Lead Poisoning Prevention: recommended actions based on blood lead level (BLRV 3.5 µg/dL)",
+   "type": "guideline",
+   "country": "US"
+  },
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  },
+  {
+   "id": "NYC",
+   "title": "NYC Health: Recommended chelation protocol for children with BLL ≥ 45 µg/dL (2024)",
+   "type": "guideline",
+   "country": "US"
+  },
+  {
+   "id": "PIC",
+   "title": "Browne B. Lead poisoning: diagnosis and management, Poisons Information Centre, Red Cross War Memorial Children's Hospital (NDoH Knowledge Hub, Apr 2026)",
+   "type": "lecture",
+   "country": "ZA"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG / Maternity guideline (source named). Numbers are from the cited pages; recheck against the patient",
+ "inputs": [
+  {
+   "id": "bll",
+   "label": "Venous BLL",
+   "unit": "µg/dL"
+  },
+  {
+   "id": "age",
+   "label": "Age",
+   "unit": "y"
+  },
+  {
+   "id": "bsa",
+   "label": "BSA (child)",
+   "unit": "m²"
+  }
+ ],
+ "top_question": {
+  "t": "Not in the SA STG (notifiable only). Call the Poisons Helpline 0861 555 777 for every BLL needing chelation; remove from source first",
+  "s": "PIC",
+  "d": true
+ },
+ "components": [],
+ "tables": [
+  {
+   "title": "Child — venous BLL (µg/dL) → action",
+   "head": [
+    "BLL",
+    "µmol/L",
+    "Action"
+   ],
+   "rows": [
+    [
+     "≥ 3.5",
+     "≥ 0.17",
+     "Above reference value: confirm venous, find source, iron / calcium diet (CDC)"
+    ],
+    [
+     "5–50",
+     "0.24–2.4",
+     "Remove from source; repeat in 1 month; chelate if symptomatic (Austin)"
+    ],
+    [
+     "45–69",
+     "2.2–3.3",
+     "Chelate: succimer 1050 mg/m²/day ÷ 8-hourly × 5 d, then 700 mg/m²/day ÷ 12-hourly × 14 d (NYC)"
+    ],
+    [
+     "≥ 70",
+     "≥ 3.4",
+     "ADMIT. Succimer + CaNa₂EDTA 250 mg/m² IV 6-hourly × 5 d (start 2 h after succimer)"
+    ],
+    [
+     "≥ 70 + encephalopathy",
+     "",
+     "CaNa₂EDTA 1500 mg/m²/24 h (max 2 g) infusion × 5 d + succimer → REFER PICU"
+    ]
+   ],
+   "s": "NYC",
+   "d": 1
+  },
+  {
+   "title": "Adult — venous BLL (µg/dL) → action",
+   "head": [
+    "BLL",
+    "µmol/L",
+    "Action"
+   ],
+   "rows": [
+    [
+     "10–50",
+     "0.48–2.4",
+     "Remove from source; repeat in 1 month (work: remove if > 20)"
+    ],
+    [
+     "50–70",
+     "2.4–3.4",
+     "Chelate if symptomatic or this level for 3 months"
+    ],
+    [
+     "70–100",
+     "3.4–4.8",
+     "Chelation (toxicologist)"
+    ],
+    [
+     "> 100",
+     "> 4.8",
+     "Chelation and ADMIT (encephalopathy risk)"
+    ]
+   ],
+   "s": "AUSTIN",
+   "d": 1
+  }
+ ],
+ "formulas": [
+  {
+   "id": "convert",
+   "name": "Units",
+   "expr": "µmol/L = µg/dL ÷ 20.7",
+   "vars": {
+    "bll": "µg/dL"
+   },
+   "d": true,
+   "s": "AUSTIN"
+  },
+  {
+   "id": "bsa",
+   "name": "BSA (Mosteller)",
+   "expr": "√(height cm × weight kg ÷ 3600)",
+   "vars": {
+    "height": "cm",
+    "weight": "kg"
+   },
+   "units": "m²",
+   "d": true,
+   "s": "ANDH"
+  },
+  {
+   "id": "succimer",
+   "name": "Succimer (child)",
+   "expr": "350 mg/m² 8-hourly × 5 d → 350 mg/m² 12-hourly × 14 d",
+   "vars": {
+    "bsa": "m²"
+   },
+   "units": "mg",
+   "d": true,
+   "s": "NYC"
+  },
+  {
+   "id": "edta",
+   "name": "CaNa₂EDTA",
+   "expr": "250 mg/m² IV over 1 h 6-hourly × 5 d",
+   "vars": {
+    "bsa": "m²"
+   },
+   "units": "mg",
+   "d": true,
+   "s": "NYC"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "Symptomatic acute (encephalopathy): BLL > 70 children, > 100 adults — vomiting, lethargy, seizures, coma",
+   "level": "red",
+   "s": "PIC",
+   "d": 1
+  },
+  {
+   "t": "Subacute / chronic symptoms (colic, constipation, anaemia, neuropathy) usually BLL > 50",
+   "level": "amber",
+   "s": "PIC",
+   "d": 1
+  },
+  {
+   "t": "Bloods: BLL 3 mL EDTA tube; FBC + smear (basophilic stippling); AXR for paint chips / foreign body",
+   "level": "blue",
+   "s": "PIC",
+   "d": 1
+  },
+  {
+   "t": "Chelation only once removed from exposure; Section 21 agents (DMSA / CaNa₂EDTA) — order via Poisons Centre",
+   "level": "amber",
+   "s": "PIC",
+   "d": 1
+  },
+  {
+   "t": "Notifiable medical condition — Category 2 (lead poisoning)",
+   "level": "blue",
+   "s": "PIC",
+   "d": 1
+  },
+  {
+   "t": "Poisons Helpline 0861 555 777 · UFS Poisons line 082 491 0160 · AfriTox",
+   "level": "green",
+   "s": "HOSP:19.1"
+  }
+ ],
+ "notes": [
+  {
+   "t": "Stop iron supplements while chelating",
+   "d": true,
+   "s": "NYC"
+  },
+  {
+   "t": "EDTA: keep urine dilute (SG < 1.010); watch renal / liver / neutrophils",
+   "d": true,
+   "s": "NYC"
+  },
+  {
+   "t": "Repeat BLL 2 weeks after source removed",
+   "d": true,
+   "s": "PIC"
+  },
+  {
+   "t": "Iron deficiency raises lead absorption — treat it",
+   "d": true,
+   "s": "PIC"
+  },
+  {
+   "t": "Capillary BLL false-high: confirm venous",
+   "d": true,
+   "s": "CDC"
+  },
+  {
+   "t": "Test siblings and co-workers",
+   "d": true,
+   "s": "CDC"
+  }
+ ]
+}

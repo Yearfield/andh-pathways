@@ -1,0 +1,238 @@
+{
+ "id": "lft-r-factor",
+ "type": "calculator",
+ "short": "LFT_R_Factor",
+ "folder": "LFT_R_Factor",
+ "title": "Jaundice / abnormal LFTs — R factor and pattern",
+ "population": "Adults",
+ "age_range": "adult",
+ "setting": "Ward / casualty",
+ "hospital": "ANDH",
+ "level": "district",
+ "updated": "2026-12-14",
+ "badge": "R = (ALT/ULN) ÷ (ALP/ULN)",
+ "tags": [
+  "hepatology",
+  "jaundice",
+  "LFT",
+  "DILI",
+  "calculation",
+  "surgery"
+ ],
+ "sources": [
+  {
+   "id": "ACG",
+   "title": "Kwo PY et al. ACG Clinical Guideline: Evaluation of abnormal liver chemistries, Am J Gastroenterol 2017;112:18–35",
+   "type": "guideline",
+   "country": "US"
+  },
+  {
+   "id": "ANDH",
+   "title": "ANDH clinician craft / local practice (not in a guideline)",
+   "type": "local",
+   "country": "ZA"
+  },
+  {
+   "id": "DILI",
+   "title": "Chalasani NP et al. ACG Clinical Guideline: idiosyncratic drug-induced liver injury, Am J Gastroenterol 2021 (R ratio; Hy's law)",
+   "type": "guideline",
+   "country": "US"
+  },
+  {
+   "id": "HOSP",
+   "title": "STG & EML Hospital Level Adults, 6th ed. 2024 (updated Mar 2026)",
+   "type": "guideline",
+   "country": "ZA"
+  }
+ ],
+ "dagger_note": "† = not in the SA STG / Maternity guideline (source named). Numbers are from the cited pages; recheck against the patient",
+ "inputs": [
+  {
+   "id": "alt",
+   "label": "ALT",
+   "unit": "U/L"
+  },
+  {
+   "id": "alt_uln",
+   "label": "ALT ULN (lab)",
+   "unit": "U/L"
+  },
+  {
+   "id": "alp",
+   "label": "ALP",
+   "unit": "U/L"
+  },
+  {
+   "id": "alp_uln",
+   "label": "ALP ULN (lab)",
+   "unit": "U/L"
+  },
+  {
+   "id": "bili",
+   "label": "Total / conjugated bilirubin",
+   "unit": "µmol/L"
+  }
+ ],
+ "top_question": {
+  "t": "First check INR and mental state — encephalopathy + INR ≥ 1.5 = acute liver failure (refer) whatever the R factor",
+  "s": "HOSP:1.10"
+ },
+ "components": [
+  {
+   "key": "R",
+   "name": "Pattern by R factor (first abnormal set)",
+   "range": "",
+   "s": "DILI",
+   "items": [
+    {
+     "band": "R ≥ 5",
+     "label": "HEPATOCELLULAR — viral hepatitis (A–E), drugs (TB drugs, ART, paracetamol), alcohol, ischaemic, autoimmune",
+     "level": "red",
+     "s": "DILI",
+     "d": true
+    },
+    {
+     "band": "R 2–5",
+     "label": "MIXED — drugs (e.g. co-amoxiclav, co-trimoxazole), infiltration (TB, lymphoma), sepsis",
+     "level": "amber",
+     "s": "DILI",
+     "d": true
+    },
+    {
+     "band": "R ≤ 2",
+     "label": "CHOLESTATIC — US first: dilated ducts = obstruction (stones, pancreatic / biliary malignancy); not dilated = drugs, sepsis, TB-IRIS, HIV cholangiopathy",
+     "level": "blue",
+     "s": "DILI",
+     "d": true
+    }
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Isolated bilirubin",
+   "range": "",
+   "s": "HOSP:2.7",
+   "items": [
+    {
+     "band": "Unconjugated",
+     "label": "Haemolysis (LDH ↑, haptoglobin ↓), Gilbert",
+     "level": "green",
+     "s": "HOSP:2.7"
+    },
+    {
+     "band": "Conjugated",
+     "label": "Hepatobiliary — follow the R factor / US",
+     "level": "amber",
+     "s": "ANDH",
+     "d": true
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "formulas": [
+  {
+   "id": "r_factor",
+   "name": "R factor",
+   "expr": "R = (ALT ÷ ALT_ULN) ÷ (ALP ÷ ALP_ULN)",
+   "vars": {
+    "alt": "U/L",
+    "alt_uln": "U/L",
+    "alp": "U/L",
+    "alp_uln": "U/L"
+   },
+   "range": "≥ 5 hepatocellular · 2–5 mixed · ≤ 2 cholestatic",
+   "d": true,
+   "s": "DILI"
+  },
+  {
+   "id": "hys_law",
+   "name": "Hy's law (severe DILI)",
+   "expr": "ALT > 3 × ULN AND bilirubin > 2 × ULN, no obstruction",
+   "vars": {},
+   "range": "~10 % mortality",
+   "d": true,
+   "s": "DILI"
+  },
+  {
+   "id": "art_alt",
+   "name": "ART / TB-drug ALT rule",
+   "expr": "< 2.5 × ULN repeat 2 wk · 2.5–5 × repeat 1 wk · > 5 × stop",
+   "vars": {
+    "alt": "× ULN"
+   },
+   "s": "HOSP:10.16"
+  },
+  {
+   "id": "uln_fold",
+   "name": "Fold rise",
+   "expr": "× ULN = value ÷ lab ULN",
+   "vars": {},
+   "d": true,
+   "s": "ANDH"
+  }
+ ],
+ "interpretation_stg": [
+  {
+   "t": "ALT > 5 × ULN, jaundice or hepatitis symptoms → viral screen, full LFT, INR",
+   "level": "amber",
+   "s": "HOSP:10.15"
+  },
+  {
+   "t": "GGT / ALP high or conjugated bilirubin → liver ultrasound (exclude extrahepatic obstruction, fatty liver, disseminated TB)",
+   "level": "blue",
+   "s": "HOSP:10.16"
+  },
+  {
+   "t": "Hepatitis on ART / TB therapy → stop ART, co-trimoxazole, INH, RIF, PZA; consider TB-IRIS",
+   "level": "red",
+   "s": "HOSP:10.16"
+  },
+  {
+   "t": "Jaundice + INR > 2 → vitamin K 10 mg slow IV; bleeding → FDP / FFP 15 mL/kg",
+   "level": "red",
+   "s": "HOSP:1.9"
+  },
+  {
+   "t": "Fever + RUQ pain + jaundice (cholangitis) → amoxicillin/clavulanate, drainage → REFER",
+   "level": "red",
+   "s": "HOSP:1.18"
+  },
+  {
+   "t": "Dilated ducts / mass on US → REFER HPB surgery (Bloemfontein: Universitas / Pelonomi on-call surgery)",
+   "level": "blue",
+   "d": 1,
+   "s": "ANDH"
+  }
+ ],
+ "notes": [
+  {
+   "t": "Use the lab's own ULN — R changes with the reference range",
+   "d": true,
+   "s": "DILI"
+  },
+  {
+   "t": "Use the FIRST abnormal set; R drifts as injury evolves",
+   "d": true,
+   "s": "DILI"
+  },
+  {
+   "t": "AST:ALT > 2 suggests alcohol",
+   "d": true,
+   "s": "ACG"
+  },
+  {
+   "t": "ALP from bone / pregnancy: check GGT",
+   "d": true,
+   "s": "ACG"
+  },
+  {
+   "t": "Pregnant + jaundice → refer all (HELLP, AFLP)",
+   "s": "HOSP:6.21"
+  },
+  {
+   "t": "Non-resolving hepatitis → refer timeously",
+   "s": "HOSP:1.10"
+  }
+ ]
+}

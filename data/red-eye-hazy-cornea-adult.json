@@ -1,0 +1,1062 @@
+{
+ "id": "red-eye-hazy-cornea-adult",
+ "short": "Red_Eye_Hazy_Cornea_Adult",
+ "title": "Painful red eye with hazy cornea and fixed pupil (adult)",
+ "population": "Adults with an acutely painful red eye, blurred vision, hazy cornea and/or a poorly reactive, mid-dilated pupil",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "paedstg2026",
+  "ggcaacg"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Chemical / snake venom splash → irrigate FIRST (Venom_Eye_Irrigation card / PHC 18.3.1), then return here",
+     "s": "phcstg2026:18.8",
+     "b": 1
+    },
+    {
+     "t": "Penetrating injury / ruptured globe → shield, no drops, no pressure → REFER",
+     "s": "phcstg2026:18.10",
+     "b": 1
+    },
+    {
+     "t": "Child → paediatric eye referral",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Acute angle-closure — tick features",
+   "items": [
+    {
+     "t": "Sudden severe eye pain + red eye; hemicranial headache; nausea / vomiting",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Blurred / lost vision; coloured haloes around lights",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Hazy cornea; fixed semi-dilated (oval) pupil; shallow anterior chamber",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Eye feels hard to finger palpation vs other eye (not accurate)",
+     "s": "phcstg2026:18.11",
+     "b": 1
+    },
+    {
+     "t": "Visual acuity R ____ L ____ · IOP (if tonometer) ____ mmHg",
+     "d": 1,
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Refer = all of these (urgency)",
+   "items": [
+    {
+     "t": "Acute angle-closure → ophthalmology within 12 h, after starting treatment",
+     "s": "phcstg2026:18.11",
+     "b": 1
+    },
+    {
+     "t": "Endophthalmitis (hypopyon, after surgery / injury) → immediately",
+     "s": "adultstg2026:18.3",
+     "b": 1
+    },
+    {
+     "t": "Corneal ulcer / keratitis, sudden vision loss → within 12–24 h",
+     "s": "phcstg2026:18.12",
+     "b": 1
+    },
+    {
+     "t": "Third nerve palsy (ptosis, eye down and out, no haze) → stroke / aneurysm: urgent",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Known glaucoma / long-sightedness",
+     "d": 1
+    },
+    {
+     "t": "Recent dilating drops / anticholinergics, topiramate",
+     "s": "ggcaacg:web",
+     "d": 1
+    },
+    {
+     "t": "Eye surgery / injury",
+     "s": "adultstg2026:18.3"
+    },
+    {
+     "t": "Contact lenses",
+     "s": "adultstg2026:18.8"
+    },
+    {
+     "t": "Asthma / COPD, bradycardia (timolol)",
+     "d": 1
+    },
+    {
+     "t": "Sulfa allergy, renal failure, sickle cell (acetazolamide)",
+     "s": "ggcaacg:web",
+     "d": 1
+    },
+    {
+     "t": "HIV status",
+     "s": "adultstg2026:18.10"
+    },
+    {
+     "t": "Drops already used",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Onset"
+    },
+    {
+     "t": "Sudden, after dark room / dilating drops",
+     "s": "phcstg2026:18.11"
+    },
+    {
+     "t": "Splash, trauma, welding",
+     "s": "phcstg2026:18.12"
+    },
+    {
+     "h": "Vision"
+    },
+    {
+     "t": "Haloes, blur, photophobia",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Discharge, foreign body feeling",
+     "d": 1
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Vomiting (misdiagnosed as GI)",
+     "s": "adultstg2026:18.6"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Bradycardia (before timolol)",
+     "d": 1,
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "Visual acuity each eye · pupil size R ____ L ____",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination (torch, fluorescein, ophthalmoscope)",
+   "items": [
+    {
+     "h": "Front"
+    },
+    {
+     "t": "Ciliary flush vs diffuse redness",
+     "d": 1
+    },
+    {
+     "t": "Cornea: hazy / ulcer stains with fluorescein",
+     "s": "adultstg2026:18.8"
+    },
+    {
+     "t": "Hypopyon / hyphaema",
+     "s": "adultstg2026:18.3"
+    },
+    {
+     "h": "Pupil"
+    },
+    {
+     "t": "Mid-dilated fixed (AACG) · small irregular (uveitis)",
+     "d": 1
+    },
+    {
+     "t": "RAPD; ptosis + down-and-out (CN III)",
+     "d": 1
+    },
+    {
+     "h": "Other eye"
+    },
+    {
+     "t": "Anterior chamber depth (torch shadow)",
+     "d": 1
+    },
+    {
+     "t": "Vesicles V1 (zoster)",
+     "s": "adultstg2026:18.7"
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Treat AACG now (do not wait for transfer)",
+   "items": [
+    {
+     "t": "Acetazolamide 500 mg PO stat, then 250 mg 6-hourly",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Timolol 0.25–0.5% 1 drop 12-hourly (Cosopt = timolol 0.5% + dorzolamide 2%: may use instead)",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Add brimonidine 0.2% (Alphagan) 1 drop; pilocarpine 1–2% once pressure starting to fall",
+     "s": "ggcaacg:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Analgesia + antiemetic; lie supine; NO dilating drops",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    },
+    {
+     "t": "Not improving in 1 h → mannitol 20% 1.5–2 g/kg IV over 30–60 min (or glycerol 50% 1 g/kg PO)",
+     "s": "adultstg2026:18.6",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Fluorescein stain (ulcer, dendrite, abrasion)",
+     "s": "adultstg2026:18.8",
+     "b": 1
+    },
+    {
+     "t": "Urine dipstick pH if chemical",
+     "s": "phcstg2026:18.8",
+     "b": 1
+    },
+    {
+     "t": "U&E (acetazolamide / mannitol), HGT",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HIV, syphilis if uveitis",
+     "s": "adultstg2026:18.10",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Acute angle-closure",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Endophthalmitis",
+     "s": "adultstg2026:18.3"
+    },
+    {
+     "t": "Chemical / venom injury",
+     "s": "phcstg2026:18.8"
+    },
+    {
+     "t": "Globe rupture",
+     "s": "phcstg2026:18.10"
+    },
+    {
+     "t": "Corneal ulcer (fungal / bacterial)",
+     "s": "adultstg2026:18.8"
+    },
+    {
+     "t": "CN III palsy (aneurysm)",
+     "d": 1
+    },
+    {
+     "t": "Orbital cellulitis",
+     "s": "phcstg2026:18.12"
+    },
+    {
+     "t": "Giant cell arteritis (age > 50)",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = ACUTE ANGLE-CLOSURE, endophthalmitis, corneal ulcer, chemical injury or CN III palsy → start treatment → REFER ophthalmology (AACG within 12 h)",
+   "s": "phcstg2026:18.11",
+   "b": 1
+  },
+  {
+   "t": "11. TREAT IN CASUALTY while transfer is arranged — drops, acetazolamide, analgesia, antiemetic; continue on the eye chart",
+   "s": "adultstg2026:18.6",
+   "b": 1
+  }
+ ],
+ "differentials": [
+  {
+   "dx": "Acute angle-closure glaucoma",
+   "branch": "0 h",
+   "features": [
+    {
+     "t": "Severe pain, haloes, vomiting, hazy cornea, fixed mid-dilated pupil, hard eye, shallow AC",
+     "s": "adultstg2026:18.6"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Clinical; tonometry if available; compare digital pressure",
+     "s": "phcstg2026:18.11",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Acetazolamide 500 mg → 250 mg 6-hourly; timolol (or Cosopt); ± brimonidine, pilocarpine; mannitol if failing",
+     "s": "adultstg2026:18.6"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — ophthalmology within 12 h",
+     "s": "phcstg2026:18.11",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Endophthalmitis",
+   "branch": "If infection / inflammation",
+   "features": [
+    {
+     "t": "Post-surgery / penetrating injury / bacteraemia; hypopyon, vision loss",
+     "s": "adultstg2026:18.3"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Blood cultures (endogenous)",
+     "s": "adultstg2026:18.3",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Penetrating injury: ciprofloxacin 750 mg PO 12-hourly; intravitreal antibiotics by specialist",
+     "s": "adultstg2026:18.3"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — immediately",
+     "s": "adultstg2026:18.3",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Chemical or snake-venom injury",
+   "branch": "If chemical / venom",
+   "features": [
+    {
+     "t": "Splash (rinkhals / spitting cobra, alkali, acid); hazy cornea, epithelial loss",
+     "s": "phcstg2026:18.8"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "pH strip at lateral canthus; fluorescein after irrigation",
+     "s": "phcstg2026:18.8",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Tetracaine 1%; irrigate ≥ 30 min to pH 7.4 (venom 15–20 min); chloramphenicol ointment",
+     "s": "phcstg2026:18.8"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — ophthalmology",
+     "s": "adultstg2026:19.7",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Keratitis / corneal ulcer",
+   "branch": "If infection / inflammation",
+   "features": [
+    {
+     "t": "Pain, photophobia, white corneal lesion that stains; contact lenses, plant injury, HIV",
+     "s": "adultstg2026:18.8"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Fluorescein: dendrite (HSV) or creamy ulcer",
+     "s": "adultstg2026:18.8",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "HSV: aciclovir 400 mg 5×/day, NO steroid; bacterial: ciprofloxacin 0.3% hourly",
+     "s": "adultstg2026:18.8"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — all managed with ophthalmologist",
+     "s": "adultstg2026:18.8",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Acute anterior uveitis",
+   "branch": "If infection / inflammation",
+   "features": [
+    {
+     "t": "Photophobia, ciliary flush, small irregular pupil (synechiae), ± hypopyon; HIV, TB, syphilis",
+     "s": "adultstg2026:18.10"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "TB, syphilis (VDRL), HIV, toxoplasma PCR",
+     "s": "adultstg2026:18.10",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Treat infectious cause; topical steroid by ophthalmologist only (exclude dendrite)",
+     "s": "adultstg2026:18.10"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — within 12–24 h",
+     "s": "phcstg2026:18.12",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Traumatic (hyphaema, traumatic mydriasis, globe rupture)",
+   "branch": "If chemical / venom",
+   "features": [
+    {
+     "t": "History of blunt / sharp injury; blood in AC, irregular pupil, soft eye",
+     "s": "phcstg2026:18.10"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Do not press; shield",
+     "s": "phcstg2026:18.10",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Shield, sit up, analgesia, antiemetic; no drops",
+     "s": "phcstg2026:18.10"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — urgent",
+     "s": "phcstg2026:18.10",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Pharmacological mydriasis / CN III palsy",
+   "branch": "If infection / inflammation",
+   "features": [
+    {
+     "t": "Fixed dilated pupil WITHOUT corneal haze or pain; atropine / datura / dilating drops; CN III: ptosis, eye down-and-out",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Drug / plant history; neuro exam; CN III with pain → REFER for CT angiography",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Drug: observe; CN III: stroke / aneurysm pathway",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "CN III: Y — urgent",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  }
+ ],
+ "chart": {
+  "unit": "Time",
+  "phase_note": "Start IOP-lowering in casualty · recheck pain / vision / pressure at 1 h · mannitol if failing · transfer to ophthalmology within 12 h",
+  "columns": {
+   "feed": "Position & comfort",
+   "tests": "Checks",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Pain score, vision, vomiting hourly",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Lie supine; well-lit room",
+    "s": "ggcaacg:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Pulse before each timolol dose (bradycardia)",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "NO atropine / cyclopentolate / tropicamide",
+    "s": "ggcaacg:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "0 h",
+    "phase": "Start",
+    "lead": "Acetazolamide + timolol (or Cosopt) now; add Alphagan; antiemetic and analgesia.",
+    "feed": [
+     {
+      "t": "Supine; NPO if vomiting",
+      "s": "ggcaacg:web",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "VA, pupil, digital pressure / IOP; fluorescein",
+      "s": "adultstg2026:18.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Acetazolamide 500 mg PO",
+      "s": "adultstg2026:18.6",
+      "b": 1
+     },
+     {
+      "t": "Timolol 0.5% 1 drop (or Cosopt 1 drop)",
+      "s": "adultstg2026:18.6",
+      "b": 1
+     },
+     {
+      "t": "Brimonidine 0.2% (Alphagan) 1 drop",
+      "s": "ggcaacg:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "1 h",
+    "phase": "Recheck",
+    "feed": [
+     {
+      "t": "Pain less?",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "IOP / hardness, haloes, cornea clearing",
+      "s": "ggcaacg:web",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Pilocarpine 1–2% 1 drop once pressure starts to fall (both eyes)",
+      "s": "ggcaacg:web",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Not better → mannitol 20% 1.5–2 g/kg IV over 30–60 min",
+      "s": "adultstg2026:18.6",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "2–6 h",
+    "phase": "Hold",
+    "feed": [
+     {
+      "t": "Oral fluids if not vomiting",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Hourly pain / vision",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Acetazolamide 250 mg 6-hourly",
+      "s": "adultstg2026:18.6",
+      "b": 1
+     },
+     {
+      "t": "Pilocarpine 6-hourly",
+      "s": "ggcaacg:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "6–12 h",
+    "phase": "Transfer",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Document drops + times on referral letter",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Ophthalmology within 12 h (laser iridotomy)",
+      "s": "phcstg2026:18.11",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "12 h",
+    "phase": "Repeat",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Timolol / Cosopt 2nd dose (12-hourly)",
+      "s": "adultstg2026:18.6",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If infection / inflammation",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Eye shield if perforation risk",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Fluorescein; blood cultures; HIV / syphilis",
+      "s": "adultstg2026:18.10",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Keratitis: HSV aciclovir 400 mg 5×/day (no steroid) · bacterial ciprofloxacin 0.3% hourly",
+      "s": "adultstg2026:18.8",
+      "b": 1
+     },
+     {
+      "t": "Endophthalmitis: REFER immediately",
+      "s": "adultstg2026:18.3",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If chemical / venom",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Tetracaine 1%, eyelids open",
+      "s": "phcstg2026:18.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "pH 5 min after irrigation",
+      "s": "phcstg2026:18.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Irrigate ≥ 30 min (chemical) / 15–20 min (venom); chloramphenicol ointment; no antivenom in eye",
+      "s": "adultstg2026:19.7",
+      "b": 1
+     },
+     {
+      "t": "Trauma: shield, no drops, REFER",
+      "s": "phcstg2026:18.10",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Drops on hand",
+    "phase": "Check",
+    "feed": [
+     {
+      "t": "Use: timolol, Cosopt (timolol + dorzolamide), Alphagan (brimonidine), pilocarpine",
+      "s": "adultstg2026:18.5",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Check expiry, strength, label",
+      "d": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "AVOID: atropine, cyclopentolate, tropicamide; steroid drops if dendrite; anaesthetic drops home",
+      "s": "phcstg2026:18.9",
+      "b": 1
+     },
+     {
+      "t": "Timolol caution: asthma / COPD, bradycardia, heart block",
+      "d": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Acetazolamide 500 mg PO stat → 250 mg 6-hourly",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Timolol 0.25–0.5% 1 drop 12-hourly",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Mannitol 20% 1.5–2 g/kg IV over 30–60 min / glycerol 50% 1 g/kg PO",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Brimonidine 0.15–0.2% 1 drop 12-hourly",
+     "s": "adultstg2026:18.5"
+    },
+    {
+     "t": "Pilocarpine 1% 1 drop 6-hourly (STG; NHS GGC uses 2%)",
+     "s": "adultstg2026:18.5"
+    }
+   ]
+  },
+  {
+   "title": "Discrepancies",
+   "items": [
+    {
+     "t": "Pilocarpine 1% (STG) vs 2% stat then 6-hourly (NHS GGC)",
+     "s": "ggcaacg:web",
+     "d": 1
+    },
+    {
+     "t": "Referral: 'immediately' (HOSP 18.6) vs 'within 12 h' (PHC 18.11)",
+     "s": "phcstg2026:18.11"
+    },
+    {
+     "t": "Chloramphenicol 6-hourly (chemical, PHC) vs 8-hourly (venom, HOSP)",
+     "s": "adultstg2026:19.7"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Hypopyon / post-op → immediately",
+     "s": "adultstg2026:18.3",
+     "b": 1
+    },
+    {
+     "t": "Pain + CN III → CT angiography (refer)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Vomiting persistent → IV antiemetic, mannitol",
+     "s": "adultstg2026:18.6"
+    },
+    {
+     "t": "Bradycardia on timolol → stop",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Transfer checklist — all must be met",
+  "items": [
+   {
+    "t": "VA, pupils, IOP documented both eyes",
+    "d": 1
+   },
+   {
+    "t": "Drops given with times listed",
+    "d": 1
+   },
+   {
+    "t": "Acetazolamide schedule written",
+    "s": "adultstg2026:18.6"
+   },
+   {
+    "t": "Antiemetic / analgesia given",
+    "s": "adultstg2026:18.6"
+   },
+   {
+    "t": "Other eye examined (both at risk)",
+    "s": "ggcaacg:web",
+    "d": 1
+   },
+   {
+    "t": "Ophthalmology accepted (name, time)",
+    "d": 1
+   },
+   {
+    "t": "No anaesthetic drops sent with patient",
+    "s": "phcstg2026:18.9"
+   },
+   {
+    "t": "Eye shield if trauma",
+    "s": "phcstg2026:18.10"
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Laser iridotomy both eyes (ophthalmology)",
+    "s": "ggcaacg:web",
+    "d": 1
+   },
+   {
+    "t": "Review drops on return",
+    "d": 1
+   },
+   {
+    "t": "Avoid anticholinergic medicines until treated",
+    "s": "ggcaacg:web",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "Eye observation record — red eye emergency",
+  "period": "Hourly until transfer (12 h)",
+  "params": [
+   {
+    "h": "Eye",
+    "items": [
+     {
+      "t": "Pain score, vision, haloes",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Drops",
+    "items": [
+     {
+      "t": "Drug, eye, time",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "HR (timolol), BP, vomiting",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Fluid",
+    "items": [
+     {
+      "t": "Urine output (mannitol / acetazolamide)",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Pain or vision worse",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "HR falling / wheeze after timolol",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Vomiting persistent",
+    "s": "adultstg2026:18.6",
+    "b": 1
+   },
+   {
+    "t": "Other eye becomes painful",
+    "s": "ggcaacg:web",
+    "d": 1
+   }
+  ],
+  "totals": [
+   "Acetazolamide doses",
+   "Drops given",
+   "Antiemetic doses",
+   "Urine (mL)"
+  ]
+ }
+}

@@ -5,10 +5,12 @@
  "population": "Adult and adolescent ≥ 13 y with acute right iliac fossa or periumbilical pain; no theatre at ANDH — confirm, stabilise, refer",
  "hospital": "Albert Nzula District Hospital",
  "level": "District",
- "updated": "2026-10-06",
+ "updated": "2026-12-14",
  "sources": [
   "adultstg2026",
-  "phcstg2026"
+  "phcstg2026",
+  "sauvain2016",
+  "wses2020"
  ],
  "dagger_note": "† = clinical or local addition, not in the SA guideline",
  "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
@@ -1190,6 +1192,68 @@
      "t": "Peritonitis · septic shock · mass / abscess · pregnancy",
      "s": "adultstg2026:1.23",
      "b": 1
+    }
+   ]
+  },
+  {
+   "title": "Obesity (BMI ≥ 30) — imaging and surgical planning",
+   "note": "Evidence weak: one single-centre retrospective study (n = 705) + consensus guidance; not in the SA STG",
+   "items": [
+    {
+     "h": "Examination"
+    },
+    {
+     "t": "Exam is less reliable in obese patients — guarding / rebound may be absent",
+     "s": "sauvain2016:web",
+     "d": 1
+    },
+    {
+     "t": "A soft abdomen or low Alvarado does not exclude appendicitis on its own",
+     "d": 1
+    },
+    {
+     "t": "Re-examine 2–4-hourly, same examiner if possible",
+     "d": 1
+    },
+    {
+     "t": "Weight ____ kg · height ____ m · BMI ____",
+     "k": "value"
+    },
+    {
+     "h": "Imaging"
+    },
+    {
+     "t": "Ultrasound non-conclusive in 42% with BMI ≥ 25 (52% of women) vs 6% with BMI < 25",
+     "s": "sauvain2016:web",
+     "d": 1
+    },
+    {
+     "t": "Non-diagnostic ultrasound ≠ no appendicitis → REFER for CT (CT accuracy unaffected by BMI, 85% vs 88%)",
+     "s": "sauvain2016:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "High-risk score (Alvarado 9–10) and < 40 y: CT may be skipped before laparoscopy",
+     "s": "wses2020:1.9",
+     "d": 1
+    },
+    {
+     "h": "Surgical planning / referral"
+    },
+    {
+     "t": "Tell the surgeon weight, BMI and comorbidities (diabetes, sleep apnoea, hypertension)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Laparoscopic appendicectomy suggested in obese patients (weak recommendation, 2B)",
+     "s": "wses2020:4.6",
+     "d": 1
+    },
+    {
+     "t": "Check stretcher / CT table weight limit and bariatric transport before transfer",
+     "d": 1
     }
    ]
   }

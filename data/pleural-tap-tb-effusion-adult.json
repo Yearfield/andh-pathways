@@ -1,0 +1,358 @@
+{
+ "id": "pleural-tap-tb-effusion-adult",
+ "short": "Pleural_Tap_TB_Effusion",
+ "title": "Pleural tap / drain for TB pleural effusion",
+ "population": "Adult",
+ "setting": "Casualty / ward / OPD",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "regimen": "Diagnostic tap for all · drain for breathlessness, not for size · STG max 1 L per sitting",
+ "dagger_note": "† = clinical or local addition, not in the SA STG. Any item without a source page is †; items with a page are from the STG.",
+ "sources": [
+  "stg-adult",
+  "bts2023"
+ ],
+ "item_format": "steps[].actions[]: n=number, t=action, x=detail, s=source:printed page, d=dagger, b=bold. steps[].sequence[]: ordered cells (m=a/b/c). steps[].decisions[]: if/then. reference{}: blocks (items or table).",
+ "indications": [
+  {
+   "h": "DIAGNOSTIC TAP — every new effusion",
+   "col": 1,
+   "items": [
+    {
+     "t": "Effusion confirmed on CXR: diagnostic tap is essential",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "Lymphocytic exudate is enough to start TB treatment (high burden, esp. HIV)",
+     "s": "stg-adult:16.21"
+    },
+    {
+     "t": "Fever / sepsis: exclude empyema (pus, pH < 7.2, organisms)",
+     "s": "stg-adult:16.18"
+    }
+   ]
+  },
+  {
+   "h": "THERAPEUTIC TAP / DRAIN — for symptoms",
+   "col": 2,
+   "items": [
+    {
+     "t": "Large effusion causing dyspnoea → drain max 1 L at a time",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "Total drainage of TB effusion is NOT needed",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "TB empyema → intercostal tube drainage",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "Asymptomatic large effusion: TB treatment alone, no tap for size",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "contraindications": [
+  {
+   "h": "Stop / defer",
+   "col": 1,
+   "items": [
+    {
+     "t": "INR ≥ 1.5 / anticoagulant not held (DOAC 24–48 h)",
+     "s": "bts2023:clin stmt",
+     "d": 1
+    },
+    {
+     "t": "Platelets low, uncorrected",
+     "d": 1
+    },
+    {
+     "t": "Skin infection over the site",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "h": "Refer instead",
+   "col": 2,
+   "items": [
+    {
+     "t": "Age > 50, suspected malignancy, atypical TB → pleural biopsy at presentation",
+     "s": "stg-adult:16.21"
+    },
+    {
+     "t": "Loculated empyema not resolving on tube drain",
+     "s": "stg-adult:16.21"
+    },
+    {
+     "t": "No improvement on CXR after 3 months of TB treatment",
+     "s": "stg-adult:16.21"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": "1",
+   "title": "Confirm and prepare",
+   "time": "T − 15 min",
+   "subtitle": "side, site, bloods, consent",
+   "actions": [
+    {
+     "t": "Confirm side on CXR + percuss; ultrasound-mark the deepest pocket if available",
+     "n": "1.1",
+     "x": "mid / posterior axillary line, above a rib",
+     "s": "bts2023:clin stmt",
+     "d": 1
+    },
+    {
+     "t": "Check INR, platelets, anticoagulants",
+     "n": "1.2",
+     "s": "bts2023:clin stmt",
+     "d": 1
+    },
+    {
+     "t": "Consent; sit patient up leaning forward on a table",
+     "n": "1.3",
+     "d": 1
+    },
+    {
+     "t": "Send paired serum: protein, LDH, glucose",
+     "n": "1.4",
+     "x": "for Light's criteria",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "title": "Anaesthetise and enter",
+   "time": "T 0",
+   "subtitle": "upper border of the rib",
+   "actions": [
+    {
+     "t": "Clean (chlorhexidine), drape, sterile gloves",
+     "n": "2.1",
+     "d": 1
+    },
+    {
+     "t": "Lidocaine 1% down to pleura",
+     "n": "2.2",
+     "x": "aspirate as you go; fluid confirms depth",
+     "d": 1
+    },
+    {
+     "t": "Insert just ABOVE the rib (neurovascular bundle runs below)",
+     "n": "2.3",
+     "s": "bts2023:clin stmt",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Use a cannula / catheter for > 60 mL, not a bare needle",
+     "n": "2.4",
+     "s": "bts2023:clin stmt",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "title": "Sample (diagnostic)",
+   "time": "T + 2 min",
+   "subtitle": "fill the tubes before draining",
+   "actions": [
+    {
+     "t": "Protein, LDH, glucose; cell count + differential",
+     "n": "3.1",
+     "x": "lymphocytic exudate → TB",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "TB: GeneXpert Ultra + culture; ADA if lab offers",
+     "n": "3.2",
+     "d": 1
+    },
+    {
+     "t": "Gram, MCS (blood-culture bottles 2–5 mL); pH if not purulent",
+     "n": "3.3",
+     "s": "stg-adult:16.18"
+    },
+    {
+     "t": "Cytology 25–50 mL if malignancy possible",
+     "n": "3.4",
+     "s": "bts2023:guideline",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "title": "Drain slowly (therapeutic)",
+   "time": "T + 5 → 30 min",
+   "subtitle": "STOP at 1 L or symptoms",
+   "actions": [
+    {
+     "t": "Drain slowly with 3-way tap / bag",
+     "n": "4.1",
+     "s": "bts2023:clin stmt",
+     "d": 1
+    },
+    {
+     "t": "STOP at 1 L (STG) — BTS maximum 1.5 L per attempt",
+     "n": "4.2",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "Stop early for cough, chest tightness, pain, dizziness, SpO₂ drop",
+     "n": "4.3",
+     "s": "bts2023:clin stmt",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Remove catheter on expiration; occlusive dressing",
+     "n": "4.4",
+     "d": 1
+    }
+   ],
+   "decisions": [
+    {
+     "if": "Pus / turbid, pH < 7.2 or organisms",
+     "then": "Empyema → intercostal drain + antibiotics (HOSP 16.18); TB empyema always tube",
+     "s": "stg-adult:16.18"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "title": "After the tap",
+   "time": "T + 1 h",
+   "subtitle": "obs, CXR if symptoms, start TB treatment",
+   "actions": [
+    {
+     "t": "Obs: RR, SpO₂, BP, pain 15-min × 1 h",
+     "n": "5.1",
+     "d": 1
+    },
+    {
+     "t": "CXR if breathless, pain, air aspirated or multiple passes",
+     "n": "5.2",
+     "d": 1
+    },
+    {
+     "t": "Start TB treatment as for pulmonary TB when exudate lymphocytic",
+     "n": "5.3",
+     "s": "stg-adult:16.21",
+     "b": 1
+    },
+    {
+     "t": "Repeat tap only for recurrent dyspnoea; review 2 weeks",
+     "n": "5.4",
+     "x": "symptoms resolve in 2 wk; CXR better by 6 wk; resorption up to 4 months",
+     "s": "stg-adult:16.21"
+    }
+   ],
+   "decisions": [
+    {
+     "if": "Breathless / coughing frothy sputum after drainage",
+     "then": "Re-expansion pulmonary oedema: oxygen, sit up, supportive; REFER if hypoxic",
+     "s": "bts2023:guideline",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "reference": {
+  "blocks": [
+   {
+    "title": "VOLUME · INTERPRET",
+    "table": {
+     "cols": [
+      "Item",
+      "Rule",
+      "Source"
+     ],
+     "rows": [
+      {
+       "v": [
+        "Volume per sitting",
+        "max 1 L (STG) · max 1.5 L (BTS)",
+        "Hosp 16.21 / BTS"
+       ],
+       "s": "stg-adult:16.21"
+      },
+      {
+       "v": [
+        "Exudate (Light's)",
+        "fluid/serum protein > 0.5 or LDH > 0.6 or LDH > 2/3 serum ULN",
+        "Light criteria"
+       ],
+       "d": 1
+      },
+      {
+       "v": [
+        "Empyema → drain",
+        "pus, pH < 7.2, organisms on Gram / culture",
+        "Hosp 16.18"
+       ],
+       "s": "stg-adult:16.18"
+      },
+      {
+       "v": [
+        "TB likely",
+        "lymphocytic exudate (HIV+ high burden)",
+        "Hosp 16.21"
+       ],
+       "s": "stg-adult:16.21"
+      },
+      {
+       "v": [
+        "Refer",
+        "> 50 y, malignancy, atypical, not better at 3 months",
+        "Hosp 16.21"
+       ],
+       "s": "stg-adult:16.21"
+      }
+     ]
+    }
+   },
+   {
+    "title": "PITFALLS",
+    "items": [
+     {
+      "t": "Drain for breathlessness, not to empty the chest",
+      "s": "stg-adult:16.21",
+      "b": 1
+     },
+     {
+      "t": "Pleural thickening may persist after cure",
+      "s": "stg-adult:16.21"
+     },
+     {
+      "t": "No suction on a tap; slow flow",
+      "d": 1
+     },
+     {
+      "t": "Bilateral effusions: think heart / kidney / liver failure first",
+      "d": 1
+     },
+     {
+      "t": "Discrepancy: STG 1 L vs BTS 1.5 L — STG used",
+      "s": "stg-adult:16.21"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "id": "venom-eye-irrigation",
+ "short": "Venom_Eye_Irrigation",
+ "title": "Snake venom in the eye (rinkhals / spitting cobra)",
+ "population": "All ages",
+ "setting": "Casualty",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "regimen": "Anaesthetic drop → irrigate 15–20 min → fluorescein → chloramphenicol → refer · NO antivenom in the eye",
+ "dagger_note": "† = clinical or local addition, not in the SA STG. Any item without a source page is †; items with a page are from the STG.",
+ "sources": [
+  "stg-adult",
+  "stg-phc",
+  "stg-paed"
+ ],
+ "item_format": "steps[].actions[]: n=number, t=action, x=detail, s=source:printed page, d=dagger, b=bold. steps[].sequence[]: ordered cells (m=a/b/c). steps[].decisions[]: if/then. reference{}: blocks (items or table).",
+ "indications": [
+  {
+   "h": "WHO NEEDS THIS",
+   "col": 1,
+   "items": [
+    {
+     "t": "Venom sprayed / spat into the eye — spitting cobras and RINKHALS",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Burning pain, tearing, blepharospasm, red eye, blurred vision",
+     "s": "stg-phc:18.8"
+    },
+    {
+     "t": "Ranges from periocular swelling to corneal ulcer, perforation, blindness",
+     "s": "stg-adult:19.7"
+    }
+   ]
+  },
+  {
+   "h": "ALSO CHECK",
+   "col": 2,
+   "items": [
+    {
+     "t": "Was there also a BITE? → snakebite pathway, observe 24 h",
+     "s": "stg-adult:19.2",
+     "b": 1
+    },
+    {
+     "t": "Rinkhals can be cytotoxic + neurotoxic when it bites",
+     "s": "stg-phc:21.41"
+    },
+    {
+     "t": "Other eye and the face / skin washed too",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "contraindications": [
+  {
+   "h": "DO NOT",
+   "col": 1,
+   "items": [
+    {
+     "t": "Do NOT put antivenom in the eye or give it IV for eye exposure",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Do NOT send anaesthetic drops home (blindness)",
+     "s": "stg-phc:18.9",
+     "b": 1
+    },
+    {
+     "t": "No milk, urine or home remedies into the eye",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "h": "CAUTION",
+   "col": 2,
+   "items": [
+    {
+     "t": "No topical steroid until ophthalmologist excludes ulcer / infection",
+     "s": "stg-adult:18.8",
+     "d": 1
+    },
+    {
+     "t": "Do not rub; remove contact lenses",
+     "d": 1
+    },
+    {
+     "t": "Suspected perforation → shield, no pressure, refer",
+     "s": "stg-phc:18.10"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": "1",
+   "title": "Anaesthetise",
+   "time": "T 0 (on arrival)",
+   "subtitle": "every minute of delay = more corneal damage",
+   "actions": [
+    {
+     "t": "Tetracaine 1%, 1 drop in the affected eye(s)",
+     "n": "1.1",
+     "x": "repeat if needed during irrigation",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Remove contact lenses; hold lids open (retractor / gloved fingers)",
+     "n": "1.2",
+     "d": 1
+    },
+    {
+     "t": "Lie patient on affected side, head tilted",
+     "n": "1.3",
+     "x": "run fluid nasal → lateral, away from the other eye",
+     "s": "stg-phc:18.8"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "title": "Irrigate",
+   "time": "T + 1 → 20 min",
+   "subtitle": "sodium chloride 0.9% or clean water — whatever is fastest",
+   "actions": [
+    {
+     "t": "Irrigate thoroughly 15–20 min",
+     "n": "2.1",
+     "x": "giving set from a 1 L bag; water if nothing else",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Evert upper lid; sweep fornices with moist cotton bud",
+     "n": "2.2",
+     "s": "stg-phc:18.9"
+    },
+    {
+     "t": "Check pH at lateral canthus with urine dipstick",
+     "n": "2.3",
+     "x": "if > 7.4 or < 7 keep going (chemical rule)",
+     "s": "stg-phc:18.8",
+     "d": 1
+    },
+    {
+     "t": "Both eyes if in doubt",
+     "n": "2.4",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "title": "Examine with fluorescein",
+   "time": "T + 20 min",
+   "subtitle": "after irrigation, before ointment",
+   "actions": [
+    {
+     "t": "Visual acuity each eye (document)",
+     "n": "3.1",
+     "d": 1
+    },
+    {
+     "t": "Fluorescein 2% / strip + blue light",
+     "n": "3.2",
+     "x": "green stain = epithelial loss / ulcer",
+     "s": "stg-adult:18.8",
+     "b": 1
+    },
+    {
+     "t": "Look for corneal haze, AC reaction, pupil, perforation",
+     "n": "3.3",
+     "d": 1
+    },
+    {
+     "t": "Record findings on referral letter",
+     "n": "3.4",
+     "d": 1
+    }
+   ],
+   "decisions": [
+    {
+     "if": "Cornea hazy + pupil fixed / hard eye",
+     "then": "think secondary angle-closure → Red_Eye_Hazy_Cornea pathway",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "title": "Protect and treat",
+   "time": "T + 25 min",
+   "subtitle": "antibiotic cover, pain, patch",
+   "actions": [
+    {
+     "t": "Chloramphenicol 1% ointment 8-hourly × 7 days",
+     "n": "4.1",
+     "x": "PHC chemical burn: 6-hourly",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Cover with an eye patch",
+     "n": "4.2",
+     "s": "stg-adult:19.7"
+    },
+    {
+     "t": "Analgesia: paracetamol (adult 500 mg–1 g; child 10–15 mg/kg)",
+     "n": "4.3",
+     "s": "stg-phc:18.9"
+    },
+    {
+     "t": "Wash venom off face and skin with water",
+     "n": "4.4",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "title": "Refer",
+   "time": "Same day",
+   "subtitle": "ALL patients to ophthalmology",
+   "actions": [
+    {
+     "t": "Refer all patients to an ophthalmologist",
+     "n": "5.1",
+     "s": "stg-adult:19.7",
+     "b": 1
+    },
+    {
+     "t": "Corneal ulcer / perforation / vision loss → urgent",
+     "n": "5.2",
+     "s": "stg-phc:18.7"
+    },
+    {
+     "t": "If bitten as well: observe 24 h on snakebite pathway",
+     "n": "5.3",
+     "s": "stg-adult:19.2"
+    },
+    {
+     "t": "Daily review until seen: pain, vision, discharge",
+     "n": "5.4",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "reference": {
+  "blocks": [
+   {
+    "title": "WHAT THE GUIDELINES SAY",
+    "table": {
+     "cols": [
+      "Item",
+      "Hosp 19.7",
+      "Paed 18.35 / PHC"
+     ],
+     "rows": [
+      {
+       "v": [
+        "Anaesthetic",
+        "Tetracaine 1% before irrigation",
+        "same"
+       ],
+       "s": "stg-adult:19.7"
+      },
+      {
+       "v": [
+        "Irrigation",
+        "15–20 min, water or NaCl 0.9%",
+        "15–20 min NaCl (Paed); water or NaCl (PHC)"
+       ],
+       "s": "stg-paed:18.36"
+      },
+      {
+       "v": [
+        "Antibiotic",
+        "Chloramphenicol ointment 8-hourly × 7 d + patch",
+        "Paed: ointment + patch; PHC chemical 6-hourly"
+       ],
+       "s": "stg-adult:19.7"
+      },
+      {
+       "v": [
+        "Antivenom",
+        "Never in eye or IV",
+        "same"
+       ],
+       "s": "stg-paed:18.36"
+      },
+      {
+       "v": [
+        "Referral",
+        "All to ophthalmology",
+        "All (PHC: refer)"
+       ],
+       "s": "stg-phc:21.41"
+      }
+     ]
+    }
+   },
+   {
+    "title": "PITFALLS",
+    "items": [
+     {
+      "t": "Irrigation before history — start in triage",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Rinkhals common on Free State grassland: spits AND bites",
+      "d": 1
+     },
+     {
+      "t": "Pain relief from tetracaine ≠ healed: fluorescein decides",
+      "d": 1
+     },
+     {
+      "t": "Anaesthetic drops never go home",
+      "s": "stg-phc:18.9",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ }
+}

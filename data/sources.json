@@ -153,6 +153,24 @@
     {"id": "rchpert2025", "short": "RCH 2025", "title": "RCH Melbourne Clinical Practice Guideline — Whooping cough (pertussis) (May 2025)", "edition": "2025", "offset": 0},
     {"id": "uctortho", "short": "UCT Orthopaedics", "title": "Koller C, Jordaan PW, Kruger N. Hand infections. In: Orthopaedics for undergraduates (UCT open textbook), chapter 33", "edition": "", "offset": 0},
     {"id": "giladi2015", "short": "Giladi 2015", "title": "Giladi AM, Malay S, Chung KC. Management of acute pyogenic flexor tenosynovitis: literature review and current trends. J Hand Surg Eur 2015;40:720–8", "edition": "", "offset": 0},
-    {"id": "kocher1999", "short": "Kocher 1999", "title": "Kocher MS, Zurakowski D, Kasser JR. Differentiating between septic arthritis and transient synovitis of the hip in children: an evidence-based clinical prediction algorithm. J Bone Joint Surg Am 1999;81:1662–70", "edition": "", "offset": 0}
+    {"id": "kocher1999", "short": "Kocher 1999", "title": "Kocher MS, Zurakowski D, Kasser JR. Differentiating between septic arthritis and transient synovitis of the hip in children: an evidence-based clinical prediction algorithm. J Bone Joint Surg Am 1999;81:1662–70", "edition": "", "offset": 0},
+    {"id": "MAT", "short": "Maternal guidelines 2024", "title": "National Integrated Maternal and Perinatal Care Guidelines for South Africa, 5th ed. 2024", "edition": "", "offset": 0},
+    {"id": "ACOG", "short": "ACOG CO 700", "title": "ACOG/AIUM/SMFM Committee Opinion 700: Methods for estimating the due date, 2017 (reaffirmed 2022)", "edition": "", "offset": 0},
+    {"id": "ACG", "short": "ACG 2017", "title": "Kwo PY et al. ACG Clinical Guideline: Evaluation of abnormal liver chemistries, Am J Gastroenterol 2017;112:18–35", "edition": "", "offset": 0},
+    {"id": "USWALL", "short": "Draghi 2020", "title": "Draghi F et al. Abdominal wall sonography: a pictorial review, J Ultrasound 2020;23:265–278", "edition": "", "offset": 0},
+    {"id": "CARNETT", "short": "Yale 2020", "title": "Yale SH et al. Fothergill and Carnett signs and rectus sheath hematoma, J Rural Med 2020;15:130–131", "edition": "", "offset": 0},
+    {"id": "PIC", "short": "PIC RXH 2026", "title": "Browne B. Lead poisoning: diagnosis and management, Poisons Information Centre, Red Cross War Memorial Children's Hospital (NDoH Knowledge Hub, Apr 2026)", "edition": "", "offset": 0},
+    {"id": "NYC", "short": "NYC Health 2024", "title": "NYC Health: Recommended chelation protocol for children with BLL ≥ 45 µg/dL (2024)", "edition": "", "offset": 0},
+    {"id": "CDC", "short": "CDC lead", "title": "CDC Childhood Lead Poisoning Prevention: recommended actions based on blood lead level (BLRV 3.5 µg/dL)", "edition": "", "offset": 0},
+    {"id": "cdcsti2021", "short": "CDC STI 2021", "title": "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (neurosyphilis)", "edition": "2021", "offset": 0},
+    {"id": "pic2026", "short": "PIC RXH 2026", "title": "Browne B. Lead poisoning: diagnosis and management, Poisons Information Centre, Red Cross War Memorial Children's Hospital (NDoH Knowledge Hub, Apr 2026)", "edition": "2026", "offset": 0, "alias": "PIC"},
+    {"id": "austinpb2026", "short": "Austin 2026", "title": "Austin Clinical Toxicology Service guideline: Lead (Pb), v4, 2026", "edition": "2026", "offset": 0},
+    {"id": "nycchel2024", "short": "NYC Health 2024", "title": "NYC Health: Recommended chelation protocol for children with BLL ≥ 45 µg/dL (2024)", "edition": "2024", "offset": 0, "alias": "NYC"},
+    {"id": "cdclead", "short": "CDC lead", "title": "CDC Childhood Lead Poisoning Prevention: recommended actions based on blood lead level (BLRV 3.5 µg/dL)", "edition": "", "offset": 0, "alias": "CDC"},
+    {"id": "ggcaacg", "short": "NHS GGC", "title": "NHS Greater Glasgow & Clyde: Acute angle-closure management guideline", "edition": "", "offset": 0},
+    {"id": "statludwig2025", "short": "StatPearls 2025", "title": "StatPearls: Ludwig angina (updated June 2025)", "edition": "2025", "offset": 0},
+    {"id": "bts2023", "short": "BTS 2023", "title": "BTS Clinical Statement on pleural procedures / BTS Guideline for pleural disease, Thorax 2023;78 Suppl 3", "edition": "2023", "offset": 0},
+    {"id": "sauvain2016", "short": "Sauvain 2016", "title": "Sauvain et al. Patient Saf Surg 2016;10:13 (single-centre retrospective study, n = 705: appendicitis imaging and planning in obesity)", "edition": "", "offset": 0},
+    {"id": "wses2020", "short": "WSES 2020", "title": "Di Saverio S et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines, World J Emerg Surg 2020;15:27", "edition": "2020", "offset": 0}
   ]
 }

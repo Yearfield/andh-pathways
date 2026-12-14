@@ -1,7 +1,7 @@
 // Unit tests for tables.js (formula planning, solving, formatting) plus a cross-check of every computed table against the card's own formulas.
 // Node:  node --experimental-default-type=module tests/tables.test.mjs
 import { readFileSync } from "node:fs";
-import { planFormulas, solve, fmt, lhsKey } from "../tables.js";
+import { planFormulas, solve, fmt, lhsKey, dayNum, fmtDate, fmtDays } from "../tables.js";
 
 const load = n => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url), "utf8"));
 const C = { inf: load("infusion_calculator"), aa: load("adrenaline_infusion_adult"), ap: load("adrenaline_infusion_paeds"), ph: load("phenytoin_loading"),
@@ -19,7 +19,7 @@ t("iron: dose, Mentzer and ingested dose calculate; deferoxamine rate and Hb res
 t("infusion: four mL/h formulas do not feed the drops formula", () => { const p = planFormulas(C.inf.formulas); return p.filter(x => x.out === "mlh").every(x => !x.feeds) && p.find(x => x.id === "conc").feeds; });
 t("Hunter: the AND/OR rule and the text doses are not calculated", () => calcIds(C.hu) === "" || calcIds(C.hu));
 t("toxidromes: antidote text is not calculated", () => calcIds(C.tx) === "" || calcIds(C.tx));
-t("phenytoin: 'total mL × 3' (unit word in the formula) is not calculated", () => !calcIds(C.ph).includes("child_rate") && calcIds(C.ph).includes("dose") || calcIds(C.ph));
+t("phenytoin: 'total mL × 3' reads total (its own unit after it is dropped): 28 mL → 84 mL/h over 20 min", () => (calcIds(C.ph).includes("child_rate") && solve(planFormulas(C.ph.formulas), { total: "28" }).results.child_rate === 84) || calcIds(C.ph));
 t("iron: Mentzer matches MCV/RBC to mcv/rbc; '15 mg/kg/h IV' is text", () => { const c = calcIds(C.fe); return (c.includes("mentzer") && !c.includes("dfo")) || c; });
 
 /* ----- solving ----- */
@@ -47,6 +47,20 @@ t("V2–V3 cut-point needs sex, and age for men: blank until both are known", ()
 t("child QTc limit by age in months: 5 mo < 490, 6 mo < 440, blank without age", () => { const p = planFormulas(E.p.formulas), s = x => solve(p, x);
   const a = s({ age: "5" }), b = s({ age: "6" }); return (a.results.qtc_limit === 490 && a.picked.qtc_limit.pre === "<" && b.results.qtc_limit === 440 && Number.isNaN(s({}).results.qtc_limit)) || JSON.stringify([a.results, b.results]); });
 t("a cut-point whose unit differs from the var's unit is not calculated", () => !planFormulas([{ id: "x", expr: "< 6 mo: 1 · ≥ 6 mo: 2", vars: { age: "y" } }])[0].calc);
+/* ----- dates, units written in the formula (gestational age, lead, LFT, abdominal wall) ----- */
+const G = { ga: load("gestational_age_calculator"), pb: load("lead_blood_levels"), lft: load("lft_r_factor"), aw: load("abdominal_wall_mass") };
+t("dates: yyyy-mm-dd ↔ day number, weeks + days", () => fmtDate(dayNum("2027-03-01")) === "2027-03-01" && dayNum("2027-03-01") - dayNum("2026-05-25") === 280 && fmtDays(203) === "29 w 0 d (203 days)" && Number.isNaN(dayNum("1/3/2027")));
+t("GA card: GA from EDD / LMP are day counts; LMP from EDD and EDD from LMP are dates; cycle and scan formulas are text", () => {
+  const p = planFormulas(G.ga.formulas), k = id => p.find(x => x.id === id);
+  return (k("ga_from_edd").rkind === "days" && k("ga_from_lmp").rkind === "days" && k("lmp_from_edd").rkind === "date" && k("edd_from_lmp").rkind === "date" && !k("cycle_adj").calc && !k("us_edd").calc) || JSON.stringify(p.map(x => [x.id, x.calc, x.rkind])); });
+t("EDD 2027-03-01 seen on 2026-12-14: GA 203 d = 29 w 0 d, LMP 2026-05-25 (feeds GA from LMP, same answer)", () => {
+  const r = solve(planFormulas(G.ga.formulas), { today: "2026-12-14", edd: "2027-03-01" });
+  return (r.results.ga_from_edd === 203 && fmtDate(r.results.lmp_from_edd) === "2026-05-25" && r.derived.lmp === "lmp_from_edd" && r.results.ga_from_lmp === 203) || JSON.stringify(r.results); });
+t("LMP typed: EDD = LMP + 280 d ('(= +1 year − 3 months + 7 days)' remark ignored)", () => fmtDate(solve(planFormulas(G.ga.formulas), { lmp: "2026-05-25" }).results.edd_from_lmp) === "2027-03-01");
+t("lead: 'µg/dL ÷ 20.7' reads bll (45 µg/dL = 2.17 µmol/L); BSA √(height cm × weight kg ÷ 3600) drops the units", () => {
+  const r = solve(planFormulas(G.pb.formulas), { bll: "45", height: "100", weight: "16" }).results; return (near(r.convert, 45 / 20.7, 1e-9) && near(r.bsa, Math.sqrt(100 * 16 / 3600), 1e-9)) || JSON.stringify(r); });
+t("LFT R factor (ALT 400/40) ÷ (ALP 120/120) = 10; Hy's law and the ALT rule are text", () => calcIds(G.lft) === "r_factor" && solve(planFormulas(G.lft.formulas), { alt: "400", alt_uln: "40", alp: "120", alp_uln: "120" }).results.r_factor === 10);
+t("abdominal wall: ellipsoid 4 × 3 × 2 × 0.52 = 12.48 mL", () => near(solve(planFormulas(G.aw.formulas), { L: "4", W: "3", H: "2" }).results.volume, 12.48, 1e-9));
 t("fmt: 3 significant figures, whole numbers from 100", () => fmt(0.18) === "0.18" && fmt(41.666) === "41.7" && fmt(1400) === "1400" && fmt(NaN) === "—");
 
 /* ----- every computed table agrees with the card's formulas ----- */

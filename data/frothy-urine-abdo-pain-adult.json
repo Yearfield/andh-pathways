@@ -1,0 +1,1084 @@
+{
+ "id": "frothy-urine-abdo-pain-adult",
+ "short": "Frothy_Urine_Abdo_Pain_Adult",
+ "title": "Frothy urine with abdominal pain (adult)",
+ "population": "Adults and adolescents with new frothy / foamy urine and abdominal or flank pain",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Pregnant > 20 weeks + BP raised + proteinuria → PET pathway",
+     "s": "adultstg2026:6.8",
+     "b": 1
+    },
+    {
+     "t": "Child → paediatric nephrotic syndrome (PAED 6.3)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Dark urine after crush / exertion → Rhabdomyolysis_Crush; known myeloma → Multiple_Myeloma",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Is it protein, bile, gas or nothing? — bedside first",
+   "items": [
+    {
+     "t": "Dipstick protein ≥ 1+ persisting = proteinuria → send UPCR",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Dipstick bilirubin + / dark urine + RUQ pain = bilirubinuria (hepatobiliary)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Bubbles / air passed at end of stream, faecal debris = PNEUMATURIA (colovesical fistula)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Dipstick blood + protein + oedema / BP = glomerular disease",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Dipstick ____ · UPCR ____ g/mmol · creatinine ____",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Admit / refer = any one of",
+   "items": [
+    {
+     "t": "Peritonism, fever, ascites (peritonitis / SBP)",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    },
+    {
+     "t": "AKI or rising creatinine",
+     "s": "adultstg2026:7.9",
+     "b": 1
+    },
+    {
+     "t": "Nephrotic range (UPCR > 0.35 g/mmol) or nephritic picture",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Flank pain + haematuria in nephrotic (renal vein thrombosis)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Sepsis / pyelonephritis",
+     "s": "phcstg2026:8.9",
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Diabetes, hypertension",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "HIV status, CD4",
+     "s": "adultstg2026:10.32"
+    },
+    {
+     "t": "Hepatitis B / C, syphilis",
+     "d": 1
+    },
+    {
+     "t": "Pregnancy / LMP",
+     "s": "adultstg2026:6.8"
+    },
+    {
+     "t": "NSAIDs, traditional medicine",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "Diverticulitis, Crohn's, pelvic surgery / radiotherapy",
+     "d": 1
+    },
+    {
+     "t": "Previous creatinine / UPCR",
+     "d": 1
+    },
+    {
+     "t": "Weight (baseline)",
+     "s": "adultstg2026:7.8"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Urine"
+    },
+    {
+     "t": "Foam that persists vs settles",
+     "d": 1
+    },
+    {
+     "t": "Air / stool in urine, recurrent UTI",
+     "d": 1
+    },
+    {
+     "h": "Pain"
+    },
+    {
+     "t": "Site: flank, RUQ, diffuse, suprapubic",
+     "d": 1
+    },
+    {
+     "t": "Fever, vomiting",
+     "s": "phcstg2026:8.9"
+    },
+    {
+     "h": "Swelling"
+    },
+    {
+     "t": "Face, legs, abdomen, weight gain",
+     "s": "adultstg2026:7.8"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Postural BP drop (over-diuresis / hypovolaemia)",
+     "s": "adultstg2026:7.8",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "Urine dipstick · HGT · urine β-hCG",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Fluid"
+    },
+    {
+     "t": "Oedema, ascites, effusions",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Weight",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Xanthelasma",
+     "d": 1
+    },
+    {
+     "h": "Abdomen"
+    },
+    {
+     "t": "Peritonism, guarding",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "t": "Renal angle tenderness",
+     "s": "phcstg2026:8.9"
+    },
+    {
+     "t": "RUQ tenderness, jaundice",
+     "d": 1
+    },
+    {
+     "h": "Other"
+    },
+    {
+     "t": "PR (mass, blood)",
+     "d": 1
+    },
+    {
+     "t": "Rash, joints (SLE)",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Minimum work-up (all)",
+   "items": [
+    {
+     "t": "Urine: dipstick, UPCR, MCS",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "U&E, creatinine / eGFR, albumin, lipids",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "FBC, LFT, glucose / HbA1c",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HIV, HBsAg, syphilis (secondary nephrotic causes)",
+     "s": "adultstg2026:10.32",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Ultrasound kidneys + abdomen (size, obstruction, free fluid)",
+     "s": "adultstg2026:10.32",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "If ascites / peritonism",
+   "items": [
+    {
+     "t": "Diagnostic ascitic tap: neutrophils > 0.25 × 10⁹/L = SBP",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    },
+    {
+     "t": "Erect CXR (free air)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Blood cultures",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Urine for air on US / CT cystogram → REFER",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Peritonitis / SBP",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "t": "AKI",
+     "s": "adultstg2026:7.9"
+    },
+    {
+     "t": "Pulmonary oedema",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "Severe pre-eclampsia",
+     "s": "adultstg2026:6.9"
+    },
+    {
+     "t": "Renal vein / DVT / PE (nephrotic)",
+     "d": 1
+    },
+    {
+     "t": "Pyelonephritis / sepsis",
+     "s": "phcstg2026:8.9"
+    },
+    {
+     "t": "Colovesical fistula",
+     "d": 1
+    },
+    {
+     "t": "Obstructive jaundice",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = PERITONITIS, AKI, nephritic / nephrotic syndrome, pre-eclampsia, fistula or obstructive jaundice → stabilise → REFER (nephrology / surgery / obstetrics)",
+   "s": "adultstg2026:7.8",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT (pain, sepsis, anasarca, AKI) or OUTPATIENT with UPCR + bloods and specialist discussion — continue on the inpatient chart",
+   "s": "adultstg2026:7.7",
+   "b": 1
+  }
+ ],
+ "differentials": [
+  {
+   "dx": "Peritonitis (SBP in nephrotic ascites, or surgical)",
+   "branch": "If peritonitis",
+   "features": [
+    {
+     "t": "Diffuse pain, fever, ascites; guarding / rigidity",
+     "s": "adultstg2026:1.23"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Ascitic tap neutrophils > 0.25 × 10⁹/L; erect CXR",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "SBP: ceftriaxone 1 g IV daily; surgical: amoxicillin/clavulanate 1.2 g IV 8-hourly, NPO, NG",
+     "s": "adultstg2026:1.23"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Surgical cause → REFER theatre; SBP not better at 48 h → specialist",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Pre-eclampsia (pregnant > 20 wk)",
+   "branch": "If nephrotic / nephritic",
+   "features": [
+    {
+     "t": "New BP ≥ 140/90 + proteinuria; RUQ / epigastric pain = severe",
+     "s": "adultstg2026:6.8"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "BP, platelets, ALT / AST, creatinine",
+     "s": "adultstg2026:6.9",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "PET pathway (MgSO₄, antihypertensive, delivery plan)",
+     "s": "adultstg2026:6.8"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Severe features → obstetric referral",
+     "s": "adultstg2026:6.9",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Nephrotic syndrome (incl. HIVAN, diabetic)",
+   "branch": "If nephrotic / nephritic",
+   "features": [
+    {
+     "t": "Persistent foam, oedema, weight gain; heavy proteinuria, low albumin",
+     "s": "adultstg2026:7.8"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "UPCR > 0.35 g/mmol (PHC > 0.25); albumin, lipids; HIV, glucose",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Salt / fluid restriction, weigh daily, cautious diuretic; anticoagulate only on specialist advice",
+     "s": "adultstg2026:7.8"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — all (biopsy), except known diabetic nephropathy",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Glomerulonephritis (nephritic)",
+   "branch": "If nephrotic / nephritic",
+   "features": [
+    {
+     "t": "Haematuria + proteinuria, oedema, hypertension, falling eGFR",
+     "s": "adultstg2026:7.7"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Dipstick blood + protein; creatinine",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Urine microscopy for casts",
+     "d": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Furosemide 80 mg slow IV if overloaded; amlodipine 5 mg if DBP > 100 / SBP > 150",
+     "s": "adultstg2026:7.7"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — discuss all with specialist",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Renal vein thrombosis (nephrotic complication)",
+   "branch": "If nephrotic / nephritic",
+   "features": [
+    {
+     "t": "Sudden flank pain, haematuria, rising creatinine in a nephrotic patient",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "REFER for Doppler / CT",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Analgesia; anticoagulation per specialist",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Pyelonephritis / complicated UTI",
+   "branch": "If infection / bile / gas",
+   "features": [
+    {
+     "t": "Flank pain, fever ≥ 38 °C, vomiting, dysuria; dipstick leucocytes / nitrites",
+     "s": "phcstg2026:8.9"
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Urine MCS; US if obstruction suspected",
+     "s": "phcstg2026:8.9",
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "UTI pathway (UTI_Adult) — IV antibiotic if septic",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "If obstructed / not responding",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "dx": "Bilirubinuria (hepatitis / obstruction)",
+   "branch": "If infection / bile / gas",
+   "features": [
+    {
+     "t": "Dark frothy urine, pale stools, jaundice, RUQ pain",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Dipstick bilirubin; LFT, R factor; US for dilated ducts",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "See LFT R-factor card; cholangitis → amoxicillin/clavulanate",
+     "s": "adultstg2026:1.18"
+    }
+   ],
+   "refer": [
+    {
+     "t": "Dilated ducts / cholangitis → surgery",
+     "s": "adultstg2026:1.18",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "dx": "Colovesical fistula (pneumaturia)",
+   "branch": "If infection / bile / gas",
+   "features": [
+    {
+     "t": "Air at end of stream, faecaluria, recurrent polymicrobial UTI; diverticulitis, Crohn's, cancer, pelvic radiation",
+     "d": 1
+    }
+   ],
+   "confirm": [
+    {
+     "t": "Urine MCS (mixed bowel flora); US air in bladder; REFER for CT / cystoscopy",
+     "d": 1,
+     "b": 1
+    }
+   ],
+   "manage": [
+    {
+     "t": "Treat UTI; NPO if peritonitis",
+     "d": 1
+    }
+   ],
+   "refer": [
+    {
+     "t": "Y — surgery",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  }
+ ],
+ "chart": {
+  "unit": "Day",
+  "phase_note": "Classify the foam (protein / bile / gas) → exclude peritonitis, AKI, pre-eclampsia → UPCR + bloods → specialist referral for every proteinuria",
+  "columns": {
+   "feed": "Fluid & diet",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Daily weight; strict intake / output",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Postural BP (over-diuresis)",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Salt restriction; avoid NSAIDs and nephrotoxins",
+    "s": "adultstg2026:7.7",
+    "b": 1
+   },
+   {
+    "t": "K⁺ if on diuretic / ACE-i",
+    "s": "adultstg2026:7.9",
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Classify",
+    "lead": "Dipstick + UPCR + creatinine on arrival; pregnancy test; US.",
+    "feed": [
+     {
+      "t": "NPO if peritonism; else salt-restricted diet",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Dipstick, UPCR, MCS; U&E, albumin, lipids, FBC, LFT, glucose; HIV, HBsAg, RPR",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Analgesia: paracetamol (no NSAIDs)",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     },
+     {
+      "t": "Overloaded: furosemide 80 mg slow IV",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1",
+    "phase": "Results",
+    "feed": [
+     {
+      "t": "Weight vs day 0",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "UPCR > 0.35 = nephrotic range",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     },
+     {
+      "t": "Creatinine trend (AKI?)",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Phone nephrology / specialist with results",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 2–3",
+    "phase": "Stabilise",
+    "feed": [
+     {
+      "t": "Fluid restriction if oedematous",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "K⁺, creatinine",
+      "s": "adultstg2026:7.9"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BP: amlodipine 5 mg if DBP > 100 / SBP > 150",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 1",
+    "phase": "Review",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Repeat UPCR (weekly initially)",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Referral done / biopsy date",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Discharge",
+    "phase": "Home",
+    "feed": [
+     {
+      "t": "Salt-restricted diet",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "UPCR monthly until stable",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "HIV +: ART (may slow HIVAN)",
+      "s": "adultstg2026:10.32",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If peritonitis",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "NPO, NG if vomiting",
+      "s": "adultstg2026:1.23"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Ascitic tap cells + culture; erect CXR",
+      "s": "adultstg2026:1.23",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "SBP: ceftriaxone 1 g IV daily (no response 48 h → specialist)",
+      "s": "adultstg2026:1.23",
+      "b": 1
+     },
+     {
+      "t": "Surgical: amoxicillin/clavulanate 1.2 g IV 8-hourly → REFER theatre",
+      "s": "adultstg2026:1.23",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If nephrotic / nephritic",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Salt and fluid restriction",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "UPCR, albumin, HIV, glucose; BP",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Diuretic cautiously; watch postural BP",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     },
+     {
+      "t": "Pregnant > 20 wk → PET pathway",
+      "s": "adultstg2026:6.8",
+      "b": 1
+     },
+     {
+      "t": "REFER all (biopsy)",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If infection / bile / gas",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Urine MCS; LFT; US bladder / ducts",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Pyelonephritis → UTI_Adult pathway",
+      "s": "phcstg2026:8.9",
+      "b": 1
+     },
+     {
+      "t": "Cholangitis → amoxicillin/clavulanate, REFER",
+      "s": "adultstg2026:1.18",
+      "b": 1
+     },
+     {
+      "t": "Pneumaturia → REFER surgery",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Thresholds",
+   "items": [
+    {
+     "t": "Persistent proteinuria: dipstick ≥ 1+ or UPCR > 0.1 g/mmol → specialist",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "Nephrotic: UPCR > 0.35 g/mmol (Hosp) / > 0.25 (PHC)",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "SBP: ascitic neutrophils > 0.25 × 10⁹/L",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "t": "AKI: creatinine ↑ ≥ 26.5 µmol/L in 48 h or ≥ 1.5 × baseline",
+     "s": "adultstg2026:7.9"
+    }
+   ]
+  },
+  {
+   "title": "Discrepancies",
+   "items": [
+    {
+     "t": "Nephrotic UPCR: > 0.35 g/mmol (HOSP 7.8) vs > 0.25 g/mmol (PHC 8.8) — HOSP used for referral",
+     "s": "phcstg2026:8.8"
+    },
+    {
+     "t": "Dipstick-negative heavy proteinuria (light chains) → myeloma pathway",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Peritonism → REFER",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    },
+    {
+     "t": "AKI / oliguria → AKI pathway, discuss",
+     "s": "adultstg2026:7.9",
+     "b": 1
+    },
+    {
+     "t": "Severe pre-eclampsia → obstetrics",
+     "s": "adultstg2026:6.9",
+     "b": 1
+    },
+    {
+     "t": "Pneumaturia → surgery",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Pain controlled, no peritonism",
+    "d": 1
+   },
+   {
+    "t": "Creatinine stable",
+    "s": "adultstg2026:7.9"
+   },
+   {
+    "t": "Specialist plan / referral date",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "UPCR, bloods documented",
+    "s": "adultstg2026:7.7"
+   },
+   {
+    "t": "Salt-restricted diet explained",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "Weight target / diuretic plan",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "HIV result acted on",
+    "s": "adultstg2026:10.32"
+   },
+   {
+    "t": "Return: fever, more swelling, less urine, flank pain",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "UPCR weekly → monthly until stable",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "Nephrology / biopsy",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "BP and K⁺ checks",
+    "s": "adultstg2026:7.9"
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — frothy urine / proteinuria",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "BP (+ postural daily), HR, T, RR",
+      "s": "adultstg2026:7.8"
+     }
+    ]
+   },
+   {
+    "h": "Fluid",
+    "items": [
+     {
+      "t": "Intake, urine output, daily weight",
+      "s": "adultstg2026:7.8"
+     }
+    ]
+   },
+   {
+    "h": "Urine",
+    "items": [
+     {
+      "t": "Dipstick daily; colour, foam, air",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Abdomen",
+    "items": [
+     {
+      "t": "Pain score, distension",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Pain worse, guarding, fever",
+    "s": "adultstg2026:1.23",
+    "b": 1
+   },
+   {
+    "t": "Urine output falling",
+    "s": "adultstg2026:7.9",
+    "b": 1
+   },
+   {
+    "t": "BP high or postural drop",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Breathless (oedema)",
+    "s": "adultstg2026:7.7"
+   }
+  ],
+  "totals": [
+   "Intake (mL)",
+   "Urine (mL)",
+   "Balance",
+   "Weight (kg)"
+  ]
+ }
+}

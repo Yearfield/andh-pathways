@@ -1,0 +1,818 @@
+{
+ "id": "neurosyphilis-adult",
+ "short": "Neurosyphilis_Adult",
+ "title": "Psychosis with positive syphilis serology — neurosyphilis work-up and treatment (adult)",
+ "population": "Adults with new psychosis, delirium, dementia, stroke < 45 y or eye / ear signs AND a positive treponemal test (TPHA / TPAb / FTA)",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "cdcsti2021"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 1,
+   "title": "Diagnostic criteria",
+   "items": [
+    {
+     "t": "Treponemal test positive (TPHA / TPAb / FTA) — negative TPHA / FTA EXCLUDES neurosyphilis",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "RPR titre ____ (may be negative in neurosyphilis)",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "Neuro / psychiatric / eye / ear features → LP is required",
+     "s": "cdcsti2021:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "CSF: lymphocytosis, mildly raised protein, low / normal glucose",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "CSF VDRL + = diagnosis (but negative in ~50%) · CSF FTA-ABS negative = excludes",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Admit / refer = any one of",
+   "items": [
+    {
+     "t": "Psychosis / delirium with risk to self or others (MHCA)",
+     "s": "adultstg2026:15.23",
+     "b": 1
+    },
+    {
+     "t": "Positive serology + neuro, eye or ear signs → admit for LP and IV penicillin",
+     "s": "cdcsti2021:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Focal deficit, seizures, stroke",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "Severe penicillin allergy → refer for desensitisation",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Previous syphilis treatment + RPR history",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "HIV status / CD4 / ART",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Penicillin allergy (type)",
+     "s": "adultstg2026:14.42"
+    },
+    {
+     "t": "Pregnant?",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "t": "Psychiatric history",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Substance use",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Partner(s) for notification",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "t": "Previous LP",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Mind"
+    },
+    {
+     "t": "Onset, hallucinations, delusions, personality change",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Memory / dementia (general paresis)",
+     "d": 1
+    },
+    {
+     "h": "Neuro"
+    },
+    {
+     "t": "Headache, seizures, stroke, gait (tabes)",
+     "d": 1
+    },
+    {
+     "t": "Vision loss, eye pain, deafness, tinnitus",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "h": "Syphilis"
+    },
+    {
+     "t": "Ulcer, rash on palms / soles",
+     "s": "phcstg2026:6.18"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "HGT ____ · urine drug screen",
+     "s": "adultstg2026:15.23",
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Neuro"
+    },
+    {
+     "t": "Pupils (Argyll Robertson)",
+     "d": 1
+    },
+    {
+     "t": "Focal signs, papilloedema",
+     "d": 1
+    },
+    {
+     "t": "Dorsal column loss, reflexes",
+     "d": 1
+    },
+    {
+     "h": "Eye / ear"
+    },
+    {
+     "t": "Red eye, uveitis, visual acuity",
+     "s": "adultstg2026:18.10"
+    },
+    {
+     "t": "Hearing",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "h": "General"
+    },
+    {
+     "t": "Rash, ulcers, nodes",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "t": "Mental state, cognition (MMSE)",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "LP request — tubes to send (label 'query neurosyphilis')",
+   "items": [
+    {
+     "t": "Tube 1: CSF cell count + differential; protein + glucose (paired serum glucose)",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "Tube 2: CSF VDRL AND CSF FTA-ABS (or TPHA) — write both on the NHLS form",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "Tube 3: Gram stain, culture; CrAg + India ink if HIV; TB GeneXpert Ultra if lymphocytic",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Same day: serum RPR titre + treponemal test, HIV, FBC, U&E",
+     "s": "phcstg2026:12.12",
+     "b": 1
+    },
+    {
+     "t": "CT first if focal signs, papilloedema, GCS falling or seizure → REFER for CT",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work-up",
+   "items": [
+    {
+     "t": "Serum RPR titre (baseline for 6-month response)",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "HIV test, CD4 if positive",
+     "s": "cdcsti2021:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Other medical causes of psychosis: glucose, Na, Ca, TSH, B12",
+     "s": "adultstg2026:15.24",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pregnancy test (women)",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Delirium (other cause)",
+     "s": "adultstg2026:15.24"
+    },
+    {
+     "t": "Stroke / meningovascular",
+     "s": "adultstg2026:14.42"
+    },
+    {
+     "t": "Meningitis (bacterial, crypto, TB)",
+     "d": 1
+    },
+    {
+     "t": "Raised ICP before LP",
+     "d": 1
+    },
+    {
+     "t": "Ocular syphilis (blindness risk)",
+     "s": "adultstg2026:18.10"
+    },
+    {
+     "t": "Substance-induced psychosis",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Suicide / violence risk",
+     "s": "adultstg2026:15.23"
+    },
+    {
+     "t": "Pregnancy",
+     "s": "phcstg2026:6.18"
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = NEUROSYPHILIS confirmed or likely (positive serology + abnormal CSF or CSF VDRL +) → IV benzylpenicillin 10 days; REFER if allergic, CT needed or deteriorating",
+   "s": "adultstg2026:14.42",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT — LP, start IV penicillin, manage behaviour safely; continue on the inpatient chart. CSF normal + FTA-ABS negative → treat as latent syphilis (PHC 12.14) and look for another cause",
+   "s": "phcstg2026:12.14",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day",
+  "phase_note": "LP before (or within hours of) the first dose · benzylpenicillin IV 20 MU/day × 10 days · psychiatric safety · RPR at 6 months",
+  "columns": {
+   "feed": "Behaviour & safety",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Benzylpenicillin doses on time (4–6 divided doses / 24 h)",
+    "s": "adultstg2026:14.42",
+    "b": 1
+   },
+   {
+    "t": "Observe behaviour; MHCA status documented",
+    "s": "adultstg2026:15.23",
+    "b": 1
+   },
+   {
+    "t": "Temperature, BP 4-hourly (Jarisch–Herxheimer day 1)",
+    "s": "cdcsti2021:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Neuro obs after LP",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Record on the 24-hour nursing record",
+    "k": "info"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "LP + start",
+    "lead": "Do the LP, then start IV penicillin the same day; manage agitation safely.",
+    "feed": [
+     {
+      "t": "Calm environment; agitation per HOSP 15.1 / Psychosis_Adult",
+      "s": "adultstg2026:15.2",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "LP: cells, protein, glucose, CSF VDRL + FTA-ABS, Gram, CrAg",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     },
+     {
+      "t": "Serum RPR titre, HIV",
+      "s": "phcstg2026:12.12",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Benzylpenicillin IV 20 MU daily in 4–6 doses (e.g. 4 MU 4-hourly or 5 MU 6-hourly) × 10 days",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1",
+    "phase": "Watch",
+    "feed": [
+     {
+      "t": "Mental state",
+      "s": "adultstg2026:15.23"
+     }
+    ],
+    "tests": [
+     {
+      "t": "CSF results",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Fever / rigors / headache in first 24 h = Jarisch–Herxheimer: paracetamol, continue penicillin",
+      "s": "cdcsti2021:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 2–9",
+    "phase": "IV",
+    "feed": [
+     {
+      "t": "Antipsychotic only if needed (psychiatry advice)",
+      "s": "adultstg2026:15.24",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Continue IV benzylpenicillin",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     },
+     {
+      "t": "HIV +: start / continue ART per HIV pathway",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 10",
+    "phase": "Complete",
+    "feed": [
+     {
+      "t": "Capacity / MHCA review",
+      "s": "adultstg2026:15.23"
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Stop IV after 10 days",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     },
+     {
+      "t": "Optional: benzathine benzylpenicillin 2.4 MU IM weekly × up to 3 (CDC)",
+      "s": "cdcsti2021:web",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "6 months",
+    "phase": "Response",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Serum RPR: 4-fold fall = success",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "No fall / CSF was abnormal → repeat LP, REFER",
+      "s": "cdcsti2021:web",
+      "d": 1,
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If penicillin allergy",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Allergy history: type, severity",
+      "s": "adultstg2026:14.42"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Severe allergy → REFER for desensitisation and benzylpenicillin at referral centre",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If CSF normal",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "CSF FTA-ABS negative = not neurosyphilis",
+      "s": "adultstg2026:14.42",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Treat serology as late latent: benzathine benzylpenicillin 2.4 MU IM weekly × 3",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     },
+     {
+      "t": "Find the real cause of psychosis",
+      "s": "adultstg2026:15.24",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If HIV / eye / ear",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Visual acuity, red eye; hearing",
+      "s": "adultstg2026:18.10",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Ocular / otic syphilis = treat as neurosyphilis; refer ophthalmology",
+      "s": "cdcsti2021:web",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Partner notification and treatment",
+      "s": "phcstg2026:6.18",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Benzylpenicillin IV 20 MU/day in 4–6 doses × 10 d (STG)",
+     "s": "adultstg2026:14.42"
+    },
+    {
+     "t": "CDC: 18–24 MU/day (3–4 MU 4-hourly) × 10–14 d",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "CDC alternative: procaine penicillin 2.4 MU IM daily + probenecid 500 mg 6-hourly × 10–14 d",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Late latent: benzathine benzylpenicillin 2.4 MU IM weekly × 3",
+     "s": "phcstg2026:12.14"
+    }
+   ]
+  },
+  {
+   "title": "Read the serology",
+   "items": [
+    {
+     "t": "Treponemal + / RPR + = active (or recent) syphilis",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Treponemal + / RPR − = past treated, late, or neurosyphilis — CSF decides",
+     "s": "adultstg2026:14.42"
+    },
+    {
+     "t": "RPR + / treponemal − = false positive (low titre < 1:8)",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Serofast RPR ≤ 1:8 after treatment is common",
+     "s": "phcstg2026:12.12"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Severe allergy → refer",
+     "s": "adultstg2026:14.42",
+     "b": 1
+    },
+    {
+     "t": "Focal signs / GCS fall → CT (refer) before LP",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Violence / suicide risk → MHCA, safe ward",
+     "s": "adultstg2026:15.23",
+     "b": 1
+    },
+    {
+     "t": "No RPR fall at 6 months → refer",
+     "s": "cdcsti2021:web",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "10 days IV penicillin completed",
+    "s": "adultstg2026:14.42"
+   },
+   {
+    "t": "Mental state settled / psychiatry plan",
+    "s": "adultstg2026:15.24"
+   },
+   {
+    "t": "HIV result acted on",
+    "d": 1
+   },
+   {
+    "t": "Partner(s) notified",
+    "s": "phcstg2026:6.18"
+   },
+   {
+    "t": "RPR repeat date at 6 months booked",
+    "s": "adultstg2026:14.42"
+   },
+   {
+    "t": "MHCA documents complete if used",
+    "s": "adultstg2026:15.23"
+   },
+   {
+    "t": "Carer understands follow-up",
+    "d": 1
+   },
+   {
+    "t": "Return: fever, confusion, new weakness, vision loss",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Serum RPR at 6 months",
+    "s": "adultstg2026:14.42"
+   },
+   {
+    "t": "Psychiatry / mental health clinic",
+    "s": "adultstg2026:15.24"
+   },
+   {
+    "t": "Repeat LP if CSF was abnormal and no response",
+    "s": "cdcsti2021:web",
+    "d": 1
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — neurosyphilis (IV penicillin)",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Drug",
+    "items": [
+     {
+      "t": "Benzylpenicillin dose given + time",
+      "s": "adultstg2026:14.42"
+     }
+    ]
+   },
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "T, HR, BP, RR, GCS",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "items": [
+     {
+      "t": "Agitation, hallucinations, risk",
+      "s": "adultstg2026:15.23"
+     }
+    ]
+   },
+   {
+    "h": "Post-LP",
+    "items": [
+     {
+      "t": "Headache, back site",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Fever + rigors after first dose (J–H reaction)",
+    "s": "cdcsti2021:web",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Rash, wheeze, swelling after penicillin",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Aggression / self-harm risk",
+    "s": "adultstg2026:15.2",
+    "b": 1
+   },
+   {
+    "t": "Falling GCS, seizure",
+    "d": 1,
+    "b": 1
+   }
+  ],
+  "totals": [
+   "Penicillin doses",
+   "PRN sedation",
+   "Oral (mL)",
+   "IV (mL)"
+  ]
+ }
+}
