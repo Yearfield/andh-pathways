@@ -69,12 +69,13 @@
     {"name": "Hand injuries and bites", "ids": ["hand-infection-adult", "envenomation-adult", "fracture-adult"]},
     {"name": "Pregnancy dating", "ids": ["gestational-age-calculator", "preterm-labour", "term-labour", "prolonged-labour", "hypo-pregnancy"]},
     {"name": "Jaundice and liver tests", "ids": ["lft-r-factor", "liver", "panc-adult", "tb-adult", "tb-hiv-adult"]},
-    {"name": "Abdominal pain and masses", "ids": ["abdominal-wall-mass", "appy-adult", "frothy-urine-abdo-pain-adult", "panc-adult", "uti-adult", "renal"]},
+    {"name": "Abdominal pain and masses", "ids": ["abdominal-wall-mass", "appy-adult", "panc-adult", "uti-adult", "renal"]},
     {"name": "Lead poisoning", "ids": ["lead-poisoning-paeds", "lead-poisoning-adult", "lead-blood-levels", "toxidromes", "iron-deficiency-anaemia-paeds", "iron-anaemia-paeds"]},
     {"name": "Snakebite", "ids": ["snakebite-syndromes", "envenomation-adult", "venom-eye-irrigation"]},
     {"name": "Eye emergencies", "ids": ["red-eye-hazy-cornea-adult", "venom-eye-irrigation"]},
     {"name": "Psychosis with positive syphilis serology", "ids": ["neurosyphilis-adult", "psychosis-adult", "stroke", "meningitis-adult"]},
     {"name": "Jaw and neck swelling (child)", "ids": ["neck-swelling-paeds", "tonsillitis-paeds", "strep-throat-paeds", "croup-paeds", "sinusitis-paeds"]},
-    {"name": "Pleural effusion and TB", "ids": ["pleural-tap-tb-effusion-adult", "tb-adult", "tb-hiv-adult", "lights"]}
+    {"name": "Pleural effusion and TB", "ids": ["pleural-tap-tb-effusion-adult", "tb-adult", "tb-hiv-adult", "lights"]},
+    {"name": "Oedema and proteinuria", "ids": ["nephrotic-adult", "renal", "hte-adult", "liver"]}
   ]
 }

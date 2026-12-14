@@ -1,0 +1,907 @@
+{
+ "id": "nephrotic-adult",
+ "short": "Nephrotic_Adult",
+ "title": "Nephrotic syndrome (adult)",
+ "population": "Adults and adolescents with oedema and nephrotic-range proteinuria (new or relapsing)",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-14",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "kdigo2021"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Child < 13 y → paediatric nephrotic pathway",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pregnant > 20 wk + BP raised → PET pathway",
+     "s": "adultstg2026:6.8",
+     "b": 1
+    },
+    {
+     "t": "Haematuria + BP + falling eGFR (nephritic) → AKI / GN care, discuss",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Diagnosis — all needed (HOSP 7.8)",
+   "items": [
+    {
+     "t": "Nephrotic-range proteinuria: UPCR > 0.35 g/mmol",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "Oedema",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "Hypoalbuminaemia",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "Hyperlipidaemia",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "PHC uses UPCR > 0.25 g/mmol (≥ 2.5 g/day) — refer either way",
+     "s": "phcstg2026:8.8"
+    },
+    {
+     "t": "UPCR ____ g/mmol · albumin ____ g/L · creatinine ____ · eGFR ____",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Admit = any one of (else outpatient + refer)",
+   "items": [
+    {
+     "t": "Anasarca, effusions, breathless, unable to walk",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "AKI / rising creatinine or oliguria",
+     "s": "adultstg2026:7.9",
+     "b": 1
+    },
+    {
+     "t": "Postural hypotension / over-diuresis",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "Fever, peritonism, cellulitis",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    },
+    {
+     "t": "Calf / flank pain, chest pain (thrombosis)",
+     "s": "kdigo2021:PP1.7.1",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "ANY RED FLAG (§9)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Diabetes (diabetic nephropathy?)",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "HIV status, CD4, ART",
+     "s": "adultstg2026:10.32"
+    },
+    {
+     "t": "Hepatitis B / C, syphilis, TB",
+     "s": "kdigo2021:PP1.8.2",
+     "d": 1
+    },
+    {
+     "t": "Pregnancy / LMP",
+     "s": "adultstg2026:6.8"
+    },
+    {
+     "t": "NSAIDs, traditional medicine",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "Previous UPCR / creatinine",
+     "d": 1
+    },
+    {
+     "t": "Previous episodes, steroids",
+     "d": 1
+    },
+    {
+     "t": "Baseline weight",
+     "s": "adultstg2026:7.8"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Swelling"
+    },
+    {
+     "t": "Face, legs, abdomen; weight gain",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Frothy urine, less urine",
+     "d": 1
+    },
+    {
+     "h": "Complications"
+    },
+    {
+     "t": "Calf, flank, chest pain; breathless",
+     "s": "kdigo2021:PP1.7.1",
+     "d": 1
+    },
+    {
+     "t": "Fever, abdominal pain",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "h": "Secondary causes"
+    },
+    {
+     "t": "Rash, joints (SLE); weight loss",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "t": "Postural BP drop",
+     "s": "adultstg2026:7.8",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "Weight ____ kg · urine dipstick · HGT · β-hCG",
+     "s": "adultstg2026:7.8",
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Fluid"
+    },
+    {
+     "t": "Pitting oedema level",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Ascites, pleural effusions",
+     "d": 1
+    },
+    {
+     "t": "JVP, crackles",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "h": "Complications"
+    },
+    {
+     "t": "Calf swelling (DVT)",
+     "s": "kdigo2021:PP1.7.1",
+     "d": 1
+    },
+    {
+     "t": "Peritonism (SBP)",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "t": "Cellulitis",
+     "d": 1
+    },
+    {
+     "h": "Causes"
+    },
+    {
+     "t": "Rash, joints, nodes",
+     "d": 1
+    },
+    {
+     "t": "Fundi (diabetic)",
+     "d": 1
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Point-of-care on arrival",
+   "items": [
+    {
+     "t": "Urine dipstick: protein ≥ 3+; blood (nephritic)",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Weight (baseline for diuresis)",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "HGT · urine β-hCG (women)",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Bloods and imaging",
+   "items": [
+    {
+     "t": "UPCR, U&E, creatinine / eGFR, K⁺, albumin, lipids",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "FBC, glucose / HbA1c, LFT",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "HIV, HBsAg, HCV, syphilis; TB if symptoms",
+     "s": "kdigo2021:PP1.8.2",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Ultrasound kidneys (size, before biopsy referral)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "CXR if breathless (effusions)",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags to rule out on arrival",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "AKI / hyperkalaemia",
+     "s": "adultstg2026:7.9"
+    },
+    {
+     "t": "Pulmonary oedema",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "SBP / peritonitis",
+     "s": "adultstg2026:1.23"
+    },
+    {
+     "t": "DVT / PE / renal vein thrombosis",
+     "s": "kdigo2021:PP1.7.1",
+     "d": 1
+    },
+    {
+     "t": "Severe hypovolaemia (over-diuresis)",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Cellulitis / sepsis",
+     "s": "kdigo2021:PP1.8.1",
+     "d": 1
+    },
+    {
+     "t": "Pre-eclampsia",
+     "s": "adultstg2026:6.8"
+    },
+    {
+     "t": "Nephritic picture",
+     "s": "adultstg2026:7.7"
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. Diagnosis = nephrotic syndrome → REFER ALL to nephrology for biopsy (diabetic nephropathy: manage locally)",
+   "s": "adultstg2026:7.8",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT if any §2 criterion — continue on the inpatient chart; else outpatient with refer letter and UPCR plan",
+   "s": "adultstg2026:7.9",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Day",
+  "phase_note": "Confirm (UPCR, albumin) → salt / fluid / loop diuretic by daily weight → ACE-i once euvolaemic → VTE and infection protection → refer for biopsy",
+  "columns": {
+   "feed": "Fluid & diet",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "Daily weight (same scale, same time); intake / output",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Postural BP daily — drop = over-diuresis, hold diuretic",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Salt restriction (< 2 g sodium / day); fluid restriction if oedematous",
+    "s": "kdigo2021:PP1.4.2",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "K⁺ and creatinine on diuretic / ACE-i",
+    "s": "adultstg2026:7.9",
+    "b": 1
+   },
+   {
+    "t": "No NSAIDs or aminoglycosides; avoid unnecessary IV fluid",
+    "s": "adultstg2026:7.7",
+    "b": 1
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Confirm",
+    "lead": "Weight, dipstick, UPCR, bloods on arrival; screen complications.",
+    "feed": [
+     {
+      "t": "Salt-restricted diet; fluid limit ____ mL",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "UPCR, U&E, K⁺, albumin, lipids, FBC, glucose, LFT; HIV, HBsAg, HCV, RPR",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Oedema: loop diuretic first-line — furosemide oral 40–80 mg; overloaded: 80 mg slow IV",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     },
+     {
+      "t": "VTE prophylaxis (inpatient): enoxaparin 40 mg SC daily (20 mg if eGFR < 30) or UFH 5 000 units SC 12-hourly",
+      "s": "adultstg2026:2.25",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 1",
+    "phase": "Diurese",
+    "feed": [
+     {
+      "t": "Weight vs day 0",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "K⁺, creatinine",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     },
+     {
+      "t": "Postural BP",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Postural drop / creatinine rising → hold diuretic (and ACE-i)",
+      "s": "kdigo2021:PP1.5.6",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Phone nephrology with UPCR, albumin, creatinine",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Day 2–3",
+    "phase": "ACE-i",
+    "feed": [
+     {
+      "t": "Fluid limit reviewed",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "K⁺ before ACE-i",
+      "s": "adultstg2026:7.4",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Euvolaemic: enalapril 5 mg 12-hourly → titrate to 20 mg 12-hourly",
+      "s": "adultstg2026:7.4",
+      "b": 1
+     },
+     {
+      "t": "BP: target < 130/80; amlodipine 5 mg if DBP > 100 / SBP > 150",
+      "s": "adultstg2026:7.4",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 1",
+    "phase": "Review",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Repeat UPCR (weekly initially)",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Persistent hyperlipidaemia: statin per §3.1",
+      "s": "kdigo2021:PP1.6.3",
+      "d": 1
+     },
+     {
+      "t": "Pneumococcal + influenza vaccine",
+      "s": "kdigo2021:PP1.8.1",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "Discharge",
+    "phase": "Home",
+    "feed": [
+     {
+      "t": "Salt-restricted diet; home weight",
+      "s": "adultstg2026:7.8"
+     }
+    ],
+    "tests": [
+     {
+      "t": "UPCR monthly until stable; creatinine and K⁺ 2–4 weeks after ACE-i change",
+      "s": "adultstg2026:7.4"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Nephrology date for biopsy",
+      "s": "adultstg2026:7.8",
+      "b": 1
+     },
+     {
+      "t": "HIV +: ART",
+      "s": "adultstg2026:10.32",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If oedema resistant / overloaded",
+    "phase": "Complication",
+    "feed": [
+     {
+      "t": "Stricter salt and fluid limit",
+      "s": "kdigo2021:PP1.4.2",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Weight, K⁺, creatinine daily",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Furosemide 80 mg slow IV; add a second diuretic class (hydrochlorothiazide 25 mg) with specialist",
+      "s": "kdigo2021:PP1.4.3",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Pulmonary oedema: oxygen, semi-Fowler's, furosemide IV → REFER",
+      "s": "adultstg2026:7.7",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If thrombosis",
+    "phase": "Complication",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "REFER for Doppler / CTPA as indicated",
+      "d": 1,
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Full anticoagulation for DVT / PE / renal vein thrombosis (VTE pathway)",
+      "s": "kdigo2021:PP1.7.1",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Prophylaxis beyond admission (albumin < 25 g/L, membranous): specialist decision",
+      "s": "kdigo2021:PP1.7.1",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If infection / SBP",
+    "phase": "Complication",
+    "feed": [
+     {
+      "t": "NPO if peritonism",
+      "s": "adultstg2026:1.23"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Ascitic tap: neutrophils > 0.25 × 10⁹/L = SBP; blood cultures",
+      "s": "adultstg2026:1.23",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "SBP: ceftriaxone 1 g IV daily (no response 48 h → specialist)",
+      "s": "adultstg2026:1.23",
+      "b": 1
+     },
+     {
+      "t": "Cellulitis → treat promptly",
+      "d": 1
+     }
+    ]
+   },
+   {
+    "label": "If AKI",
+    "phase": "Complication",
+    "feed": [
+     {
+      "t": "Stop diuretic if dry; review fluid",
+      "s": "adultstg2026:7.9"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Creatinine, K⁺, urine output",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Stop ACE-i, NSAIDs; AKI pathway; K⁺ > 6 → emergency measures",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     },
+     {
+      "t": "Discuss with referral centre",
+      "s": "adultstg2026:7.9",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "Furosemide oral 40–80 mg; 80 mg slow IV if overloaded",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Enalapril 5 mg 12-hourly → 20 mg 12-hourly; stop if creatinine ↑ > 20%",
+     "s": "adultstg2026:7.4"
+    },
+    {
+     "t": "Amlodipine 5 mg daily",
+     "s": "adultstg2026:7.7"
+    },
+    {
+     "t": "Enoxaparin 40 mg SC daily (20 mg eGFR < 30) · UFH 5 000 units SC 12-hourly",
+     "s": "adultstg2026:2.25"
+    },
+    {
+     "t": "Ceftriaxone 1 g IV daily (SBP)",
+     "s": "adultstg2026:1.23"
+    }
+   ]
+  },
+  {
+   "title": "Thresholds · discrepancies",
+   "items": [
+    {
+     "t": "Nephrotic: UPCR > 0.35 g/mmol (HOSP) vs > 0.25 g/mmol (PHC) — refer either way",
+     "s": "adultstg2026:7.8"
+    },
+    {
+     "t": "Creatinine rise on ACE-i: STG stop at > 20%; KDIGO accepts up to ~30% (STG used)",
+     "s": "adultstg2026:7.4"
+    },
+    {
+     "t": "Thrombosis risk highest: albumin < 25 g/L, membranous",
+     "s": "kdigo2021:PP1.7.1",
+     "d": 1
+    },
+    {
+     "t": "AKI: creatinine ↑ ≥ 26.5 µmol/L in 48 h or ≥ 1.5 × baseline",
+     "s": "adultstg2026:7.9"
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Postural drop / dizzy → hold diuretic",
+     "s": "adultstg2026:7.8",
+     "b": 1
+    },
+    {
+     "t": "Oliguria, creatinine rising, K⁺ > 6 → AKI pathway",
+     "s": "adultstg2026:7.9",
+     "b": 1
+    },
+    {
+     "t": "Breathless → pulmonary oedema / PE",
+     "s": "adultstg2026:7.7",
+     "b": 1
+    },
+    {
+     "t": "Fever / abdominal pain → SBP",
+     "s": "adultstg2026:1.23",
+     "b": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge criteria — all must be met",
+  "items": [
+   {
+    "t": "Weight falling, no postural drop",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "Creatinine and K⁺ stable",
+    "s": "adultstg2026:7.9"
+   },
+   {
+    "t": "Nephrology referral / biopsy date",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "Diuretic, ACE-i plan + target weight",
+    "s": "adultstg2026:7.4"
+   },
+   {
+    "t": "Salt-restricted diet explained",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "HIV / hepatitis results acted on",
+    "s": "adultstg2026:10.32"
+   },
+   {
+    "t": "Vaccines given or booked",
+    "s": "kdigo2021:PP1.8.1",
+    "d": 1
+   },
+   {
+    "t": "Return: breathless, leg / chest pain, fever, less urine",
+    "d": 1
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "UPCR monthly until stable",
+    "s": "adultstg2026:7.8"
+   },
+   {
+    "t": "Creatinine + K⁺ 2–4 weeks after ACE-i change",
+    "s": "adultstg2026:7.4"
+   },
+   {
+    "t": "Nephrology / biopsy",
+    "s": "adultstg2026:7.8"
+   }
+  ]
+ },
+ "nursing": {
+  "title": "24-hour nursing record — nephrotic syndrome",
+  "period": "24 hours, 4-hourly rows",
+  "params": [
+   {
+    "h": "Obs",
+    "items": [
+     {
+      "t": "BP, HR, T, RR 4-hourly; postural BP daily",
+      "s": "adultstg2026:7.8"
+     }
+    ]
+   },
+   {
+    "h": "Fluid",
+    "items": [
+     {
+      "t": "Daily weight, intake, urine output",
+      "s": "adultstg2026:7.8"
+     }
+    ]
+   },
+   {
+    "h": "Diet",
+    "items": [
+     {
+      "t": "Salt-restricted, fluid limit",
+      "s": "adultstg2026:7.8"
+     }
+    ]
+   },
+   {
+    "h": "Watch",
+    "items": [
+     {
+      "t": "Calf / chest pain, fever, abdominal pain",
+      "s": "kdigo2021:PP1.7.1",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Dizzy / postural BP drop",
+    "s": "adultstg2026:7.8",
+    "b": 1
+   },
+   {
+    "t": "Urine output falling",
+    "s": "adultstg2026:7.9",
+    "b": 1
+   },
+   {
+    "t": "Breathless, chest or calf pain",
+    "s": "kdigo2021:PP1.7.1",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Fever, abdominal pain",
+    "s": "adultstg2026:1.23",
+    "b": 1
+   }
+  ],
+  "totals": [
+   "Intake (mL)",
+   "Urine (mL)",
+   "Balance",
+   "Weight (kg)"
+  ]
+ }
+}

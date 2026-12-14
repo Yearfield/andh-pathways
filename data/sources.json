@@ -171,6 +171,7 @@
     {"id": "statludwig2025", "short": "StatPearls 2025", "title": "StatPearls: Ludwig angina (updated June 2025)", "edition": "2025", "offset": 0},
     {"id": "bts2023", "short": "BTS 2023", "title": "BTS Clinical Statement on pleural procedures / BTS Guideline for pleural disease, Thorax 2023;78 Suppl 3", "edition": "2023", "offset": 0},
     {"id": "sauvain2016", "short": "Sauvain 2016", "title": "Sauvain et al. Patient Saf Surg 2016;10:13 (single-centre retrospective study, n = 705: appendicitis imaging and planning in obesity)", "edition": "", "offset": 0},
-    {"id": "wses2020", "short": "WSES 2020", "title": "Di Saverio S et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines, World J Emerg Surg 2020;15:27", "edition": "2020", "offset": 0}
+    {"id": "wses2020", "short": "WSES 2020", "title": "Di Saverio S et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines, World J Emerg Surg 2020;15:27", "edition": "2020", "offset": 0},
+    {"id": "kdigo2021", "short": "KDIGO 2021", "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases, Kidney Int 2021;100(4S):S1–S276", "edition": "2021 · cites are practice-point numbers (kdigo2021:PP1.4.1), not page numbers", "offset": 0}
   ]
 }
