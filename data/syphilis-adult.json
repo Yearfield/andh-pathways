@@ -1,0 +1,914 @@
+{
+ "id": "syphilis-adult",
+ "short": "Syphilis_Adult",
+ "title": "Syphilis (adult, incl. pregnancy)",
+ "population": "Adults and adolescents with a positive syphilis test, genital ulcer or signs of secondary syphilis; pregnant women included",
+ "hospital": "Albert Nzula District Hospital",
+ "level": "District",
+ "updated": "2026-12-18",
+ "sources": [
+  "adultstg2026",
+  "phcstg2026",
+  "cdcsti2021"
+ ],
+ "dagger_note": "† = clinical or local addition, not in the SA STG",
+ "item_format": "t=text, s=source:printed page, d=dagger, b=bold, k=kind (check|value|yn|info|sub), h=heading",
+ "admission": [
+  {
+   "n": 0,
+   "title": "Not this pathway",
+   "items": [
+    {
+     "t": "Neuro, eye or hearing signs → Neurosyphilis_Adult pathway",
+     "s": "cdcsti2021:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Cardiovascular / gummatous (tertiary) → REFER",
+     "s": "phcstg2026:12.14",
+     "b": 1
+    },
+    {
+     "t": "Newborn of a positive mother → neonatal care (HOSP 6.19)",
+     "s": "adultstg2026:6.19",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Diagnosis — confirm active syphilis",
+   "items": [
+    {
+     "t": "Positive specific treponemal test (TPHA / TPPA / FTA / ELISA / rapid TPAb) — stays positive for life",
+     "s": "phcstg2026:12.12",
+     "b": 1
+    },
+    {
+     "t": "RPR positive = active disease; titre for staging and follow-up",
+     "s": "phcstg2026:12.12",
+     "b": 1
+    },
+    {
+     "t": "RPR < 1:8 with negative treponemal test: think false positive (connective tissue disease)",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Genital ulcer: RPR negative in up to 30% of early primary — treat syndrome (GUS)",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Pregnant: start treatment while awaiting the RPR / confirmatory result",
+     "s": "phcstg2026:6.18",
+     "b": 1
+    },
+    {
+     "t": "RPR 1:____ (date ____) · treponemal ☐ pos ☐ neg · last RPR 1:____ (date ____)",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Stage (PHC algorithm 12.13)",
+   "items": [
+    {
+     "t": "EARLY: ulcer / secondary signs, OR RPR ≥ fourfold rise with a negative RPR in the last 2 years → 1 dose",
+     "s": "phcstg2026:12.13",
+     "b": 1
+    },
+    {
+     "t": "LATENT / LATE LATENT / UNKNOWN: no signs, no recent negative RPR → 3 weekly doses",
+     "s": "phcstg2026:12.13",
+     "b": 1
+    },
+    {
+     "t": "Previously treated: RPR fourfold lower or serofast (≤ 1:8, within 1 dilution) → no treatment, discharge",
+     "s": "phcstg2026:12.13",
+     "b": 1
+    },
+    {
+     "t": "CDC: early latent = infection within the preceding year (SA uses 2 years)",
+     "s": "cdcsti2021:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Patient record",
+   "items": [
+    {
+     "t": "Previous RPR titres + dates",
+     "s": "phcstg2026:12.13"
+    },
+    {
+     "t": "Previous syphilis treatment, doses",
+     "s": "phcstg2026:12.13"
+    },
+    {
+     "t": "Pregnant / LMP / gestation",
+     "s": "phcstg2026:6.17"
+    },
+    {
+     "t": "HIV status, CD4, ART",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "t": "Penicillin allergy — what reaction",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Partners (last 90 days)",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Other STI syndromes",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Previous anaphylaxis",
+     "s": "adultstg2026:6.18"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "History",
+   "items": [
+    {
+     "h": "Early"
+    },
+    {
+     "t": "Painless genital / anal / oral ulcer",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Rash incl. palms and soles",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "h": "Late / complications"
+    },
+    {
+     "t": "Headache, confusion, weakness",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Visual or hearing loss",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "h": "Allergy"
+    },
+    {
+     "t": "Penicillin: rash only vs anaphylaxis / angioedema",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vitals and measurements",
+   "note": "Abnormal = outside normal adult limits or the patient's documented baseline",
+   "items": [
+    {
+     "t": "Hypotension",
+     "k": "yn"
+    },
+    {
+     "t": "Tachycardia",
+     "k": "yn"
+    },
+    {
+     "t": "Fever / hypothermia",
+     "k": "yn"
+    },
+    {
+     "t": "Tachypnoea / respiratory distress",
+     "k": "yn"
+    },
+    {
+     "t": "Decreased level of consciousness",
+     "k": "yn"
+    },
+    {
+     "h": "Bedside"
+    },
+    {
+     "t": "Weight ____ kg · urine β-hCG (women)",
+     "d": 1,
+     "k": "sub"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Examination",
+   "items": [
+    {
+     "h": "Skin / mucosa"
+    },
+    {
+     "t": "Ulcer (chancre)",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Rash palms / soles",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "t": "Condylomata lata",
+     "s": "phcstg2026:6.18"
+    },
+    {
+     "h": "Systemic"
+    },
+    {
+     "t": "Lymphadenopathy",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Cranial nerves, meningism, mental state",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Visual acuity, red eye",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "h": "Tertiary"
+    },
+    {
+     "t": "Aortic murmur",
+     "d": 1
+    },
+    {
+     "t": "Gumma (skin, bone)",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Extra findings: ______",
+     "k": "value"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Point-of-care",
+   "items": [
+    {
+     "t": "Rapid treponemal (TPAb) or dual HIV / syphilis rapid test",
+     "s": "phcstg2026:6.18",
+     "b": 1
+    },
+    {
+     "t": "Urine β-hCG (women of child-bearing age)",
+     "d": 1,
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Bloods",
+   "items": [
+    {
+     "t": "RPR with titre (baseline for follow-up)",
+     "s": "phcstg2026:12.12",
+     "b": 1
+    },
+    {
+     "t": "Confirmatory treponemal test (TPHA / TPPA / FTA)",
+     "s": "phcstg2026:12.12",
+     "b": 1
+    },
+    {
+     "t": "HIV test (counsel)",
+     "s": "phcstg2026:6.18",
+     "b": 1
+    },
+    {
+     "t": "Screen and treat other STIs (syndromic)",
+     "s": "phcstg2026:12.14",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Red flags",
+   "items": [
+    {
+     "t": "Airway compromise",
+     "b": 1
+    },
+    {
+     "t": "Shock",
+     "b": 1
+    },
+    {
+     "t": "Reduced LOC",
+     "b": 1
+    },
+    {
+     "t": "Seizures",
+     "b": 1
+    },
+    {
+     "t": "Neuro / meningism",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Eye or hearing loss",
+     "s": "cdcsti2021:web",
+     "d": 1
+    },
+    {
+     "t": "Pregnant + penicillin allergy",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Previous anaphylaxis to penicillin",
+     "s": "adultstg2026:6.18"
+    },
+    {
+     "t": "Tertiary signs",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Pregnant, < 3 doses before delivery",
+     "s": "adultstg2026:6.18"
+    },
+    {
+     "t": "RPR rising after treatment",
+     "s": "phcstg2026:12.13"
+    },
+    {
+     "t": "HIV-positive",
+     "s": "phcstg2026:6.18"
+    }
+   ]
+  }
+ ],
+ "decision": [
+  {
+   "t": "10. OUTPATIENT: benzathine benzylpenicillin 2.4 MU IM by stage (early × 1; late latent / unknown weekly × 3); treat partners; RPR follow-up",
+   "s": "phcstg2026:12.14",
+   "b": 1
+  },
+  {
+   "t": "11. ADMIT / REFER: pregnant + penicillin allergy → in-hospital desensitisation · neuro / eye / ear → Neurosyphilis pathway · tertiary → REFER",
+   "s": "adultstg2026:6.18",
+   "b": 1
+  }
+ ],
+ "chart": {
+  "unit": "Visit",
+  "phase_note": "Test → stage by RPR history → BPG on the day → weekly doses for latent → partners → RPR at 3 (pregnancy) / 6 months for fourfold fall",
+  "columns": {
+   "feed": "Counsel & partners",
+   "tests": "Tests",
+   "treatment": "Treatment"
+  },
+  "standing": [
+   {
+    "t": "BPG 2.4 MU dissolved in 6 mL lidocaine 1% without adrenaline, deep IM",
+    "s": "phcstg2026:12.14",
+    "b": 1
+   },
+   {
+    "t": "Record dose number + date on the card and RTHB / ANC card",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Observe 30 min after the injection; adrenaline at hand",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Fever, headache, myalgia within 24 h = Jarisch–Herxheimer, not allergy — paracetamol",
+    "s": "cdcsti2021:web",
+    "d": 1
+   },
+   {
+    "t": "Condoms; partner notification",
+    "s": "phcstg2026:6.18"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Day 0",
+    "phase": "Visit 1",
+    "lead": "Test, stage, treat on the same day; do not wait for the confirmatory result in pregnancy.",
+    "feed": [
+     {
+      "t": "Counsel; HIV test; condoms",
+      "s": "phcstg2026:6.18",
+      "b": 1
+     },
+     {
+      "t": "Partner slips: treat partners",
+      "s": "phcstg2026:12.16",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "RPR titre + treponemal test; β-hCG",
+      "s": "phcstg2026:12.12",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BPG 2.4 MU IM — dose 1",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 1",
+    "phase": "Visit 2",
+    "feed": [
+     {
+      "t": "Partners treated?",
+      "s": "phcstg2026:12.16"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Confirmatory result: reclassify if false positive",
+      "s": "phcstg2026:12.12"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Late latent / unknown: BPG 2.4 MU IM — dose 2",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Week 2",
+    "phase": "Visit 3",
+    "feed": [
+     {
+      "t": "Adherence; next RPR date",
+      "s": "phcstg2026:6.18"
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Late latent / unknown: BPG 2.4 MU IM — dose 3",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Month 3",
+    "phase": "RPR",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "Pregnant: RPR 3 months after last dose — fourfold fall if initial ≥ 1:8",
+      "s": "phcstg2026:6.18",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Not falling / rising → 'If RPR rising' branch",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "Month 6",
+    "phase": "RPR",
+    "feed": [
+     {
+      "t": "Discharge if fourfold fall or serofast",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "RPR (all; essential after doxycycline or amoxicillin + probenecid)",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Fourfold lower or serofast (≤ 1:8) → discharge",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If early",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Partners within 90 days: treat presumptively",
+      "s": "cdcsti2021:web",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Ulcer: treat GUS syndrome too",
+      "s": "phcstg2026:12.14"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BPG 2.4 MU IM single dose",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     },
+     {
+      "t": "Allergy / no BPG: doxycycline 100 mg 12-hourly 14 d",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If late latent / unknown",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Three visits booked",
+      "d": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BPG 2.4 MU IM weekly × 3",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     },
+     {
+      "t": "Allergy / no BPG: doxycycline 100 mg 12-hourly 30 d",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If pregnant",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Retest ~32 weeks if first-trimester negative",
+      "s": "phcstg2026:6.17"
+     }
+    ],
+    "tests": [
+     {
+      "t": "RPR 3 months after last dose",
+      "s": "phcstg2026:6.18",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "BPG 2.4 MU IM weekly × 3 (early: single dose, HOSP)",
+      "s": "adultstg2026:6.18",
+      "b": 1
+     },
+     {
+      "t": "No BPG: amoxicillin 1 g 8-hourly + probenecid 250 mg 8-hourly (14 d early / 28 d late)",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     },
+     {
+      "t": "< 3 doses before delivery → treat baby",
+      "s": "adultstg2026:6.18",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If penicillin allergy",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Not pregnant: doxycycline (14 d early / 30 d late)",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ],
+    "tests": [
+     {
+      "t": "Pregnant: admit — resus bay, anaphylaxis kit, IV line",
+      "s": "adultstg2026:6.18",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Pregnant: oral phenoxymethylpenicillin desensitisation, 14 steps every 15 min → observe 30 min → BPG IM (nursing record)",
+      "s": "adultstg2026:6.18",
+      "b": 1
+     },
+     {
+      "t": "Doses 2–3: no repeat desensitisation, but give in hospital",
+      "s": "adultstg2026:6.19",
+      "b": 1
+     },
+     {
+      "t": "Anaphylaxis risk not manageable on site → REFER",
+      "s": "adultstg2026:6.18",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If RPR rising",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "Re-infection? partners",
+      "s": "phcstg2026:12.13"
+     }
+    ],
+    "tests": [
+     {
+      "t": "RPR ≥ fourfold higher than last (e.g. 1:8 → 1:32)",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Negative RPR in last 2 years → treat as early; else late latent",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ]
+   },
+   {
+    "label": "If neuro / eye / ear / tertiary",
+    "phase": "Branch",
+    "feed": [
+     {
+      "t": "—",
+      "k": "info"
+     }
+    ],
+    "tests": [
+     {
+      "t": "RPR negative but tertiary suspected → REFER for specific tests",
+      "s": "phcstg2026:12.13",
+      "b": 1
+     }
+    ],
+    "treatment": [
+     {
+      "t": "Neuro / eye / ear → Neurosyphilis_Adult pathway",
+      "s": "cdcsti2021:web",
+      "d": 1,
+      "b": 1
+     },
+     {
+      "t": "Cardiovascular / gumma → REFER tertiary",
+      "s": "phcstg2026:12.14",
+      "b": 1
+     }
+    ]
+   }
+  ]
+ },
+ "boxes": [
+  {
+   "title": "Doses",
+   "items": [
+    {
+     "t": "BPG 2.4 MU IM in 6 mL lidocaine 1% (no adrenaline): early × 1; late / unknown weekly × 3",
+     "s": "phcstg2026:12.14",
+     "b": 1
+    },
+    {
+     "t": "Doxycycline 100 mg 12-hourly: 14 d early / 30 d late",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Pregnant, no BPG: amoxicillin 1 g + probenecid 250 mg 8-hourly, 14 d / 28 d",
+     "s": "phcstg2026:12.14"
+    },
+    {
+     "t": "Partners (GUS): doxycycline 100 mg 12-hourly 14 d; pregnant BPG 2.4 MU once",
+     "s": "phcstg2026:12.16"
+    }
+   ]
+  },
+  {
+   "title": "RPR rules",
+   "items": [
+    {
+     "t": "Cure = ≥ fourfold fall (e.g. 1:256 → 1:64)",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Serofast: ≤ 1:8, within 1 dilution — no re-treatment",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Re-treat: ≥ fourfold rise",
+     "s": "phcstg2026:12.13"
+    },
+    {
+     "t": "Secondary syphilis: RPR always positive",
+     "s": "phcstg2026:12.12"
+    },
+    {
+     "t": "Early: STG < 2 years vs CDC < 1 year",
+     "s": "cdcsti2021:web",
+     "d": 1
+    }
+   ]
+  },
+  {
+   "title": "Stop · escalate",
+   "items": [
+    {
+     "t": "Anaphylaxis after BPG → adrenaline (anaphylaxis pathway)",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pregnant + allergy → desensitise in hospital",
+     "s": "adultstg2026:6.18",
+     "b": 1
+    },
+    {
+     "t": "Neuro / eye / ear signs → Neurosyphilis",
+     "s": "cdcsti2021:web",
+     "d": 1,
+     "b": 1
+    },
+    {
+     "t": "Pregnant: J-H reaction → assess for labour, fetal heart",
+     "d": 1
+    }
+   ]
+  }
+ ],
+ "discharge": {
+  "title": "Discharge from follow-up — all must be met",
+  "items": [
+   {
+    "t": "All doses given (dates on card)",
+    "s": "phcstg2026:12.14"
+   },
+   {
+    "t": "RPR fourfold lower or serofast",
+    "s": "phcstg2026:12.13"
+   },
+   {
+    "t": "Partners treated",
+    "s": "phcstg2026:12.16"
+   },
+   {
+    "t": "HIV result acted on",
+    "s": "phcstg2026:6.18"
+   },
+   {
+    "t": "Pregnant: baby plan if < 3 doses",
+    "s": "adultstg2026:6.18"
+   },
+   {
+    "t": "Condom counselling",
+    "s": "phcstg2026:6.18"
+   },
+   {
+    "t": "Return: new ulcer, rash, neuro / eye symptoms",
+    "d": 1
+   },
+   {
+    "t": "RPR again if re-exposed",
+    "s": "phcstg2026:12.13"
+   }
+  ]
+ },
+ "followup": {
+  "title": "Follow up",
+  "items": [
+   {
+    "t": "Pregnant: RPR 3 months after last dose",
+    "s": "phcstg2026:6.18"
+   },
+   {
+    "t": "RPR at 6 months",
+    "s": "phcstg2026:12.13"
+   },
+   {
+    "t": "Neonatal team at delivery",
+    "s": "adultstg2026:6.19"
+   }
+  ]
+ },
+ "nursing": {
+  "title": "Benzathine dose and penicillin desensitisation record — syphilis",
+  "period": "per treatment day (desensitisation steps every 15 minutes)",
+  "params": [
+   {
+    "h": "Every dose",
+    "items": [
+     {
+      "t": "BPG 2.4 MU in 6 mL lidocaine 1%, deep IM; observe 30 min",
+      "s": "phcstg2026:12.14"
+     }
+    ]
+   },
+   {
+    "h": "Desensitisation",
+    "items": [
+     {
+      "t": "Oral phenoxymethylpenicillin, strictly 15-min steps",
+      "s": "adultstg2026:6.18"
+     }
+    ]
+   },
+   {
+    "h": "Dilutions",
+    "items": [
+     {
+      "t": "S1–7: 0.5 mg/mL (0.5 mL stock + 49.5 mL water) · S8–10: 5 mg/mL (1 mL stock + 9 mL) · S11–14: stock 50 mg/mL",
+      "s": "adultstg2026:6.18"
+     }
+    ]
+   },
+   {
+    "h": "Watch",
+    "items": [
+     {
+      "t": "Rash, itch, wheeze, BP drop; fever 24 h",
+      "s": "cdcsti2021:web",
+      "d": 1
+     }
+    ]
+   }
+  ],
+  "call": [
+   {
+    "t": "Rash, wheeze, lip swelling, BP drop → STOP, adrenaline",
+    "d": 1,
+    "b": 1
+   },
+   {
+    "t": "Fever / headache after dose",
+    "s": "cdcsti2021:web",
+    "d": 1
+   },
+   {
+    "t": "Pregnant: contractions, reduced fetal movements",
+    "d": 1,
+    "b": 1
+   }
+  ],
+  "totals": [
+   "Steps completed",
+   "BPG dose no.",
+   "Reactions",
+   "Next dose date"
+  ]
+ }
+}

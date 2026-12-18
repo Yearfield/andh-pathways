@@ -76,6 +76,7 @@
     {"name": "Psychosis with positive syphilis serology", "ids": ["neurosyphilis-adult", "psychosis-adult", "stroke", "meningitis-adult"]},
     {"name": "Jaw and neck swelling (child)", "ids": ["neck-swelling-paeds", "tonsillitis-paeds", "strep-throat-paeds", "croup-paeds", "sinusitis-paeds"]},
     {"name": "Pleural effusion and TB", "ids": ["pleural-tap-tb-effusion-adult", "tb-adult", "tb-hiv-adult", "lights"]},
-    {"name": "Oedema and proteinuria", "ids": ["nephrotic-adult", "renal", "hte-adult", "liver"]}
+    {"name": "Oedema and proteinuria", "ids": ["nephrotic-adult", "renal", "hte-adult", "liver"]},
+    {"name": "Syphilis", "ids": ["syphilis-adult", "neurosyphilis-adult", "term-labour", "preterm-labour", "uti-pregnancy"]}
   ]
 }
